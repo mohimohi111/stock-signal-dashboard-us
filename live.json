@@ -1,7 +1,7 @@
 {
  "updated_jst": "2026-11-29 09:50 JST",
  "updated_et": "2026-11-28 19:50 ET",
- "connected": true,
+ "connected": false,
  "account": {
   "net_liq_jpy": 4801421,
   "cash_jpy": 1325684,
@@ -1541,5 +1541,7 @@
   "SRE(MODE B): expired なのに SRE のポジションが7株あります(矛盾状態)",
   "ポジション不一致 SRE: 台帳enteredの株数合計=8 / IBKR保有=7"
  ],
- "unprotected": []
+ "unprotected": [],
+ "error": "本番口座に接続できませんでした(Gateway未ログインの可能性)",
+ "last_attempt_jst": "2026-11-29 16:50 JST"
 }
