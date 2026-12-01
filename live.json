@@ -1,7 +1,7 @@
 {
  "updated_jst": "2026-12-02 05:50 JST",
  "updated_et": "2026-12-01 15:50 ET",
- "connected": true,
+ "connected": false,
  "account": {
   "net_liq_jpy": 4841019,
   "cash_jpy": 1270584,
@@ -1593,5 +1593,7 @@
   "ポジション不一致 UHS: 台帳enteredの株数合計=0 / IBKR保有=2",
   "ポジション不一致 SRE: 台帳enteredの株数合計=8 / IBKR保有=7"
  ],
- "unprotected": []
+ "unprotected": [],
+ "error": "本番口座に接続できませんでした(Gateway未ログインの可能性)",
+ "last_attempt_jst": "2026-12-02 06:50 JST"
 }
