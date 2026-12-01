@@ -1,16 +1,16 @@
 {
- "updated_jst": "2026-12-01 09:50 JST",
- "updated_et": "2026-11-30 19:50 ET",
+ "updated_jst": "2026-12-01 10:50 JST",
+ "updated_et": "2026-11-30 20:50 ET",
  "connected": true,
  "account": {
-  "net_liq_jpy": 4780238,
-  "cash_jpy": 1325665,
-  "usdjpy": 159.515,
+  "net_liq_jpy": 4782373,
+  "cash_jpy": 1325695,
+  "usdjpy": 159.578,
   "positions_cost_usd": 20850.87,
   "positions_value_usd": 21623.85,
   "unrealized_usd": 772.98,
   "unrealized_pct": 3.71,
-  "pending_total_usd": 8229.3,
+  "pending_total_usd": 7384.06,
   "realized_usd": 74.95,
   "realized_count": 9
  },
@@ -501,14 +501,14 @@
   },
   {
    "date": "2026-12-01",
-   "net_liq_jpy": 4780238,
-   "cash_jpy": 1325665,
-   "usdjpy": 159.515,
+   "net_liq_jpy": 4782373,
+   "cash_jpy": 1325695,
+   "usdjpy": 159.578,
    "positions_cost_usd": 20850.87,
    "positions_value_usd": 21623.85,
    "unrealized_usd": 772.98,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2380238
+   "adj_net_liq_jpy": 2382373
   }
  ],
  "cash_flows": [
@@ -1027,7 +1027,8 @@
    "code": "NTAP",
    "name": "NetApp",
    "modes": [
-    "MODE A"
+    "MODE A",
+    "MODE B"
    ],
    "qty": 9,
    "avg_cost": 172.95,
@@ -1123,14 +1124,14 @@
  ],
  "pending": [
   {
-   "code": "ROST",
-   "name": "Ross Stores",
+   "code": "PRU",
+   "name": "Prudential Financial",
    "mode": "MODE B",
-   "qty": 3,
-   "limit": 211.04,
-   "sl": 165.07,
-   "last_price": 216.51,
-   "gap_pct": 2.59
+   "qty": 4,
+   "limit": 116.84,
+   "sl": 104.9,
+   "last_price": 121.37,
+   "gap_pct": 3.88
   },
   {
    "code": "UNP",
@@ -1149,8 +1150,18 @@
    "qty": 3,
    "limit": 63.07,
    "sl": 57.2,
-   "last_price": 66.64,
-   "gap_pct": 5.66
+   "last_price": 66.03,
+   "gap_pct": 4.69
+  },
+  {
+   "code": "UHS",
+   "name": "Universal Health Services",
+   "mode": "MODE B",
+   "qty": 2,
+   "limit": 177.18,
+   "sl": 149.61,
+   "last_price": 186.48,
+   "gap_pct": 5.25
   },
   {
    "code": "EXPD",
@@ -1183,6 +1194,26 @@
    "gap_pct": 6.11
   },
   {
+   "code": "ADSK",
+   "name": "Autodesk",
+   "mode": "MODE B",
+   "qty": 3,
+   "limit": 227.29,
+   "sl": 110.18,
+   "last_price": 241.56,
+   "gap_pct": 6.28
+  },
+  {
+   "code": "MET",
+   "name": "MetLife",
+   "mode": "MODE B",
+   "qty": 5,
+   "limit": 94.51,
+   "sl": 82.31,
+   "last_price": 100.86,
+   "gap_pct": 6.72
+  },
+  {
    "code": "DTE",
    "name": "DTE Energy",
    "mode": "MODE B",
@@ -1191,6 +1222,16 @@
    "sl": 101.56,
    "last_price": 137.44,
    "gap_pct": 6.83
+  },
+  {
+   "code": "ED",
+   "name": "Consolidated Edison",
+   "mode": "MODE B",
+   "qty": 4,
+   "limit": 111.33,
+   "sl": 99.92,
+   "last_price": 119.09,
+   "gap_pct": 6.97
   },
   {
    "code": "CNP",
@@ -1203,6 +1244,16 @@
    "gap_pct": 7.53
   },
   {
+   "code": "PYPL",
+   "name": "PayPal",
+   "mode": "MODE B",
+   "qty": 10,
+   "limit": 54.85,
+   "sl": 46.98,
+   "last_price": 59.14,
+   "gap_pct": 7.82
+  },
+  {
    "code": "CINF",
    "name": "Cincinnati Financial",
    "mode": "MODE B",
@@ -1211,16 +1262,6 @@
    "sl": 156.43,
    "last_price": 189.89,
    "gap_pct": 7.85
-  },
-  {
-   "code": "PYPL",
-   "name": "PayPal",
-   "mode": "MODE B",
-   "qty": 10,
-   "limit": 54.85,
-   "sl": 46.98,
-   "last_price": 59.16,
-   "gap_pct": 7.86
   },
   {
    "code": "LHX",
@@ -1241,56 +1282,6 @@
    "sl": 152.94,
    "last_price": 211.99,
    "gap_pct": 8.88
-  },
-  {
-   "code": "LIN",
-   "name": "Linde plc",
-   "mode": "MODE B",
-   "qty": 1,
-   "limit": 485.79,
-   "sl": 423.38,
-   "last_price": 530.34,
-   "gap_pct": 9.17
-  },
-  {
-   "code": "EOG",
-   "name": "EOG Resources",
-   "mode": "MODE B",
-   "qty": 4,
-   "limit": 138.52,
-   "sl": 111.12,
-   "last_price": 151.52,
-   "gap_pct": 9.38
-  },
-  {
-   "code": "FDX",
-   "name": "FedEx",
-   "mode": "MODE B",
-   "qty": 2,
-   "limit": 282.26,
-   "sl": 219.15,
-   "last_price": 316.04,
-   "gap_pct": 11.97
-  },
-  {
-   "code": "COP",
-   "name": "ConocoPhillips",
-   "mode": "MODE B",
-   "qty": 5,
-   "limit": 123.06,
-   "sl": 91.84,
-   "last_price": 138.48,
-   "gap_pct": 12.53
-  },
-  {
-   "code": "AMGN",
-   "name": "Amgen",
-   "mode": "MODE B",
-   "qty": 1,
-   "limit": 413.89,
-   "sl": 343.8,
-   "last_price": 466.52,
-   "gap_pct": 12.72
   }
  ],
  "fills": [
