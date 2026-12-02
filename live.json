@@ -1,16 +1,16 @@
 {
- "updated_jst": "2026-12-02 18:50 JST",
- "updated_et": "2026-12-02 04:50 ET",
+ "updated_jst": "2026-12-02 19:50 JST",
+ "updated_et": "2026-12-02 05:50 ET",
  "connected": true,
  "account": {
-  "net_liq_jpy": 4840726,
-  "cash_jpy": 1270701,
-  "usdjpy": 161.162,
+  "net_liq_jpy": 4841960,
+  "cash_jpy": 1270731,
+  "usdjpy": 161.314,
   "positions_cost_usd": 21205.57,
   "positions_value_usd": 22170.4,
   "unrealized_usd": 964.83,
   "unrealized_pct": 4.55,
-  "pending_total_usd": 7755.53,
+  "pending_total_usd": 7562.16,
   "realized_usd": 74.95,
   "realized_count": 9
  },
@@ -512,14 +512,14 @@
   },
   {
    "date": "2026-12-02",
-   "net_liq_jpy": 4840726,
-   "cash_jpy": 1270701,
-   "usdjpy": 161.162,
+   "net_liq_jpy": 4841960,
+   "cash_jpy": 1270731,
+   "usdjpy": 161.314,
    "positions_cost_usd": 21205.57,
    "positions_value_usd": 22170.4,
    "unrealized_usd": 964.83,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2440726
+   "adj_net_liq_jpy": 2441960
   }
  ],
  "cash_flows": [
@@ -1211,16 +1211,6 @@
    "gap_pct": 7.23
   },
   {
-   "code": "V",
-   "name": "Visa Inc.",
-   "mode": "MODE A",
-   "qty": 1,
-   "limit": 393.24,
-   "sl": 344.26,
-   "last_price": 424.97,
-   "gap_pct": 8.07
-  },
-  {
    "code": "EXPD",
    "name": "Expeditors International",
    "mode": "MODE A",
@@ -1241,34 +1231,14 @@
    "gap_pct": 8.87
   },
   {
-   "code": "RVTY",
-   "name": "Revvity",
+   "code": "JBL",
+   "name": "Jabil",
    "mode": "MODE A",
-   "qty": 5,
-   "limit": 138.09,
-   "sl": 104.44,
-   "last_price": 152.0,
+   "qty": 7,
+   "limit": 234.88,
+   "sl": 40.83,
+   "last_price": 258.54,
    "gap_pct": 10.07
-  },
-  {
-   "code": "CPAY",
-   "name": "Corpay",
-   "mode": "MODE A",
-   "qty": 1,
-   "limit": 399.54,
-   "sl": 319.56,
-   "last_price": 449.04,
-   "gap_pct": 12.39
-  },
-  {
-   "code": "TRV",
-   "name": "Travelers Companies (The)",
-   "mode": "MODE A",
-   "qty": 1,
-   "limit": 354.3,
-   "sl": 290.6,
-   "last_price": 400.06,
-   "gap_pct": 12.92
   },
   {
    "code": "CVX",
