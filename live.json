@@ -1,16 +1,16 @@
 {
- "updated_jst": "2026-12-02 15:50 JST",
- "updated_et": "2026-12-02 01:50 ET",
+ "updated_jst": "2026-12-02 16:50 JST",
+ "updated_et": "2026-12-02 02:50 ET",
  "connected": true,
  "account": {
-  "net_liq_jpy": 4835168,
-  "cash_jpy": 1270563,
-  "usdjpy": 160.802,
+  "net_liq_jpy": 4835274,
+  "cash_jpy": 1270565,
+  "usdjpy": 160.781,
   "positions_cost_usd": 21205.57,
   "positions_value_usd": 22170.4,
   "unrealized_usd": 964.83,
   "unrealized_pct": 4.55,
-  "pending_total_usd": 7814.97,
+  "pending_total_usd": 7755.53,
   "realized_usd": 74.95,
   "realized_count": 9
  },
@@ -512,14 +512,14 @@
   },
   {
    "date": "2026-12-02",
-   "net_liq_jpy": 4835168,
-   "cash_jpy": 1270563,
-   "usdjpy": 160.802,
+   "net_liq_jpy": 4835274,
+   "cash_jpy": 1270565,
+   "usdjpy": 160.781,
    "positions_cost_usd": 21205.57,
    "positions_value_usd": 22170.4,
    "unrealized_usd": 964.83,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2435168
+   "adj_net_liq_jpy": 2435274
   }
  ],
  "cash_flows": [
@@ -1151,69 +1151,39 @@
  ],
  "pending": [
   {
-   "code": "PRU",
-   "name": "Prudential Financial",
-   "mode": "MODE B",
-   "qty": 4,
-   "limit": 116.84,
-   "sl": 104.9,
-   "last_price": 120.83,
-   "gap_pct": 3.41
-  },
-  {
-   "code": "BR",
-   "name": "Broadridge Financial Solutions",
-   "mode": "MODE B",
+   "code": "ROST",
+   "name": "Ross Stores",
+   "mode": "MODE A",
    "qty": 2,
-   "limit": 174.39,
-   "sl": 76.87,
-   "last_price": 180.66,
-   "gap_pct": 3.6
+   "limit": 211.04,
+   "sl": 165.07,
+   "last_price": 212.78,
+   "gap_pct": 0.82
   },
   {
-   "code": "UNP",
-   "name": "Union Pacific Corporation",
-   "mode": "MODE B",
-   "qty": 1,
-   "limit": 286.04,
-   "sl": 256.09,
-   "last_price": 302.67,
-   "gap_pct": 5.81
-  },
-  {
-   "code": "ED",
-   "name": "Consolidated Edison",
-   "mode": "MODE B",
-   "qty": 4,
-   "limit": 111.33,
-   "sl": 99.92,
-   "last_price": 117.95,
-   "gap_pct": 5.95
-  },
-  {
-   "code": "XOM",
-   "name": "ExxonMobil",
-   "mode": "MODE B",
-   "qty": 4,
-   "limit": 152.2,
-   "sl": 115.9,
-   "last_price": 162.11,
-   "gap_pct": 6.51
-  },
-  {
-   "code": "ALL",
-   "name": "Allstate",
-   "mode": "MODE B",
+   "code": "SWK",
+   "name": "Stanley Black & Decker",
+   "mode": "MODE A",
    "qty": 2,
-   "limit": 245.17,
-   "sl": 209.23,
-   "last_price": 261.72,
-   "gap_pct": 6.75
+   "limit": 107.51,
+   "sl": 92.35,
+   "last_price": 111.54,
+   "gap_pct": 3.75
+  },
+  {
+   "code": "MRK",
+   "name": "Merck & Co.",
+   "mode": "MODE A",
+   "qty": 4,
+   "limit": 134.91,
+   "sl": 112.9,
+   "last_price": 141.1,
+   "gap_pct": 4.59
   },
   {
    "code": "MET",
    "name": "MetLife",
-   "mode": "MODE B",
+   "mode": "MODE A",
    "qty": 5,
    "limit": 94.51,
    "sl": 82.31,
@@ -1221,29 +1191,19 @@
    "gap_pct": 6.78
   },
   {
-   "code": "CINF",
-   "name": "Cincinnati Financial",
-   "mode": "MODE B",
-   "qty": 2,
-   "limit": 176.07,
-   "sl": 156.43,
-   "last_price": 188.03,
-   "gap_pct": 6.79
-  },
-  {
-   "code": "DTE",
-   "name": "DTE Energy",
-   "mode": "MODE B",
-   "qty": 2,
-   "limit": 128.65,
-   "sl": 101.56,
-   "last_price": 137.76,
-   "gap_pct": 7.08
+   "code": "C",
+   "name": "Citigroup",
+   "mode": "MODE A",
+   "qty": 15,
+   "limit": 111.13,
+   "sl": 74.29,
+   "last_price": 119.09,
+   "gap_pct": 7.16
   },
   {
    "code": "FTV",
    "name": "Fortive",
-   "mode": "MODE B",
+   "mode": "MODE A",
    "qty": 3,
    "limit": 63.07,
    "sl": 57.2,
@@ -1251,19 +1211,9 @@
    "gap_pct": 7.23
   },
   {
-   "code": "LIN",
-   "name": "Linde plc",
-   "mode": "MODE B",
-   "qty": 1,
-   "limit": 485.79,
-   "sl": 423.38,
-   "last_price": 523.75,
-   "gap_pct": 7.81
-  },
-  {
    "code": "V",
    "name": "Visa Inc.",
-   "mode": "MODE B",
+   "mode": "MODE A",
    "qty": 1,
    "limit": 393.24,
    "sl": 344.26,
@@ -1273,7 +1223,7 @@
   {
    "code": "EXPD",
    "name": "Expeditors International",
-   "mode": "MODE B",
+   "mode": "MODE A",
    "qty": 2,
    "limit": 188.22,
    "sl": 168.52,
@@ -1281,44 +1231,94 @@
    "gap_pct": 8.09
   },
   {
-   "code": "PYPL",
-   "name": "PayPal",
-   "mode": "MODE B",
-   "qty": 10,
-   "limit": 54.85,
-   "sl": 46.98,
-   "last_price": 59.64,
-   "gap_pct": 8.73
+   "code": "MAS",
+   "name": "Masco",
+   "mode": "MODE A",
+   "qty": 2,
+   "limit": 79.1,
+   "sl": 70.33,
+   "last_price": 86.12,
+   "gap_pct": 8.87
   },
   {
-   "code": "ADSK",
-   "name": "Autodesk",
-   "mode": "MODE B",
-   "qty": 3,
-   "limit": 227.29,
-   "sl": 110.18,
-   "last_price": 247.66,
-   "gap_pct": 8.96
+   "code": "RVTY",
+   "name": "Revvity",
+   "mode": "MODE A",
+   "qty": 5,
+   "limit": 138.09,
+   "sl": 104.44,
+   "last_price": 152.0,
+   "gap_pct": 10.07
   },
   {
-   "code": "LHX",
-   "name": "L3Harris",
-   "mode": "MODE B",
-   "qty": 3,
-   "limit": 245.73,
-   "sl": 112.23,
-   "last_price": 267.92,
-   "gap_pct": 9.03
+   "code": "CPAY",
+   "name": "Corpay",
+   "mode": "MODE A",
+   "qty": 1,
+   "limit": 399.54,
+   "sl": 319.56,
+   "last_price": 449.04,
+   "gap_pct": 12.39
   },
   {
-   "code": "CNP",
-   "name": "CenterPoint Energy",
-   "mode": "MODE B",
-   "qty": 18,
-   "limit": 37.45,
-   "sl": 29.65,
-   "last_price": 40.89,
-   "gap_pct": 9.19
+   "code": "TRV",
+   "name": "Travelers Companies (The)",
+   "mode": "MODE A",
+   "qty": 1,
+   "limit": 354.3,
+   "sl": 290.6,
+   "last_price": 400.06,
+   "gap_pct": 12.92
+  },
+  {
+   "code": "CVX",
+   "name": "Chevron Corporation",
+   "mode": "MODE A",
+   "qty": 2,
+   "limit": null,
+   "sl": 192.41,
+   "last_price": 213.61,
+   "gap_pct": null
+  },
+  {
+   "code": "IQV",
+   "name": "IQVIA",
+   "mode": "MODE A",
+   "qty": 1,
+   "limit": null,
+   "sl": 228.28,
+   "last_price": 252.39,
+   "gap_pct": null
+  },
+  {
+   "code": "MSFT",
+   "name": "Microsoft",
+   "mode": "MODE A",
+   "qty": 1,
+   "limit": null,
+   "sl": 432.7,
+   "last_price": 475.46,
+   "gap_pct": null
+  },
+  {
+   "code": "UHS",
+   "name": "Universal Health Services",
+   "mode": "MODE A",
+   "qty": 2,
+   "limit": null,
+   "sl": 149.61,
+   "last_price": 176.57,
+   "gap_pct": null
+  },
+  {
+   "code": "WST",
+   "name": "West Pharmaceutical Services",
+   "mode": "MODE A",
+   "qty": 1,
+   "limit": null,
+   "sl": 336.82,
+   "last_price": 369.7,
+   "gap_pct": null
   }
  ],
  "fills": [
@@ -1589,8 +1589,7 @@
  ],
  "alerts": [
   "SRE(MODE B): expired なのに SRE のポジションが7株あります(矛盾状態)",
-  "ポジション不一致 SRE: 台帳enteredの株数合計=8 / IBKR保有=7",
-  "CANCEL系が17件で上限10件を超過(バッチ全体を停止)"
+  "ポジション不一致 SRE: 台帳enteredの株数合計=8 / IBKR保有=7"
  ],
  "unprotected": []
 }
