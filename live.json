@@ -1,16 +1,16 @@
 {
- "updated_jst": "2026-12-04 17:50 JST",
- "updated_et": "2026-12-04 03:50 ET",
+ "updated_jst": "2026-12-04 18:50 JST",
+ "updated_et": "2026-12-04 04:50 ET",
  "connected": true,
  "account": {
-  "net_liq_jpy": 4846261,
-  "cash_jpy": 828376,
-  "usdjpy": 161.016,
+  "net_liq_jpy": 4840678,
+  "cash_jpy": 828375,
+  "usdjpy": 161.068,
   "positions_cost_usd": 23963.71,
   "positions_value_usd": 24937.77,
   "unrealized_usd": 974.06,
   "unrealized_pct": 4.06,
-  "pending_total_usd": 5079.1,
+  "pending_total_usd": 4870.45,
   "realized_usd": 74.95,
   "realized_count": 9
  },
@@ -534,14 +534,14 @@
   },
   {
    "date": "2026-12-04",
-   "net_liq_jpy": 4846261,
-   "cash_jpy": 828376,
-   "usdjpy": 161.016,
+   "net_liq_jpy": 4840678,
+   "cash_jpy": 828375,
+   "usdjpy": 161.068,
    "positions_cost_usd": 23963.71,
    "positions_value_usd": 24937.77,
    "unrealized_usd": 974.06,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2446261
+   "adj_net_liq_jpy": 2440678
   }
  ],
  "cash_flows": [
@@ -1291,16 +1291,6 @@
    "gap_pct": 7.82
   },
   {
-   "code": "V",
-   "name": "Visa Inc.",
-   "mode": "MODE A",
-   "qty": 1,
-   "limit": 393.24,
-   "sl": 344.26,
-   "last_price": 430.33,
-   "gap_pct": 9.43
-  },
-  {
    "code": "MAS",
    "name": "Masco",
    "mode": "MODE A",
@@ -1311,34 +1301,14 @@
    "gap_pct": 10.0
   },
   {
-   "code": "RVTY",
-   "name": "Revvity",
+   "code": "NVDA",
+   "name": "Nvidia",
    "mode": "MODE A",
-   "qty": 5,
-   "limit": 138.09,
-   "sl": 104.44,
-   "last_price": 155.86,
-   "gap_pct": 12.87
-  },
-  {
-   "code": "TRV",
-   "name": "Travelers Companies (The)",
-   "mode": "MODE A",
-   "qty": 1,
-   "limit": 354.3,
-   "sl": 290.6,
-   "last_price": 402.18,
-   "gap_pct": 13.51
-  },
-  {
-   "code": "CPAY",
-   "name": "Corpay",
-   "mode": "MODE A",
-   "qty": 1,
-   "limit": 399.54,
-   "sl": 319.56,
-   "last_price": 463.55,
-   "gap_pct": 16.02
+   "qty": 12,
+   "limit": 135.74,
+   "sl": 28.11,
+   "last_price": 150.57,
+   "gap_pct": 10.93
   }
  ],
  "fills": [
