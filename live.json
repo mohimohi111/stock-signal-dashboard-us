@@ -1,10 +1,10 @@
 {
- "updated_jst": "2026-12-04 08:50 JST",
- "updated_et": "2026-12-03 18:50 ET",
+ "updated_jst": "2026-12-04 09:50 JST",
+ "updated_et": "2026-12-03 19:50 ET",
  "connected": true,
  "account": {
-  "net_liq_jpy": 4842675,
-  "cash_jpy": 828379,
+  "net_liq_jpy": 4843797,
+  "cash_jpy": 828380,
   "usdjpy": 160.437,
   "positions_cost_usd": 23963.71,
   "positions_value_usd": 24937.77,
@@ -534,14 +534,14 @@
   },
   {
    "date": "2026-12-04",
-   "net_liq_jpy": 4842675,
-   "cash_jpy": 828379,
+   "net_liq_jpy": 4843797,
+   "cash_jpy": 828380,
    "usdjpy": 160.437,
    "positions_cost_usd": 23963.71,
    "positions_value_usd": 24937.77,
    "unrealized_usd": 974.06,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2442675
+   "adj_net_liq_jpy": 2443797
   }
  ],
  "cash_flows": [
@@ -1567,9 +1567,9 @@
  ],
  "alerts": [
   "SRE(MODE B): expired なのに SRE のポジションが7株あります(矛盾状態)",
-  "ポジション不一致 HAS: 台帳enteredの株数合計=0 / IBKR保有=4",
   "ポジション不一致 CVX: 台帳enteredの株数合計=0 / IBKR保有=2",
-  "ポジション不一致 SRE: 台帳enteredの株数合計=8 / IBKR保有=7"
+  "ポジション不一致 SRE: 台帳enteredの株数合計=8 / IBKR保有=7",
+  "ポジション不一致 HAS: 台帳enteredの株数合計=0 / IBKR保有=4"
  ],
  "unprotected": []
 }
