@@ -1638,5 +1638,5 @@
  "alerts": [],
  "unprotected": [],
  "error": "本番口座に接続できませんでした(Gateway未ログインの可能性)",
- "last_attempt_jst": "2026-12-07 05:50 JST"
+ "last_attempt_jst": "2026-12-07 06:50 JST"
 }
