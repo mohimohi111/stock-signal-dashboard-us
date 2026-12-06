@@ -1,7 +1,7 @@
 {
  "updated_jst": "2026-12-06 15:50 JST",
  "updated_et": "2026-12-06 01:50 ET",
- "connected": true,
+ "connected": false,
  "account": {
   "net_liq_jpy": 4835558,
   "cash_jpy": 828371,
@@ -1636,5 +1636,7 @@
   }
  ],
  "alerts": [],
- "unprotected": []
+ "unprotected": [],
+ "error": "本番口座に接続できませんでした(Gateway未ログインの可能性)",
+ "last_attempt_jst": "2026-12-06 16:50 JST"
 }
