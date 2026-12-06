@@ -1,16 +1,16 @@
 {
- "updated_jst": "2026-12-06 15:50 JST",
- "updated_et": "2026-12-06 01:50 ET",
- "connected": false,
+ "updated_jst": "2026-12-07 07:50 JST",
+ "updated_et": "2026-12-06 17:50 ET",
+ "connected": true,
  "account": {
-  "net_liq_jpy": 4835558,
+  "net_liq_jpy": 4835243,
   "cash_jpy": 828371,
   "usdjpy": 160.935,
   "positions_cost_usd": 23963.71,
   "positions_value_usd": 24953.66,
   "unrealized_usd": 989.95,
   "unrealized_pct": 4.13,
-  "pending_total_usd": 4508.73,
+  "pending_total_usd": 3824.8,
   "realized_usd": 74.95,
   "realized_count": 9
  },
@@ -564,6 +564,17 @@
    "unrealized_usd": 989.95,
    "flow_cum_jpy": 2400000,
    "adj_net_liq_jpy": 2435558
+  },
+  {
+   "date": "2026-12-07",
+   "net_liq_jpy": 4835243,
+   "cash_jpy": 828371,
+   "usdjpy": 160.935,
+   "positions_cost_usd": 23963.71,
+   "positions_value_usd": 24953.66,
+   "unrealized_usd": 989.95,
+   "flow_cum_jpy": 2400000,
+   "adj_net_liq_jpy": 2435243
   }
  ],
  "cash_flows": [
@@ -1283,16 +1294,6 @@
    "gap_pct": 3.57
   },
   {
-   "code": "BMY",
-   "name": "Bristol Myers Squibb",
-   "mode": "MODE B",
-   "qty": 8,
-   "limit": 61.84,
-   "sl": 55.04,
-   "last_price": 64.88,
-   "gap_pct": 4.92
-  },
-  {
    "code": "MET",
    "name": "MetLife",
    "mode": "MODE B",
@@ -1311,16 +1312,6 @@
    "sl": 256.09,
    "last_price": 302.24,
    "gap_pct": 5.66
-  },
-  {
-   "code": "FTV",
-   "name": "Fortive",
-   "mode": "MODE B",
-   "qty": 3,
-   "limit": 63.07,
-   "sl": 57.2,
-   "last_price": 68.43,
-   "gap_pct": 8.5
   },
   {
    "code": "AKAM",
@@ -1636,7 +1627,5 @@
   }
  ],
  "alerts": [],
- "unprotected": [],
- "error": "本番口座に接続できませんでした(Gateway未ログインの可能性)",
- "last_attempt_jst": "2026-12-07 06:50 JST"
+ "unprotected": []
 }
