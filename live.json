@@ -1,16 +1,16 @@
 {
- "updated_jst": "2026-12-08 14:50 JST",
- "updated_et": "2026-12-08 00:50 ET",
+ "updated_jst": "2026-12-08 15:50 JST",
+ "updated_et": "2026-12-08 01:50 ET",
  "connected": true,
  "account": {
-  "net_liq_jpy": 4810746,
-  "cash_jpy": 554120,
-  "usdjpy": 160.542,
+  "net_liq_jpy": 4809014,
+  "cash_jpy": 554060,
+  "usdjpy": 160.464,
   "positions_cost_usd": 25727.99,
   "positions_value_usd": 26475.56,
   "unrealized_usd": 747.57,
   "unrealized_pct": 2.91,
-  "pending_total_usd": 3262.18,
+  "pending_total_usd": 3262.82,
   "realized_usd": 130.29,
   "realized_count": 10
  },
@@ -578,14 +578,14 @@
   },
   {
    "date": "2026-12-08",
-   "net_liq_jpy": 4810746,
-   "cash_jpy": 554120,
-   "usdjpy": 160.542,
+   "net_liq_jpy": 4809014,
+   "cash_jpy": 554060,
+   "usdjpy": 160.464,
    "positions_cost_usd": 25727.99,
    "positions_value_usd": 26475.56,
    "unrealized_usd": 747.57,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2410746
+   "adj_net_liq_jpy": 2409014
   }
  ],
  "cash_flows": [
@@ -1396,24 +1396,24 @@
    "gap_pct": 3.94
   },
   {
-   "code": "BMY",
-   "name": "Bristol Myers Squibb",
+   "code": "UNP",
+   "name": "Union Pacific Corporation",
    "mode": "MODE B",
-   "qty": 8,
-   "limit": 61.84,
-   "sl": 55.04,
-   "last_price": 64.69,
-   "gap_pct": 4.61
+   "qty": 1,
+   "limit": 286.04,
+   "sl": 256.09,
+   "last_price": 299.25,
+   "gap_pct": 4.62
   },
   {
-   "code": "MET",
-   "name": "MetLife",
+   "code": "ADSK",
+   "name": "Autodesk",
    "mode": "MODE B",
-   "qty": 5,
-   "limit": 94.51,
-   "sl": 82.31,
-   "last_price": 98.98,
-   "gap_pct": 4.73
+   "qty": 3,
+   "limit": 227.29,
+   "sl": 110.18,
+   "last_price": 237.82,
+   "gap_pct": 4.63
   }
  ],
  "fills": [
