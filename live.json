@@ -1,16 +1,16 @@
 {
- "updated_jst": "2026-12-08 15:50 JST",
- "updated_et": "2026-12-08 01:50 ET",
+ "updated_jst": "2026-12-08 16:50 JST",
+ "updated_et": "2026-12-08 02:50 ET",
  "connected": true,
  "account": {
-  "net_liq_jpy": 4809014,
-  "cash_jpy": 554060,
-  "usdjpy": 160.464,
+  "net_liq_jpy": 4810236,
+  "cash_jpy": 554091,
+  "usdjpy": 160.429,
   "positions_cost_usd": 25727.99,
   "positions_value_usd": 26475.56,
   "unrealized_usd": 747.57,
   "unrealized_pct": 2.91,
-  "pending_total_usd": 3262.82,
+  "pending_total_usd": 3363.14,
   "realized_usd": 130.29,
   "realized_count": 10
  },
@@ -578,14 +578,14 @@
   },
   {
    "date": "2026-12-08",
-   "net_liq_jpy": 4809014,
-   "cash_jpy": 554060,
-   "usdjpy": 160.464,
+   "net_liq_jpy": 4810236,
+   "cash_jpy": 554091,
+   "usdjpy": 160.429,
    "positions_cost_usd": 25727.99,
    "positions_value_usd": 26475.56,
    "unrealized_usd": 747.57,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2409014
+   "adj_net_liq_jpy": 2410236
   }
  ],
  "cash_flows": [
@@ -1366,16 +1366,6 @@
    "gap_pct": 1.52
   },
   {
-   "code": "CTAS",
-   "name": "Cintas",
-   "mode": "MODE B",
-   "qty": 2,
-   "limit": 215.44,
-   "sl": 197.47,
-   "last_price": 220.14,
-   "gap_pct": 2.18
-  },
-  {
    "code": "PPG",
    "name": "PPG Industries",
    "mode": "MODE B",
@@ -1414,6 +1404,16 @@
    "sl": 110.18,
    "last_price": 237.82,
    "gap_pct": 4.63
+  },
+  {
+   "code": "MDLZ",
+   "name": "Mondelez International",
+   "mode": "MODE B",
+   "qty": 8,
+   "limit": null,
+   "sl": 55.4,
+   "last_price": 66.4,
+   "gap_pct": null
   }
  ],
  "fills": [
