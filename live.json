@@ -1,16 +1,16 @@
 {
- "updated_jst": "2026-12-08 11:50 JST",
- "updated_et": "2026-12-07 21:50 ET",
+ "updated_jst": "2026-12-08 12:50 JST",
+ "updated_et": "2026-12-07 22:50 ET",
  "connected": true,
  "account": {
-  "net_liq_jpy": 4806008,
-  "cash_jpy": 554056,
-  "usdjpy": 160.447,
+  "net_liq_jpy": 4807016,
+  "cash_jpy": 554083,
+  "usdjpy": 160.409,
   "positions_cost_usd": 25727.99,
   "positions_value_usd": 26475.56,
   "unrealized_usd": 747.57,
   "unrealized_pct": 2.91,
-  "pending_total_usd": 3318.26,
+  "pending_total_usd": 3262.18,
   "realized_usd": 130.29,
   "realized_count": 10
  },
@@ -578,14 +578,14 @@
   },
   {
    "date": "2026-12-08",
-   "net_liq_jpy": 4806008,
-   "cash_jpy": 554056,
-   "usdjpy": 160.447,
+   "net_liq_jpy": 4807016,
+   "cash_jpy": 554083,
+   "usdjpy": 160.409,
    "positions_cost_usd": 25727.99,
    "positions_value_usd": 26475.56,
    "unrealized_usd": 747.57,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2406008
+   "adj_net_liq_jpy": 2407016
   }
  ],
  "cash_flows": [
@@ -1356,6 +1356,16 @@
    "gap_pct": 0.9
   },
   {
+   "code": "ZTS",
+   "name": "Zoetis",
+   "mode": "MODE B",
+   "qty": 6,
+   "limit": 82.07,
+   "sl": 74.85,
+   "last_price": 83.32,
+   "gap_pct": 1.52
+  },
+  {
    "code": "CTAS",
    "name": "Cintas",
    "mode": "MODE B",
@@ -1404,16 +1414,6 @@
    "sl": 82.31,
    "last_price": 98.98,
    "gap_pct": 4.73
-  },
-  {
-   "code": "PYPL",
-   "name": "PayPal",
-   "mode": "MODE B",
-   "qty": 10,
-   "limit": 54.85,
-   "sl": 46.98,
-   "last_price": 57.84,
-   "gap_pct": 5.45
   }
  ],
  "fills": [
