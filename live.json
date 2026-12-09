@@ -1,16 +1,16 @@
 {
- "updated_jst": "2026-12-09 09:50 JST",
- "updated_et": "2026-12-08 19:50 ET",
+ "updated_jst": "2026-12-09 10:50 JST",
+ "updated_et": "2026-12-08 20:50 ET",
  "connected": true,
  "account": {
-  "net_liq_jpy": 4824804,
+  "net_liq_jpy": 4823935,
   "cash_jpy": 266681,
-  "usdjpy": 160.674,
+  "usdjpy": 160.899,
   "positions_cost_usd": 27516.73,
-  "positions_value_usd": 28352.07,
-  "unrealized_usd": 835.34,
-  "unrealized_pct": 3.04,
-  "pending_total_usd": 1599.6,
+  "positions_value_usd": 28349.76,
+  "unrealized_usd": 833.03,
+  "unrealized_pct": 3.03,
+  "pending_total_usd": 1517.98,
   "realized_usd": 130.29,
   "realized_count": 10
  },
@@ -589,14 +589,14 @@
   },
   {
    "date": "2026-12-09",
-   "net_liq_jpy": 4824804,
+   "net_liq_jpy": 4823935,
    "cash_jpy": 266681,
-   "usdjpy": 160.674,
+   "usdjpy": 160.899,
    "positions_cost_usd": 27516.73,
-   "positions_value_usd": 28352.07,
-   "unrealized_usd": 835.34,
+   "positions_value_usd": 28349.76,
+   "unrealized_usd": 833.03,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2424804
+   "adj_net_liq_jpy": 2423935
   }
  ],
  "cash_flows": [
@@ -899,22 +899,6 @@
    "entered_date": "2025-10-30"
   },
   {
-   "code": "IQV",
-   "name": "IQVIA",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 1,
-   "avg_cost": 256.88,
-   "last_price": 266.06,
-   "unrealized_usd": 9.18,
-   "unrealized_pct": 3.57,
-   "sl": 228.28,
-   "sl_gap_pct": -14.2,
-   "protected": true,
-   "entered_date": "2026-11-18"
-  },
-  {
    "code": "TXN",
    "name": "Texas Instruments",
    "modes": [
@@ -929,6 +913,22 @@
    "sl_gap_pct": -27.06,
    "protected": true,
    "entered_date": "2026-11-20"
+  },
+  {
+   "code": "IQV",
+   "name": "IQVIA",
+   "modes": [
+    "MODE B"
+   ],
+   "qty": 1,
+   "avg_cost": 256.88,
+   "last_price": 263.74,
+   "unrealized_usd": 6.86,
+   "unrealized_pct": 2.67,
+   "sl": 228.28,
+   "sl_gap_pct": -13.45,
+   "protected": true,
+   "entered_date": "2026-11-18"
   },
   {
    "code": "CF",
@@ -1067,7 +1067,8 @@
    "code": "PRU",
    "name": "Prudential Financial",
    "modes": [
-    "MODE A"
+    "MODE A",
+    "MODE B"
    ],
    "qty": 4,
    "avg_cost": 116.93,
@@ -1099,6 +1100,7 @@
    "code": "ACGL",
    "name": "Arch Capital Group",
    "modes": [
+    "MODE B",
     "MODE C"
    ],
    "qty": 4,
@@ -1115,7 +1117,8 @@
    "code": "BMY",
    "name": "Bristol Myers Squibb",
    "modes": [
-    "MODE A"
+    "MODE A",
+    "MODE B"
    ],
    "qty": 8,
    "avg_cost": 61.97,
@@ -1400,11 +1403,11 @@
    ],
    "qty": 2,
    "avg_cost": 110.35,
-   "last_price": 101.32,
-   "unrealized_usd": -18.05,
-   "unrealized_pct": -8.18,
+   "last_price": 101.33,
+   "unrealized_usd": -18.04,
+   "unrealized_pct": -8.17,
    "sl": 72.81,
-   "sl_gap_pct": -28.14,
+   "sl_gap_pct": -28.15,
    "protected": true,
    "entered_date": "2024-08-30"
   }
@@ -1417,8 +1420,18 @@
    "qty": 6,
    "limit": 82.07,
    "sl": 74.85,
-   "last_price": 83.98,
-   "gap_pct": 2.33
+   "last_price": 83.32,
+   "gap_pct": 1.52
+  },
+  {
+   "code": "UNP",
+   "name": "Union Pacific Corporation",
+   "mode": "MODE B",
+   "qty": 1,
+   "limit": 286.04,
+   "sl": 256.09,
+   "last_price": 294.0,
+   "gap_pct": 2.78
   },
   {
    "code": "PPG",
@@ -1441,24 +1454,14 @@
    "gap_pct": 2.93
   },
   {
-   "code": "MMM",
-   "name": "3M",
-   "mode": "MODE B",
-   "qty": 2,
-   "limit": 183.83,
-   "sl": 170.85,
-   "last_price": 191.49,
-   "gap_pct": 4.17
-  },
-  {
    "code": "FTV",
    "name": "Fortive",
    "mode": "MODE B",
    "qty": 3,
    "limit": 63.07,
    "sl": 57.2,
-   "last_price": 66.23,
-   "gap_pct": 5.01
+   "last_price": 67.41,
+   "gap_pct": 6.88
   }
  ],
  "fills": [
@@ -1719,8 +1722,6 @@
    "name": "State Street Corporation"
   }
  ],
- "alerts": [
-  "ACGL(MODE B): expired なのに ACGL のポジションが4株あります(矛盾状態)"
- ],
+ "alerts": [],
  "unprotected": []
 }
