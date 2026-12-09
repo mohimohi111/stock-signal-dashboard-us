@@ -1,16 +1,16 @@
 {
- "updated_jst": "2026-12-09 15:50 JST",
- "updated_et": "2026-12-09 01:50 ET",
+ "updated_jst": "2026-12-09 16:50 JST",
+ "updated_et": "2026-12-09 02:50 ET",
  "connected": true,
  "account": {
-  "net_liq_jpy": 4829651,
+  "net_liq_jpy": 4831169,
   "cash_jpy": 266658,
-  "usdjpy": 161.156,
+  "usdjpy": 161.292,
   "positions_cost_usd": 27516.73,
   "positions_value_usd": 28352.08,
   "unrealized_usd": 835.35,
   "unrealized_pct": 3.04,
-  "pending_total_usd": 1599.6,
+  "pending_total_usd": 1517.98,
   "realized_usd": 130.29,
   "realized_count": 10
  },
@@ -589,14 +589,14 @@
   },
   {
    "date": "2026-12-09",
-   "net_liq_jpy": 4829651,
+   "net_liq_jpy": 4831169,
    "cash_jpy": 266658,
-   "usdjpy": 161.156,
+   "usdjpy": 161.292,
    "positions_cost_usd": 27516.73,
    "positions_value_usd": 28352.08,
    "unrealized_usd": 835.35,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2429651
+   "adj_net_liq_jpy": 2431169
   }
  ],
  "cash_flows": [
@@ -1424,6 +1424,16 @@
    "gap_pct": 2.33
   },
   {
+   "code": "UNP",
+   "name": "Union Pacific Corporation",
+   "mode": "MODE B",
+   "qty": 1,
+   "limit": 286.04,
+   "sl": 256.09,
+   "last_price": 294.0,
+   "gap_pct": 2.78
+  },
+  {
    "code": "PPG",
    "name": "PPG Industries",
    "mode": "MODE B",
@@ -1442,16 +1452,6 @@
    "sl": 197.47,
    "last_price": 221.75,
    "gap_pct": 2.93
-  },
-  {
-   "code": "MMM",
-   "name": "3M",
-   "mode": "MODE B",
-   "qty": 2,
-   "limit": 183.83,
-   "sl": 170.85,
-   "last_price": 191.49,
-   "gap_pct": 4.17
   },
   {
    "code": "FTV",
