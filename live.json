@@ -1,16 +1,16 @@
 {
- "updated_jst": "2026-12-09 18:50 JST",
- "updated_et": "2026-12-09 04:50 ET",
+ "updated_jst": "2026-12-09 19:50 JST",
+ "updated_et": "2026-12-09 05:50 ET",
  "connected": true,
  "account": {
-  "net_liq_jpy": 4831257,
+  "net_liq_jpy": 4833353,
   "cash_jpy": 266658,
-  "usdjpy": 161.213,
+  "usdjpy": 161.279,
   "positions_cost_usd": 27516.73,
   "positions_value_usd": 28352.08,
   "unrealized_usd": 835.35,
   "unrealized_pct": 3.04,
-  "pending_total_usd": 1231.94,
+  "pending_total_usd": 1155.19,
   "realized_usd": 130.29,
   "realized_count": 10
  },
@@ -589,14 +589,14 @@
   },
   {
    "date": "2026-12-09",
-   "net_liq_jpy": 4831257,
+   "net_liq_jpy": 4833353,
    "cash_jpy": 266658,
-   "usdjpy": 161.213,
+   "usdjpy": 161.279,
    "positions_cost_usd": 27516.73,
    "positions_value_usd": 28352.08,
    "unrealized_usd": 835.35,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2431257
+   "adj_net_liq_jpy": 2433353
   }
  ],
  "cash_flows": [
@@ -1424,6 +1424,16 @@
    "gap_pct": 2.33
   },
   {
+   "code": "UNP",
+   "name": "Union Pacific Corporation",
+   "mode": "MODE B",
+   "qty": 1,
+   "limit": 286.04,
+   "sl": 256.09,
+   "last_price": 294.0,
+   "gap_pct": 2.78
+  },
+  {
    "code": "PPG",
    "name": "PPG Industries",
    "mode": "MODE B",
@@ -1434,24 +1444,14 @@
    "gap_pct": 2.81
   },
   {
-   "code": "CTAS",
-   "name": "Cintas",
+   "code": "DTE",
+   "name": "DTE Energy",
    "mode": "MODE B",
    "qty": 2,
-   "limit": 215.44,
-   "sl": 197.47,
-   "last_price": 221.75,
-   "gap_pct": 2.93
-  },
-  {
-   "code": "FTV",
-   "name": "Fortive",
-   "mode": "MODE B",
-   "qty": 3,
-   "limit": 63.07,
-   "sl": 57.2,
-   "last_price": 66.23,
-   "gap_pct": 5.01
+   "limit": 128.65,
+   "sl": 101.56,
+   "last_price": 136.62,
+   "gap_pct": 6.2
   }
  ],
  "fills": [
