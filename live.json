@@ -1,16 +1,16 @@
 {
- "updated_jst": "2026-12-09 17:50 JST",
- "updated_et": "2026-12-09 03:50 ET",
+ "updated_jst": "2026-12-09 18:50 JST",
+ "updated_et": "2026-12-09 04:50 ET",
  "connected": true,
  "account": {
-  "net_liq_jpy": 4830692,
+  "net_liq_jpy": 4831257,
   "cash_jpy": 266658,
-  "usdjpy": 161.159,
+  "usdjpy": 161.213,
   "positions_cost_usd": 27516.73,
   "positions_value_usd": 28352.08,
   "unrealized_usd": 835.35,
   "unrealized_pct": 3.04,
-  "pending_total_usd": 1517.98,
+  "pending_total_usd": 1231.94,
   "realized_usd": 130.29,
   "realized_count": 10
  },
@@ -589,14 +589,14 @@
   },
   {
    "date": "2026-12-09",
-   "net_liq_jpy": 4830692,
+   "net_liq_jpy": 4831257,
    "cash_jpy": 266658,
-   "usdjpy": 161.159,
+   "usdjpy": 161.213,
    "positions_cost_usd": 27516.73,
    "positions_value_usd": 28352.08,
    "unrealized_usd": 835.35,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2430692
+   "adj_net_liq_jpy": 2431257
   }
  ],
  "cash_flows": [
@@ -1422,16 +1422,6 @@
    "sl": 74.85,
    "last_price": 83.98,
    "gap_pct": 2.33
-  },
-  {
-   "code": "UNP",
-   "name": "Union Pacific Corporation",
-   "mode": "MODE B",
-   "qty": 1,
-   "limit": 286.04,
-   "sl": 256.09,
-   "last_price": 294.0,
-   "gap_pct": 2.78
   },
   {
    "code": "PPG",
