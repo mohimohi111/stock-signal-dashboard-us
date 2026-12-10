@@ -1,16 +1,16 @@
 {
- "updated_jst": "2026-12-10 15:00 JST",
- "updated_et": "2026-12-10 01:00 ET",
+ "updated_jst": "2026-12-10 15:50 JST",
+ "updated_et": "2026-12-10 01:50 ET",
  "connected": true,
  "account": {
-  "net_liq_jpy": 5355538,
+  "net_liq_jpy": 5348854,
   "cash_jpy": 766658,
-  "usdjpy": 160.921,
+  "usdjpy": 160.916,
   "positions_cost_usd": 27516.73,
   "positions_value_usd": 28503.22,
   "unrealized_usd": 986.49,
   "unrealized_pct": 3.59,
-  "pending_total_usd": 4554.34,
+  "pending_total_usd": 3870.98,
   "realized_usd": 130.29,
   "realized_count": 10
  },
@@ -759,17 +759,17 @@
   },
   {
    "date": "2026-12-10",
-   "net_liq_jpy": 5355538,
+   "net_liq_jpy": 5348854,
    "cash_jpy": 766658,
-   "usdjpy": 160.921,
+   "usdjpy": 160.916,
    "positions_cost_usd": 27516.73,
    "positions_value_usd": 28503.22,
    "unrealized_usd": 986.49,
    "flow_cum_jpy": 2900000,
-   "adj_net_liq_jpy": 2455538,
+   "adj_net_liq_jpy": 2448854,
    "realized_cum_usd": 130.29,
    "trade_pnl_usd": 1116.78,
-   "trade_pnl_jpy": 179713
+   "trade_pnl_jpy": 179708
   }
  ],
  "cash_flows": [
@@ -1642,14 +1642,14 @@
    "gap_pct": 4.84
   },
   {
-   "code": "ED",
-   "name": "Consolidated Edison",
+   "code": "FTV",
+   "name": "Fortive",
    "mode": "MODE B",
-   "qty": 4,
-   "limit": 111.33,
-   "sl": 99.92,
-   "last_price": 118.89,
-   "gap_pct": 6.79
+   "qty": 3,
+   "limit": 63.07,
+   "sl": 57.2,
+   "last_price": 66.92,
+   "gap_pct": 6.1
   },
   {
    "code": "LHX",
@@ -1662,6 +1662,16 @@
    "gap_pct": 7.23
   },
   {
+   "code": "EG",
+   "name": "Everest Group",
+   "mode": "MODE B",
+   "qty": 1,
+   "limit": 384.35,
+   "sl": 330.93,
+   "last_price": 412.79,
+   "gap_pct": 7.4
+  },
+  {
    "code": "KEYS",
    "name": "Keysight Technologies",
    "mode": "MODE B",
@@ -1669,16 +1679,6 @@
    "limit": null,
    "sl": 214.4,
    "last_price": 300.67,
-   "gap_pct": null
-  },
-  {
-   "code": "NRG",
-   "name": "NRG Energy",
-   "mode": "MODE B",
-   "qty": 8,
-   "limit": null,
-   "sl": 17.18,
-   "last_price": 101.45,
    "gap_pct": null
   }
  ],
