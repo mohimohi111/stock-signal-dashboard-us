@@ -1,9 +1,9 @@
 {
- "updated_jst": "2026-12-10 14:50 JST",
- "updated_et": "2026-12-10 00:50 ET",
+ "updated_jst": "2026-12-10 15:00 JST",
+ "updated_et": "2026-12-10 01:00 ET",
  "connected": true,
  "account": {
-  "net_liq_jpy": 5354620,
+  "net_liq_jpy": 5355538,
   "cash_jpy": 766658,
   "usdjpy": 160.921,
   "positions_cost_usd": 27516.73,
@@ -24,7 +24,10 @@
    "positions_value_usd": 8942.15,
    "unrealized_usd": 304.65,
    "flow_cum_jpy": 0,
-   "adj_net_liq_jpy": 2267318
+   "adj_net_liq_jpy": 2267318,
+   "realized_cum_usd": 37.12,
+   "trade_pnl_usd": 341.77,
+   "trade_pnl_jpy": 53971
   },
   {
    "date": "2026-10-17",
@@ -35,7 +38,10 @@
    "positions_value_usd": 8888.39,
    "unrealized_usd": 250.89,
    "flow_cum_jpy": 0,
-   "adj_net_liq_jpy": 2260393
+   "adj_net_liq_jpy": 2260393,
+   "realized_cum_usd": 37.12,
+   "trade_pnl_usd": 288.01,
+   "trade_pnl_jpy": 45502
   },
   {
    "date": "2026-10-18",
@@ -46,7 +52,10 @@
    "positions_value_usd": 8888.39,
    "unrealized_usd": 250.89,
    "flow_cum_jpy": 0,
-   "adj_net_liq_jpy": 2260393
+   "adj_net_liq_jpy": 2260393,
+   "realized_cum_usd": 37.12,
+   "trade_pnl_usd": 288.01,
+   "trade_pnl_jpy": 45502
   },
   {
    "date": "2026-10-19",
@@ -57,7 +66,10 @@
    "positions_value_usd": 8847.26,
    "unrealized_usd": 209.76,
    "flow_cum_jpy": 0,
-   "adj_net_liq_jpy": 2258295
+   "adj_net_liq_jpy": 2258295,
+   "realized_cum_usd": 37.12,
+   "trade_pnl_usd": 246.88,
+   "trade_pnl_jpy": 39004
   },
   {
    "date": "2026-10-20",
@@ -68,7 +80,10 @@
    "positions_value_usd": 8961.36,
    "unrealized_usd": 323.86,
    "flow_cum_jpy": 0,
-   "adj_net_liq_jpy": 2272692
+   "adj_net_liq_jpy": 2272692,
+   "realized_cum_usd": 37.12,
+   "trade_pnl_usd": 360.98,
+   "trade_pnl_jpy": 57014
   },
   {
    "date": "2026-10-21",
@@ -79,7 +94,10 @@
    "positions_value_usd": 8974.39,
    "unrealized_usd": 336.89,
    "flow_cum_jpy": 0,
-   "adj_net_liq_jpy": 2275851
+   "adj_net_liq_jpy": 2275851,
+   "realized_cum_usd": 37.12,
+   "trade_pnl_usd": 374.01,
+   "trade_pnl_jpy": 59074
   },
   {
    "date": "2026-10-22",
@@ -90,7 +108,10 @@
    "positions_value_usd": 9553.92,
    "unrealized_usd": 347.81,
    "flow_cum_jpy": 0,
-   "adj_net_liq_jpy": 2268832
+   "adj_net_liq_jpy": 2268832,
+   "realized_cum_usd": 37.12,
+   "trade_pnl_usd": 384.93,
+   "trade_pnl_jpy": 60494
   },
   {
    "date": "2026-10-23",
@@ -101,7 +122,10 @@
    "positions_value_usd": 9550.72,
    "unrealized_usd": 344.61,
    "flow_cum_jpy": 0,
-   "adj_net_liq_jpy": 2264970
+   "adj_net_liq_jpy": 2264970,
+   "realized_cum_usd": 37.12,
+   "trade_pnl_usd": 381.73,
+   "trade_pnl_jpy": 59782
   },
   {
    "date": "2026-10-24",
@@ -112,7 +136,10 @@
    "positions_value_usd": 9552.31,
    "unrealized_usd": 346.2,
    "flow_cum_jpy": 0,
-   "adj_net_liq_jpy": 2264924
+   "adj_net_liq_jpy": 2264924,
+   "realized_cum_usd": 37.12,
+   "trade_pnl_usd": 383.32,
+   "trade_pnl_jpy": 60110
   },
   {
    "date": "2026-10-25",
@@ -123,7 +150,10 @@
    "positions_value_usd": 9552.31,
    "unrealized_usd": 346.2,
    "flow_cum_jpy": 0,
-   "adj_net_liq_jpy": 2264924
+   "adj_net_liq_jpy": 2264924,
+   "realized_cum_usd": 37.12,
+   "trade_pnl_usd": 383.32,
+   "trade_pnl_jpy": 60110
   },
   {
    "date": "2026-10-26",
@@ -134,7 +164,10 @@
    "positions_value_usd": 9602.88,
    "unrealized_usd": 396.77,
    "flow_cum_jpy": 0,
-   "adj_net_liq_jpy": 2280075
+   "adj_net_liq_jpy": 2280075,
+   "realized_cum_usd": 37.12,
+   "trade_pnl_usd": 433.89,
+   "trade_pnl_jpy": 68040
   },
   {
    "date": "2026-10-27",
@@ -145,7 +178,10 @@
    "positions_value_usd": 9631.22,
    "unrealized_usd": 425.11,
    "flow_cum_jpy": 0,
-   "adj_net_liq_jpy": 2286201
+   "adj_net_liq_jpy": 2286201,
+   "realized_cum_usd": 37.12,
+   "trade_pnl_usd": 462.23,
+   "trade_pnl_jpy": 72937
   },
   {
    "date": "2026-10-28",
@@ -156,7 +192,10 @@
    "positions_value_usd": 10253.67,
    "unrealized_usd": 459.88,
    "flow_cum_jpy": 0,
-   "adj_net_liq_jpy": 2295968
+   "adj_net_liq_jpy": 2295968,
+   "realized_cum_usd": 37.12,
+   "trade_pnl_usd": 497.0,
+   "trade_pnl_jpy": 78485
   },
   {
    "date": "2026-10-29",
@@ -167,7 +206,10 @@
    "positions_value_usd": 10283.54,
    "unrealized_usd": 489.75,
    "flow_cum_jpy": 0,
-   "adj_net_liq_jpy": 2306879
+   "adj_net_liq_jpy": 2306879,
+   "realized_cum_usd": 37.12,
+   "trade_pnl_usd": 526.87,
+   "trade_pnl_jpy": 83226
   },
   {
    "date": "2026-10-30",
@@ -178,7 +220,10 @@
    "positions_value_usd": 10111.63,
    "unrealized_usd": 627.97,
    "flow_cum_jpy": 0,
-   "adj_net_liq_jpy": 2320293
+   "adj_net_liq_jpy": 2320293,
+   "realized_cum_usd": 37.12,
+   "trade_pnl_usd": 665.09,
+   "trade_pnl_jpy": 104454
   },
   {
    "date": "2026-10-31",
@@ -189,7 +234,10 @@
    "positions_value_usd": 10080.34,
    "unrealized_usd": 596.68,
    "flow_cum_jpy": 0,
-   "adj_net_liq_jpy": 2319686
+   "adj_net_liq_jpy": 2319686,
+   "realized_cum_usd": 37.12,
+   "trade_pnl_usd": 633.8,
+   "trade_pnl_jpy": 100016
   },
   {
    "date": "2026-11-01",
@@ -200,7 +248,10 @@
    "positions_value_usd": 10080.34,
    "unrealized_usd": 596.68,
    "flow_cum_jpy": 0,
-   "adj_net_liq_jpy": 2319686
+   "adj_net_liq_jpy": 2319686,
+   "realized_cum_usd": 37.12,
+   "trade_pnl_usd": 633.8,
+   "trade_pnl_jpy": 100016
   },
   {
    "date": "2026-11-02",
@@ -211,7 +262,10 @@
    "positions_value_usd": 10188.31,
    "unrealized_usd": 704.65,
    "flow_cum_jpy": 0,
-   "adj_net_liq_jpy": 2335931
+   "adj_net_liq_jpy": 2335931,
+   "realized_cum_usd": 37.12,
+   "trade_pnl_usd": 741.77,
+   "trade_pnl_jpy": 117054
   },
   {
    "date": "2026-11-03",
@@ -222,7 +276,10 @@
    "positions_value_usd": 10132.17,
    "unrealized_usd": 648.51,
    "flow_cum_jpy": 0,
-   "adj_net_liq_jpy": 2331343
+   "adj_net_liq_jpy": 2331343,
+   "realized_cum_usd": 37.12,
+   "trade_pnl_usd": 685.63,
+   "trade_pnl_jpy": 108472
   },
   {
    "date": "2026-11-04",
@@ -233,7 +290,10 @@
    "positions_value_usd": 10317.51,
    "unrealized_usd": 833.85,
    "flow_cum_jpy": 0,
-   "adj_net_liq_jpy": 2367327
+   "adj_net_liq_jpy": 2367327,
+   "realized_cum_usd": 37.12,
+   "trade_pnl_usd": 870.97,
+   "trade_pnl_jpy": 137881
   },
   {
    "date": "2026-11-05",
@@ -244,7 +304,10 @@
    "positions_value_usd": 10016.21,
    "unrealized_usd": 969.95,
    "flow_cum_jpy": 300000,
-   "adj_net_liq_jpy": 2393174
+   "adj_net_liq_jpy": 2393174,
+   "realized_cum_usd": 187.62,
+   "trade_pnl_usd": 1157.57,
+   "trade_pnl_jpy": 183404
   },
   {
    "date": "2026-11-06",
@@ -255,7 +318,10 @@
    "positions_value_usd": 11566.42,
    "unrealized_usd": 490.99,
    "flow_cum_jpy": 300000,
-   "adj_net_liq_jpy": 2332955
+   "adj_net_liq_jpy": 2332955,
+   "realized_cum_usd": 187.62,
+   "trade_pnl_usd": 678.61,
+   "trade_pnl_jpy": 107449
   },
   {
    "date": "2026-11-07",
@@ -266,7 +332,10 @@
    "positions_value_usd": 11457.54,
    "unrealized_usd": 382.11,
    "flow_cum_jpy": 300000,
-   "adj_net_liq_jpy": 2319536
+   "adj_net_liq_jpy": 2319536,
+   "realized_cum_usd": 187.62,
+   "trade_pnl_usd": 569.73,
+   "trade_pnl_jpy": 90259
   },
   {
    "date": "2026-11-08",
@@ -277,7 +346,10 @@
    "positions_value_usd": 11457.54,
    "unrealized_usd": 382.11,
    "flow_cum_jpy": 300000,
-   "adj_net_liq_jpy": 2319536
+   "adj_net_liq_jpy": 2319536,
+   "realized_cum_usd": 187.62,
+   "trade_pnl_usd": 569.73,
+   "trade_pnl_jpy": 90259
   },
   {
    "date": "2026-11-09",
@@ -288,7 +360,10 @@
    "positions_value_usd": 11699.02,
    "unrealized_usd": 623.59,
    "flow_cum_jpy": 300000,
-   "adj_net_liq_jpy": 2347421
+   "adj_net_liq_jpy": 2347421,
+   "realized_cum_usd": 187.62,
+   "trade_pnl_usd": 811.21,
+   "trade_pnl_jpy": 128516
   },
   {
    "date": "2026-11-10",
@@ -299,7 +374,10 @@
    "positions_value_usd": 11768.49,
    "unrealized_usd": 693.06,
    "flow_cum_jpy": 300000,
-   "adj_net_liq_jpy": 2369509
+   "adj_net_liq_jpy": 2369509,
+   "realized_cum_usd": 187.62,
+   "trade_pnl_usd": 880.68,
+   "trade_pnl_jpy": 139330
   },
   {
    "date": "2026-11-11",
@@ -310,7 +388,10 @@
    "positions_value_usd": 11923.33,
    "unrealized_usd": 847.9,
    "flow_cum_jpy": 300000,
-   "adj_net_liq_jpy": 2406013
+   "adj_net_liq_jpy": 2406013,
+   "realized_cum_usd": 187.62,
+   "trade_pnl_usd": 1035.52,
+   "trade_pnl_jpy": 164813
   },
   {
    "date": "2026-11-12",
@@ -321,7 +402,10 @@
    "positions_value_usd": 11985.77,
    "unrealized_usd": 910.34,
    "flow_cum_jpy": 300000,
-   "adj_net_liq_jpy": 2420481
+   "adj_net_liq_jpy": 2420481,
+   "realized_cum_usd": 187.62,
+   "trade_pnl_usd": 1097.96,
+   "trade_pnl_jpy": 175338
   },
   {
    "date": "2026-11-13",
@@ -332,7 +416,10 @@
    "positions_value_usd": 11910.68,
    "unrealized_usd": 835.25,
    "flow_cum_jpy": 300000,
-   "adj_net_liq_jpy": 2410581
+   "adj_net_liq_jpy": 2410581,
+   "realized_cum_usd": 187.62,
+   "trade_pnl_usd": 1022.87,
+   "trade_pnl_jpy": 163624
   },
   {
    "date": "2026-11-14",
@@ -343,7 +430,10 @@
    "positions_value_usd": 11893.65,
    "unrealized_usd": 818.22,
    "flow_cum_jpy": 300000,
-   "adj_net_liq_jpy": 2400822
+   "adj_net_liq_jpy": 2400822,
+   "realized_cum_usd": 187.62,
+   "trade_pnl_usd": 1005.84,
+   "trade_pnl_jpy": 160809
   },
   {
    "date": "2026-11-15",
@@ -354,7 +444,10 @@
    "positions_value_usd": 11893.65,
    "unrealized_usd": 818.22,
    "flow_cum_jpy": 300000,
-   "adj_net_liq_jpy": 2400822
+   "adj_net_liq_jpy": 2400822,
+   "realized_cum_usd": 187.62,
+   "trade_pnl_usd": 1005.84,
+   "trade_pnl_jpy": 160809
   },
   {
    "date": "2026-11-17",
@@ -365,7 +458,10 @@
    "positions_value_usd": 11765.74,
    "unrealized_usd": 690.31,
    "flow_cum_jpy": 300000,
-   "adj_net_liq_jpy": 2380302
+   "adj_net_liq_jpy": 2380302,
+   "realized_cum_usd": 187.62,
+   "trade_pnl_usd": 877.93,
+   "trade_pnl_jpy": 139819
   },
   {
    "date": "2026-11-18",
@@ -376,7 +472,10 @@
    "positions_value_usd": 13224.62,
    "unrealized_usd": 482.44,
    "flow_cum_jpy": 300000,
-   "adj_net_liq_jpy": 2346198
+   "adj_net_liq_jpy": 2346198,
+   "realized_cum_usd": 147.4,
+   "trade_pnl_usd": 629.84,
+   "trade_pnl_jpy": 100390
   },
   {
    "date": "2026-11-19",
@@ -387,7 +486,10 @@
    "positions_value_usd": 16555.51,
    "unrealized_usd": 557.38,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2358987
+   "adj_net_liq_jpy": 2358987,
+   "realized_cum_usd": 101.62,
+   "trade_pnl_usd": 659.0,
+   "trade_pnl_jpy": 105404
   },
   {
    "date": "2026-11-20",
@@ -398,7 +500,10 @@
    "positions_value_usd": 18061.11,
    "unrealized_usd": 344.48,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2299775
+   "adj_net_liq_jpy": 2299775,
+   "realized_cum_usd": 32.4,
+   "trade_pnl_usd": 376.88,
+   "trade_pnl_jpy": 59864
   },
   {
    "date": "2026-11-21",
@@ -409,7 +514,10 @@
    "positions_value_usd": 17788.89,
    "unrealized_usd": -38.2,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2237729
+   "adj_net_liq_jpy": 2237729,
+   "realized_cum_usd": 32.4,
+   "trade_pnl_usd": -5.8,
+   "trade_pnl_jpy": -921
   },
   {
    "date": "2026-11-23",
@@ -420,7 +528,10 @@
    "positions_value_usd": 21111.36,
    "unrealized_usd": 370.5,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2303477
+   "adj_net_liq_jpy": 2303477,
+   "realized_cum_usd": 32.4,
+   "trade_pnl_usd": 402.9,
+   "trade_pnl_jpy": 64346
   },
   {
    "date": "2026-11-24",
@@ -431,7 +542,10 @@
    "positions_value_usd": 20883.85,
    "unrealized_usd": 530.38,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2314793
+   "adj_net_liq_jpy": 2314793,
+   "realized_cum_usd": -25.97,
+   "trade_pnl_usd": 504.41,
+   "trade_pnl_jpy": 80272
   },
   {
    "date": "2026-11-25",
@@ -442,7 +556,10 @@
    "positions_value_usd": 21015.73,
    "unrealized_usd": 164.86,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2271358
+   "adj_net_liq_jpy": 2271358,
+   "realized_cum_usd": 74.95,
+   "trade_pnl_usd": 239.81,
+   "trade_pnl_jpy": 38196
   },
   {
    "date": "2026-11-26",
@@ -453,7 +570,10 @@
    "positions_value_usd": 21488.17,
    "unrealized_usd": 637.3,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2353266
+   "adj_net_liq_jpy": 2353266,
+   "realized_cum_usd": 74.95,
+   "trade_pnl_usd": 712.25,
+   "trade_pnl_jpy": 113427
   },
   {
    "date": "2026-11-27",
@@ -464,7 +584,10 @@
    "positions_value_usd": 21650.62,
    "unrealized_usd": 799.75,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2380496
+   "adj_net_liq_jpy": 2380496,
+   "realized_cum_usd": 74.95,
+   "trade_pnl_usd": 874.7,
+   "trade_pnl_jpy": 139482
   },
   {
    "date": "2026-11-28",
@@ -475,7 +598,10 @@
    "positions_value_usd": 21726.43,
    "unrealized_usd": 875.56,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2401421
+   "adj_net_liq_jpy": 2401421,
+   "realized_cum_usd": 74.95,
+   "trade_pnl_usd": 950.51,
+   "trade_pnl_jpy": 151621
   },
   {
    "date": "2026-11-29",
@@ -486,7 +612,10 @@
    "positions_value_usd": 21726.43,
    "unrealized_usd": 875.56,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2401421
+   "adj_net_liq_jpy": 2401421,
+   "realized_cum_usd": 74.95,
+   "trade_pnl_usd": 950.51,
+   "trade_pnl_jpy": 151621
   },
   {
    "date": "2026-11-30",
@@ -497,7 +626,10 @@
    "positions_value_usd": 21726.43,
    "unrealized_usd": 875.56,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2407496
+   "adj_net_liq_jpy": 2407496,
+   "realized_cum_usd": 74.95,
+   "trade_pnl_usd": 950.51,
+   "trade_pnl_jpy": 151621
   },
   {
    "date": "2026-12-01",
@@ -508,7 +640,10 @@
    "positions_value_usd": 21676.23,
    "unrealized_usd": 825.36,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2399199
+   "adj_net_liq_jpy": 2399199,
+   "realized_cum_usd": 74.95,
+   "trade_pnl_usd": 900.31,
+   "trade_pnl_jpy": 143876
   },
   {
    "date": "2026-12-02",
@@ -519,7 +654,10 @@
    "positions_value_usd": 24600.18,
    "unrealized_usd": 1081.35,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2460434
+   "adj_net_liq_jpy": 2460434,
+   "realized_cum_usd": 74.95,
+   "trade_pnl_usd": 1156.3,
+   "trade_pnl_jpy": 186620
   },
   {
    "date": "2026-12-03",
@@ -530,7 +668,10 @@
    "positions_value_usd": 24791.52,
    "unrealized_usd": 827.81,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2412782
+   "adj_net_liq_jpy": 2412782,
+   "realized_cum_usd": 74.95,
+   "trade_pnl_usd": 902.76,
+   "trade_pnl_jpy": 144836
   },
   {
    "date": "2026-12-04",
@@ -541,7 +682,10 @@
    "positions_value_usd": 25035.92,
    "unrealized_usd": 1072.21,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2445550
+   "adj_net_liq_jpy": 2445550,
+   "realized_cum_usd": 74.95,
+   "trade_pnl_usd": 1147.16,
+   "trade_pnl_jpy": 184741
   },
   {
    "date": "2026-12-05",
@@ -552,7 +696,10 @@
    "positions_value_usd": 24953.66,
    "unrealized_usd": 989.95,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2435558
+   "adj_net_liq_jpy": 2435558,
+   "realized_cum_usd": 74.95,
+   "trade_pnl_usd": 1064.9,
+   "trade_pnl_jpy": 171380
   },
   {
    "date": "2026-12-06",
@@ -563,7 +710,10 @@
    "positions_value_usd": 24953.66,
    "unrealized_usd": 989.95,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2435558
+   "adj_net_liq_jpy": 2435558,
+   "realized_cum_usd": 74.95,
+   "trade_pnl_usd": 1064.9,
+   "trade_pnl_jpy": 171380
   },
   {
    "date": "2026-12-07",
@@ -574,7 +724,10 @@
    "positions_value_usd": 27222.21,
    "unrealized_usd": 1002.26,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2432217
+   "adj_net_liq_jpy": 2432217,
+   "realized_cum_usd": 130.29,
+   "trade_pnl_usd": 1132.55,
+   "trade_pnl_jpy": 182267
   },
   {
    "date": "2026-12-08",
@@ -585,7 +738,10 @@
    "positions_value_usd": 27475.07,
    "unrealized_usd": 843.58,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2427812
+   "adj_net_liq_jpy": 2427812,
+   "realized_cum_usd": 130.29,
+   "trade_pnl_usd": 973.87,
+   "trade_pnl_jpy": 156476
   },
   {
    "date": "2026-12-09",
@@ -596,18 +752,24 @@
    "positions_value_usd": 28556.61,
    "unrealized_usd": 1039.88,
    "flow_cum_jpy": 2400000,
-   "adj_net_liq_jpy": 2473305
+   "adj_net_liq_jpy": 2473305,
+   "realized_cum_usd": 130.29,
+   "trade_pnl_usd": 1170.17,
+   "trade_pnl_jpy": 188679
   },
   {
    "date": "2026-12-10",
-   "net_liq_jpy": 5354620,
+   "net_liq_jpy": 5355538,
    "cash_jpy": 766658,
    "usdjpy": 160.921,
    "positions_cost_usd": 27516.73,
    "positions_value_usd": 28503.22,
    "unrealized_usd": 986.49,
    "flow_cum_jpy": 2900000,
-   "adj_net_liq_jpy": 2454620
+   "adj_net_liq_jpy": 2455538,
+   "realized_cum_usd": 130.29,
+   "trade_pnl_usd": 1116.78,
+   "trade_pnl_jpy": 179713
   }
  ],
  "cash_flows": [
