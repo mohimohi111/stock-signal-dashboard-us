@@ -1,16 +1,16 @@
 {
- "updated_jst": "2026-12-10 16:50 JST",
- "updated_et": "2026-12-10 02:50 ET",
+ "updated_jst": "2026-12-10 17:50 JST",
+ "updated_et": "2026-12-10 03:50 ET",
  "connected": true,
  "account": {
-  "net_liq_jpy": 5353619,
+  "net_liq_jpy": 5350416,
   "cash_jpy": 766658,
-  "usdjpy": 161.019,
+  "usdjpy": 161.11,
   "positions_cost_usd": 27516.73,
   "positions_value_usd": 28503.22,
   "unrealized_usd": 986.49,
   "unrealized_pct": 3.59,
-  "pending_total_usd": 4705.77,
+  "pending_total_usd": 4545.91,
   "realized_usd": 130.29,
   "realized_count": 10
  },
@@ -759,17 +759,17 @@
   },
   {
    "date": "2026-12-10",
-   "net_liq_jpy": 5353619,
+   "net_liq_jpy": 5350416,
    "cash_jpy": 766658,
-   "usdjpy": 161.019,
+   "usdjpy": 161.11,
    "positions_cost_usd": 27516.73,
    "positions_value_usd": 28503.22,
    "unrealized_usd": 986.49,
    "flow_cum_jpy": 2900000,
-   "adj_net_liq_jpy": 2453619,
+   "adj_net_liq_jpy": 2450416,
    "realized_cum_usd": 130.29,
    "trade_pnl_usd": 1116.78,
-   "trade_pnl_jpy": 179823
+   "trade_pnl_jpy": 179924
   }
  ],
  "cash_flows": [
@@ -1652,6 +1652,16 @@
    "gap_pct": 3.98
   },
   {
+   "code": "ADSK",
+   "name": "Autodesk",
+   "mode": "MODE B",
+   "qty": 3,
+   "limit": 227.29,
+   "sl": 110.18,
+   "last_price": 237.44,
+   "gap_pct": 4.47
+  },
+  {
    "code": "MMM",
    "name": "3M",
    "mode": "MODE B",
@@ -1662,24 +1672,14 @@
    "gap_pct": 4.84
   },
   {
-   "code": "EG",
-   "name": "Everest Group",
+   "code": "FTV",
+   "name": "Fortive",
    "mode": "MODE B",
-   "qty": 1,
-   "limit": 384.35,
-   "sl": 330.93,
-   "last_price": 412.79,
-   "gap_pct": 7.4
-  },
-  {
-   "code": "BEN",
-   "name": "Franklin Resources",
-   "mode": "MODE B",
-   "qty": 21,
-   "limit": 30.79,
-   "sl": 24.81,
-   "last_price": 33.83,
-   "gap_pct": 9.87
+   "qty": 3,
+   "limit": 63.07,
+   "sl": 57.2,
+   "last_price": 66.92,
+   "gap_pct": 6.1
   },
   {
    "code": "KEYS",
