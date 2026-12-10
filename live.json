@@ -1,16 +1,16 @@
 {
- "updated_jst": "2026-12-10 12:50 JST",
- "updated_et": "2026-12-09 22:50 ET",
+ "updated_jst": "2026-12-10 14:50 JST",
+ "updated_et": "2026-12-10 00:50 ET",
  "connected": true,
  "account": {
-  "net_liq_jpy": 5359659,
+  "net_liq_jpy": 5354620,
   "cash_jpy": 766658,
-  "usdjpy": 161.0,
+  "usdjpy": 160.921,
   "positions_cost_usd": 27516.73,
   "positions_value_usd": 28503.22,
   "unrealized_usd": 986.49,
   "unrealized_pct": 3.59,
-  "pending_total_usd": 4584.27,
+  "pending_total_usd": 4554.34,
   "realized_usd": 130.29,
   "realized_count": 10
  },
@@ -600,14 +600,14 @@
   },
   {
    "date": "2026-12-10",
-   "net_liq_jpy": 5359659,
+   "net_liq_jpy": 5354620,
    "cash_jpy": 766658,
-   "usdjpy": 161.0,
+   "usdjpy": 160.921,
    "positions_cost_usd": 27516.73,
    "positions_value_usd": 28503.22,
    "unrealized_usd": 986.49,
    "flow_cum_jpy": 2900000,
-   "adj_net_liq_jpy": 2459659
+   "adj_net_liq_jpy": 2454620
   }
  ],
  "cash_flows": [
@@ -1440,16 +1440,6 @@
    "gap_pct": 1.6
   },
   {
-   "code": "UNP",
-   "name": "Union Pacific Corporation",
-   "mode": "MODE B",
-   "qty": 1,
-   "limit": 286.04,
-   "sl": 256.09,
-   "last_price": 293.05,
-   "gap_pct": 2.45
-  },
-  {
    "code": "PPG",
    "name": "PPG Industries",
    "mode": "MODE B",
@@ -1490,14 +1480,14 @@
    "gap_pct": 4.84
   },
   {
-   "code": "FTV",
-   "name": "Fortive",
+   "code": "ED",
+   "name": "Consolidated Edison",
    "mode": "MODE B",
-   "qty": 3,
-   "limit": 63.07,
-   "sl": 57.2,
-   "last_price": 66.92,
-   "gap_pct": 6.1
+   "qty": 4,
+   "limit": 111.33,
+   "sl": 99.92,
+   "last_price": 118.89,
+   "gap_pct": 6.79
   },
   {
    "code": "LHX",
