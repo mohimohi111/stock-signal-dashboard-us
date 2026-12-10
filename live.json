@@ -1,16 +1,16 @@
 {
- "updated_jst": "2026-12-10 11:50 JST",
- "updated_et": "2026-12-09 21:50 ET",
+ "updated_jst": "2026-12-10 12:50 JST",
+ "updated_et": "2026-12-09 22:50 ET",
  "connected": true,
  "account": {
-  "net_liq_jpy": 5358143,
+  "net_liq_jpy": 5359659,
   "cash_jpy": 766658,
-  "usdjpy": 161.062,
+  "usdjpy": 161.0,
   "positions_cost_usd": 27516.73,
   "positions_value_usd": 28503.22,
   "unrealized_usd": 986.49,
   "unrealized_pct": 3.59,
-  "pending_total_usd": 4656.34,
+  "pending_total_usd": 4584.27,
   "realized_usd": 130.29,
   "realized_count": 10
  },
@@ -600,14 +600,14 @@
   },
   {
    "date": "2026-12-10",
-   "net_liq_jpy": 5358143,
+   "net_liq_jpy": 5359659,
    "cash_jpy": 766658,
-   "usdjpy": 161.062,
+   "usdjpy": 161.0,
    "positions_cost_usd": 27516.73,
    "positions_value_usd": 28503.22,
    "unrealized_usd": 986.49,
    "flow_cum_jpy": 2900000,
-   "adj_net_liq_jpy": 2458143
+   "adj_net_liq_jpy": 2459659
   }
  ],
  "cash_flows": [
@@ -1480,26 +1480,6 @@
    "gap_pct": 3.98
   },
   {
-   "code": "KDP",
-   "name": "Keurig Dr Pepper",
-   "mode": "MODE B",
-   "qty": 16,
-   "limit": 32.87,
-   "sl": 27.45,
-   "last_price": 34.18,
-   "gap_pct": 3.99
-  },
-  {
-   "code": "MET",
-   "name": "MetLife",
-   "mode": "MODE B",
-   "qty": 5,
-   "limit": 94.51,
-   "sl": 82.31,
-   "last_price": 99.05,
-   "gap_pct": 4.8
-  },
-  {
    "code": "MMM",
    "name": "3M",
    "mode": "MODE B",
@@ -1508,6 +1488,26 @@
    "sl": 170.85,
    "last_price": 192.73,
    "gap_pct": 4.84
+  },
+  {
+   "code": "FTV",
+   "name": "Fortive",
+   "mode": "MODE B",
+   "qty": 3,
+   "limit": 63.07,
+   "sl": 57.2,
+   "last_price": 66.92,
+   "gap_pct": 6.1
+  },
+  {
+   "code": "LHX",
+   "name": "L3Harris",
+   "mode": "MODE B",
+   "qty": 3,
+   "limit": 245.73,
+   "sl": 112.23,
+   "last_price": 263.5,
+   "gap_pct": 7.23
   },
   {
    "code": "KEYS",
