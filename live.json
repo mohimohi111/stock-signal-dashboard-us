@@ -1,18 +1,18 @@
 {
- "updated_jst": "2026-12-11 22:50 JST",
- "updated_et": "2026-12-11 08:50 ET",
+ "updated_jst": "2026-12-11 23:50 JST",
+ "updated_et": "2026-12-11 09:50 ET",
  "connected": true,
  "account": {
-  "net_liq_jpy": 5234427,
-  "cash_jpy": 223090,
+  "net_liq_jpy": 5222828,
+  "cash_jpy": 234326,
   "usdjpy": 161.178,
-  "positions_cost_usd": 30880.88,
-  "positions_value_usd": 31036.58,
-  "unrealized_usd": 155.7,
-  "unrealized_pct": 0.5,
-  "pending_total_usd": 1160.55,
-  "realized_usd": 130.29,
-  "realized_count": 10
+  "positions_cost_usd": 30717.52,
+  "positions_value_usd": 30928.84,
+  "unrealized_usd": 211.32,
+  "unrealized_pct": 0.69,
+  "pending_total_usd": 367.66,
+  "realized_usd": 83.81,
+  "realized_count": 11
  },
  "equity_history": [
   {
@@ -773,17 +773,17 @@
   },
   {
    "date": "2026-12-11",
-   "net_liq_jpy": 5234427,
-   "cash_jpy": 223090,
+   "net_liq_jpy": 5222828,
+   "cash_jpy": 234326,
    "usdjpy": 161.178,
-   "positions_cost_usd": 30880.88,
-   "positions_value_usd": 31036.58,
-   "unrealized_usd": 155.7,
+   "positions_cost_usd": 30717.52,
+   "positions_value_usd": 30928.84,
+   "unrealized_usd": 211.32,
    "flow_cum_jpy": 2900000,
-   "adj_net_liq_jpy": 2334427,
-   "realized_cum_usd": 130.29,
-   "trade_pnl_usd": 285.99,
-   "trade_pnl_jpy": 46095
+   "adj_net_liq_jpy": 2322828,
+   "realized_cum_usd": 83.81,
+   "trade_pnl_usd": 295.13,
+   "trade_pnl_jpy": 47568
   }
  ],
  "cash_flows": [
@@ -823,11 +823,11 @@
    ],
    "qty": 11,
    "avg_cost": 92.33,
-   "last_price": 109.23,
-   "unrealized_usd": 185.9,
-   "unrealized_pct": 18.3,
+   "last_price": 108.99,
+   "unrealized_usd": 183.26,
+   "unrealized_pct": 18.04,
    "sl": 87.5,
-   "sl_gap_pct": -19.89,
+   "sl_gap_pct": -19.72,
    "protected": true,
    "entered_date": "2026-03-05"
   },
@@ -839,13 +839,29 @@
    ],
    "qty": 10,
    "avg_cost": 57.51,
-   "last_price": 63.97,
-   "unrealized_usd": 64.6,
-   "unrealized_pct": 11.23,
+   "last_price": 65.44,
+   "unrealized_usd": 79.3,
+   "unrealized_pct": 13.79,
    "sl": 50.34,
-   "sl_gap_pct": -21.31,
+   "sl_gap_pct": -23.07,
    "protected": true,
    "entered_date": "2025-04-07"
+  },
+  {
+   "code": "CMG",
+   "name": "Chipotle Mexican Grill",
+   "modes": [
+    "MODE B"
+   ],
+   "qty": 22,
+   "avg_cost": 36.75,
+   "last_price": 40.61,
+   "unrealized_usd": 84.92,
+   "unrealized_pct": 10.5,
+   "sl": 6.6,
+   "sl_gap_pct": -83.75,
+   "protected": true,
+   "entered_date": "2025-10-30"
   },
   {
    "code": "CSCO",
@@ -855,11 +871,11 @@
    ],
    "qty": 7,
    "avg_cost": 105.91,
-   "last_price": 116.08,
-   "unrealized_usd": 71.19,
-   "unrealized_pct": 9.6,
+   "last_price": 116.01,
+   "unrealized_usd": 70.7,
+   "unrealized_pct": 9.54,
    "sl": 81.17,
-   "sl_gap_pct": -30.07,
+   "sl_gap_pct": -30.03,
    "protected": true,
    "entered_date": "2026-09-22"
   },
@@ -872,29 +888,29 @@
    ],
    "qty": 1,
    "avg_cost": 576.3,
-   "last_price": 618.35,
-   "unrealized_usd": 42.05,
-   "unrealized_pct": 7.3,
+   "last_price": 614.92,
+   "unrealized_usd": 38.62,
+   "unrealized_pct": 6.7,
    "sl": 459.9,
-   "sl_gap_pct": -25.62,
+   "sl_gap_pct": -25.21,
    "protected": true,
    "entered_date": "2026-11-18"
   },
   {
-   "code": "CMG",
-   "name": "Chipotle Mexican Grill",
+   "code": "MCD",
+   "name": "McDonald's",
    "modes": [
     "MODE B"
    ],
-   "qty": 22,
-   "avg_cost": 36.75,
-   "last_price": 39.4,
-   "unrealized_usd": 58.3,
-   "unrealized_pct": 7.21,
-   "sl": 6.6,
-   "sl_gap_pct": -83.25,
+   "qty": 3,
+   "avg_cost": 268.44,
+   "last_price": 285.95,
+   "unrealized_usd": 52.52,
+   "unrealized_pct": 6.52,
+   "sl": 194.9,
+   "sl_gap_pct": -31.84,
    "protected": true,
-   "entered_date": "2025-10-30"
+   "entered_date": "2026-06-25"
   },
   {
    "code": "ALL",
@@ -904,11 +920,11 @@
    ],
    "qty": 2,
    "avg_cost": 243.72,
-   "last_price": 260.53,
-   "unrealized_usd": 33.62,
-   "unrealized_pct": 6.9,
+   "last_price": 258.92,
+   "unrealized_usd": 30.4,
+   "unrealized_pct": 6.24,
    "sl": 209.23,
-   "sl_gap_pct": -19.69,
+   "sl_gap_pct": -19.19,
    "protected": true,
    "entered_date": "2026-09-22"
   },
@@ -920,61 +936,13 @@
    ],
    "qty": 2,
    "avg_cost": 282.76,
-   "last_price": 300.02,
-   "unrealized_usd": 34.52,
-   "unrealized_pct": 6.1,
+   "last_price": 297.61,
+   "unrealized_usd": 29.7,
+   "unrealized_pct": 5.25,
    "sl": 219.15,
-   "sl_gap_pct": -26.95,
+   "sl_gap_pct": -26.36,
    "protected": true,
    "entered_date": "2026-09-24"
-  },
-  {
-   "code": "BEN",
-   "name": "Franklin Resources",
-   "modes": [
-    "MODE A"
-   ],
-   "qty": 21,
-   "avg_cost": 30.59,
-   "last_price": 32.34,
-   "unrealized_usd": 36.75,
-   "unrealized_pct": 5.72,
-   "sl": 24.81,
-   "sl_gap_pct": -23.28,
-   "protected": true,
-   "entered_date": "2026-10-14"
-  },
-  {
-   "code": "MCD",
-   "name": "McDonald's",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 3,
-   "avg_cost": 268.44,
-   "last_price": 283.32,
-   "unrealized_usd": 44.64,
-   "unrealized_pct": 5.54,
-   "sl": 194.9,
-   "sl_gap_pct": -31.21,
-   "protected": true,
-   "entered_date": "2026-06-25"
-  },
-  {
-   "code": "OKE",
-   "name": "Oneok",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 6,
-   "avg_cost": 88.11,
-   "last_price": 92.15,
-   "unrealized_usd": 24.24,
-   "unrealized_pct": 4.59,
-   "sl": 75.45,
-   "sl_gap_pct": -18.12,
-   "protected": true,
-   "entered_date": "2026-11-19"
   },
   {
    "code": "HAS",
@@ -984,46 +952,29 @@
    ],
    "qty": 8,
    "avg_cost": 112.32,
-   "last_price": 117.33,
-   "unrealized_usd": 40.08,
-   "unrealized_pct": 4.46,
+   "last_price": 118.17,
+   "unrealized_usd": 46.8,
+   "unrealized_pct": 5.21,
    "sl": 99.94,
-   "sl_gap_pct": -14.82,
+   "sl_gap_pct": -15.43,
    "protected": true,
    "entered_date": "2026-12-03"
   },
   {
-   "code": "DOV",
-   "name": "Dover Corporation",
+   "code": "BEN",
+   "name": "Franklin Resources",
    "modes": [
-    "MODE A",
-    "MODE B"
+    "MODE A"
    ],
-   "qty": 4,
-   "avg_cost": 187.61,
-   "last_price": 195.63,
-   "unrealized_usd": 32.08,
-   "unrealized_pct": 4.27,
-   "sl": 172.26,
-   "sl_gap_pct": -11.95,
-   "protected": true,
-   "entered_date": "2026-03-09"
-  },
-  {
-   "code": "KMI",
-   "name": "Kinder Morgan",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 16,
-   "avg_cost": 30.97,
+   "qty": 21,
+   "avg_cost": 30.59,
    "last_price": 32.03,
-   "unrealized_usd": 16.96,
-   "unrealized_pct": 3.42,
-   "sl": 27.15,
-   "sl_gap_pct": -15.24,
+   "unrealized_usd": 30.14,
+   "unrealized_pct": 4.69,
+   "sl": 24.81,
+   "sl_gap_pct": -22.53,
    "protected": true,
-   "entered_date": "2026-11-20"
+   "entered_date": "2026-10-14"
   },
   {
    "code": "CPRT",
@@ -1034,13 +985,30 @@
    ],
    "qty": 23,
    "avg_cost": 31.03,
-   "last_price": 31.95,
-   "unrealized_usd": 21.16,
-   "unrealized_pct": 2.96,
+   "last_price": 32.24,
+   "unrealized_usd": 27.72,
+   "unrealized_pct": 3.88,
    "sl": 7.92,
-   "sl_gap_pct": -75.21,
+   "sl_gap_pct": -75.43,
    "protected": true,
    "entered_date": "2026-02-20"
+  },
+  {
+   "code": "DOV",
+   "name": "Dover Corporation",
+   "modes": [
+    "MODE A",
+    "MODE B"
+   ],
+   "qty": 4,
+   "avg_cost": 187.61,
+   "last_price": 194.08,
+   "unrealized_usd": 25.88,
+   "unrealized_pct": 3.45,
+   "sl": 172.26,
+   "sl_gap_pct": -11.24,
+   "protected": true,
+   "entered_date": "2026-03-09"
   },
   {
    "code": "SRE",
@@ -1050,11 +1018,11 @@
    ],
    "qty": 7,
    "avg_cost": 76.83,
-   "last_price": 78.89,
-   "unrealized_usd": 14.42,
-   "unrealized_pct": 2.68,
+   "last_price": 79.3,
+   "unrealized_usd": 17.29,
+   "unrealized_pct": 3.21,
    "sl": 72.14,
-   "sl_gap_pct": -8.56,
+   "sl_gap_pct": -9.03,
    "protected": true,
    "entered_date": "2026-11-23"
   },
@@ -1067,30 +1035,77 @@
    ],
    "qty": 1,
    "avg_cost": 314.75,
-   "last_price": 321.31,
-   "unrealized_usd": 6.56,
-   "unrealized_pct": 2.08,
+   "last_price": 320.95,
+   "unrealized_usd": 6.2,
+   "unrealized_pct": 1.97,
    "sl": 289.67,
-   "sl_gap_pct": -9.85,
+   "sl_gap_pct": -9.75,
    "protected": true,
    "entered_date": "2026-09-09"
   },
   {
-   "code": "CF",
-   "name": "CF Industries",
+   "code": "TXN",
+   "name": "Texas Instruments",
    "modes": [
-    "MODE B",
-    "MODE A"
+    "MODE B"
    ],
-   "qty": 7,
-   "avg_cost": 114.19,
-   "last_price": 115.57,
-   "unrealized_usd": 9.66,
-   "unrealized_pct": 1.21,
-   "sl": 87.61,
-   "sl_gap_pct": -24.19,
+   "qty": 3,
+   "avg_cost": 267.85,
+   "last_price": 272.93,
+   "unrealized_usd": 15.24,
+   "unrealized_pct": 1.9,
+   "sl": 201.43,
+   "sl_gap_pct": -26.2,
    "protected": true,
-   "entered_date": "2026-04-20"
+   "entered_date": "2026-11-20"
+  },
+  {
+   "code": "KMI",
+   "name": "Kinder Morgan",
+   "modes": [
+    "MODE B"
+   ],
+   "qty": 16,
+   "avg_cost": 30.97,
+   "last_price": 31.5,
+   "unrealized_usd": 8.48,
+   "unrealized_pct": 1.71,
+   "sl": 27.15,
+   "sl_gap_pct": -13.81,
+   "protected": true,
+   "entered_date": "2026-11-20"
+  },
+  {
+   "code": "PPG",
+   "name": "PPG Industries",
+   "modes": [
+    "MODE B"
+   ],
+   "qty": 1,
+   "avg_cost": 119.78,
+   "last_price": 121.61,
+   "unrealized_usd": 1.83,
+   "unrealized_pct": 1.53,
+   "sl": 110.0,
+   "sl_gap_pct": -9.55,
+   "protected": true,
+   "entered_date": "2026-12-10"
+  },
+  {
+   "code": "KDP",
+   "name": "Keurig Dr Pepper",
+   "modes": [
+    "MODE B"
+   ],
+   "qty": 16,
+   "avg_cost": 32.89,
+   "last_price": 33.23,
+   "unrealized_usd": 5.48,
+   "unrealized_pct": 1.04,
+   "sl": 27.45,
+   "sl_gap_pct": -17.4,
+   "protected": true,
+   "entered_date": "2026-12-10"
   },
   {
    "code": "INCY",
@@ -1101,62 +1116,13 @@
    ],
    "qty": 2,
    "avg_cost": 115.38,
-   "last_price": 116.45,
-   "unrealized_usd": 2.14,
-   "unrealized_pct": 0.93,
+   "last_price": 116.48,
+   "unrealized_usd": 2.2,
+   "unrealized_pct": 0.95,
    "sl": 99.71,
-   "sl_gap_pct": -14.38,
+   "sl_gap_pct": -14.4,
    "protected": true,
    "entered_date": "2026-10-02"
-  },
-  {
-   "code": "TXN",
-   "name": "Texas Instruments",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 3,
-   "avg_cost": 267.85,
-   "last_price": 269.79,
-   "unrealized_usd": 5.82,
-   "unrealized_pct": 0.72,
-   "sl": 201.43,
-   "sl_gap_pct": -25.34,
-   "protected": true,
-   "entered_date": "2026-11-20"
-  },
-  {
-   "code": "KDP",
-   "name": "Keurig Dr Pepper",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 16,
-   "avg_cost": 32.89,
-   "last_price": 33.09,
-   "unrealized_usd": 3.2,
-   "unrealized_pct": 0.61,
-   "sl": 27.45,
-   "sl_gap_pct": -17.04,
-   "protected": true,
-   "entered_date": "2026-12-10"
-  },
-  {
-   "code": "UHS",
-   "name": "Universal Health Services",
-   "modes": [
-    "MODE A",
-    "MODE B"
-   ],
-   "qty": 4,
-   "avg_cost": 177.58,
-   "last_price": 178.3,
-   "unrealized_usd": 2.88,
-   "unrealized_pct": 0.41,
-   "sl": 149.61,
-   "sl_gap_pct": -16.09,
-   "protected": true,
-   "entered_date": "2026-12-01"
   },
   {
    "code": "HSIC",
@@ -1167,30 +1133,30 @@
    ],
    "qty": 10,
    "avg_cost": 84.92,
-   "last_price": 84.92,
-   "unrealized_usd": -0.0,
-   "unrealized_pct": -0.0,
+   "last_price": 85.7,
+   "unrealized_usd": 7.8,
+   "unrealized_pct": 0.92,
    "sl": 76.65,
-   "sl_gap_pct": -9.74,
+   "sl_gap_pct": -10.56,
    "protected": true,
    "entered_date": "2026-09-17"
   },
   {
-   "code": "NTAP",
-   "name": "NetApp",
+   "code": "UHS",
+   "name": "Universal Health Services",
    "modes": [
     "MODE A",
     "MODE B"
    ],
-   "qty": 9,
-   "avg_cost": 172.95,
-   "last_price": 172.75,
-   "unrealized_usd": -1.8,
-   "unrealized_pct": -0.12,
-   "sl": 104.96,
-   "sl_gap_pct": -39.24,
+   "qty": 4,
+   "avg_cost": 177.58,
+   "last_price": 179.01,
+   "unrealized_usd": 5.72,
+   "unrealized_pct": 0.81,
+   "sl": 149.61,
+   "sl_gap_pct": -16.42,
    "protected": true,
-   "entered_date": "2026-11-05"
+   "entered_date": "2026-12-01"
   },
   {
    "code": "ZTS",
@@ -1200,13 +1166,61 @@
    ],
    "qty": 6,
    "avg_cost": 81.94,
-   "last_price": 81.82,
-   "unrealized_usd": -0.72,
-   "unrealized_pct": -0.15,
+   "last_price": 82.58,
+   "unrealized_usd": 3.87,
+   "unrealized_pct": 0.79,
    "sl": 74.85,
-   "sl_gap_pct": -8.52,
+   "sl_gap_pct": -9.37,
    "protected": true,
    "entered_date": "2026-12-10"
+  },
+  {
+   "code": "IQV",
+   "name": "IQVIA",
+   "modes": [
+    "MODE B"
+   ],
+   "qty": 1,
+   "avg_cost": 256.88,
+   "last_price": 257.89,
+   "unrealized_usd": 1.01,
+   "unrealized_pct": 0.39,
+   "sl": 228.28,
+   "sl_gap_pct": -11.48,
+   "protected": true,
+   "entered_date": "2026-11-18"
+  },
+  {
+   "code": "WMB",
+   "name": "Williams Companies",
+   "modes": [
+    "MODE B"
+   ],
+   "qty": 8,
+   "avg_cost": 69.51,
+   "last_price": 69.69,
+   "unrealized_usd": 1.44,
+   "unrealized_pct": 0.26,
+   "sl": 58.59,
+   "sl_gap_pct": -15.93,
+   "protected": true,
+   "entered_date": null
+  },
+  {
+   "code": "MDLZ",
+   "name": "Mondelez International",
+   "modes": [
+    "MODE B"
+   ],
+   "qty": 8,
+   "avg_cost": 65.98,
+   "last_price": 66.07,
+   "unrealized_usd": 0.72,
+   "unrealized_pct": 0.14,
+   "sl": 55.4,
+   "sl_gap_pct": -16.15,
+   "protected": true,
+   "entered_date": null
   },
   {
    "code": "AME",
@@ -1216,13 +1230,45 @@
    ],
    "qty": 2,
    "avg_cost": 225.73,
-   "last_price": 224.42,
-   "unrealized_usd": -2.62,
-   "unrealized_pct": -0.58,
+   "last_price": 225.68,
+   "unrealized_usd": -0.1,
+   "unrealized_pct": -0.02,
    "sl": 189.95,
-   "sl_gap_pct": -15.36,
+   "sl_gap_pct": -15.83,
    "protected": true,
    "entered_date": "2026-11-05"
+  },
+  {
+   "code": "AKAM",
+   "name": "Akamai Technologies",
+   "modes": [
+    "MODE B"
+   ],
+   "qty": 6,
+   "avg_cost": 109.17,
+   "last_price": 109.01,
+   "unrealized_usd": -0.96,
+   "unrealized_pct": -0.15,
+   "sl": 76.52,
+   "sl_gap_pct": -29.8,
+   "protected": true,
+   "entered_date": "2026-12-07"
+  },
+  {
+   "code": "OKE",
+   "name": "Oneok",
+   "modes": [
+    "MODE B"
+   ],
+   "qty": 6,
+   "avg_cost": 88.11,
+   "last_price": 87.94,
+   "unrealized_usd": -1.02,
+   "unrealized_pct": -0.19,
+   "sl": 75.45,
+   "sl_gap_pct": -14.2,
+   "protected": true,
+   "entered_date": "2026-11-19"
   },
   {
    "code": "PYPL",
@@ -1233,77 +1279,13 @@
    ],
    "qty": 10,
    "avg_cost": 54.88,
-   "last_price": 54.56,
-   "unrealized_usd": -3.2,
-   "unrealized_pct": -0.58,
+   "last_price": 54.72,
+   "unrealized_usd": -1.6,
+   "unrealized_pct": -0.29,
    "sl": 46.98,
-   "sl_gap_pct": -13.89,
+   "sl_gap_pct": -14.14,
    "protected": true,
    "entered_date": "2026-09-11"
-  },
-  {
-   "code": "UNP",
-   "name": "Union Pacific Corporation",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 1,
-   "avg_cost": 286.39,
-   "last_price": 284.58,
-   "unrealized_usd": -1.81,
-   "unrealized_pct": -0.63,
-   "sl": 256.09,
-   "sl_gap_pct": -10.01,
-   "protected": true,
-   "entered_date": "2026-09-21"
-  },
-  {
-   "code": "IQV",
-   "name": "IQVIA",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 1,
-   "avg_cost": 256.88,
-   "last_price": 254.99,
-   "unrealized_usd": -1.89,
-   "unrealized_pct": -0.74,
-   "sl": 228.28,
-   "sl_gap_pct": -10.47,
-   "protected": true,
-   "entered_date": "2026-11-18"
-  },
-  {
-   "code": "MDLZ",
-   "name": "Mondelez International",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 8,
-   "avg_cost": 65.98,
-   "last_price": 65.34,
-   "unrealized_usd": -5.12,
-   "unrealized_pct": -0.97,
-   "sl": 55.4,
-   "sl_gap_pct": -15.21,
-   "protected": true,
-   "entered_date": null
-  },
-  {
-   "code": "AKAM",
-   "name": "Akamai Technologies",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 6,
-   "avg_cost": 109.17,
-   "last_price": 107.94,
-   "unrealized_usd": -7.38,
-   "unrealized_pct": -1.13,
-   "sl": 76.52,
-   "sl_gap_pct": -29.11,
-   "protected": true,
-   "entered_date": "2026-12-07"
   },
   {
    "code": "GRMN",
@@ -1314,13 +1296,29 @@
    ],
    "qty": 1,
    "avg_cost": 281.18,
-   "last_price": 277.92,
-   "unrealized_usd": -3.26,
-   "unrealized_pct": -1.16,
+   "last_price": 279.71,
+   "unrealized_usd": -1.47,
+   "unrealized_pct": -0.52,
    "sl": 243.0,
-   "sl_gap_pct": -12.56,
+   "sl_gap_pct": -13.12,
    "protected": true,
    "entered_date": "2026-09-01"
+  },
+  {
+   "code": "UNP",
+   "name": "Union Pacific Corporation",
+   "modes": [
+    "MODE B"
+   ],
+   "qty": 1,
+   "avg_cost": 286.39,
+   "last_price": 284.14,
+   "unrealized_usd": -2.25,
+   "unrealized_pct": -0.79,
+   "sl": 256.09,
+   "sl_gap_pct": -9.87,
+   "protected": true,
+   "entered_date": "2026-09-21"
   },
   {
    "code": "AEP",
@@ -1330,29 +1328,45 @@
    ],
    "qty": 3,
    "avg_cost": 125.62,
-   "last_price": 124.07,
-   "unrealized_usd": -4.65,
-   "unrealized_pct": -1.23,
+   "last_price": 124.58,
+   "unrealized_usd": -3.12,
+   "unrealized_pct": -0.83,
    "sl": 111.14,
-   "sl_gap_pct": -10.42,
+   "sl_gap_pct": -10.79,
    "protected": true,
    "entered_date": "2026-06-01"
   },
   {
-   "code": "PPG",
-   "name": "PPG Industries",
+   "code": "JBHT",
+   "name": "J.B. Hunt",
    "modes": [
-    "MODE B"
+    "MODE A"
    ],
    "qty": 1,
-   "avg_cost": 119.78,
-   "last_price": 118.14,
-   "unrealized_usd": -1.64,
-   "unrealized_pct": -1.37,
-   "sl": 110.0,
-   "sl_gap_pct": -6.89,
+   "avg_cost": 220.88,
+   "last_price": 217.32,
+   "unrealized_usd": -3.56,
+   "unrealized_pct": -1.61,
+   "sl": 146.8,
+   "sl_gap_pct": -32.45,
    "protected": true,
-   "entered_date": "2026-12-10"
+   "entered_date": "2026-10-01"
+  },
+  {
+   "code": "JCI",
+   "name": "Johnson Controls",
+   "modes": [
+    "MODE A"
+   ],
+   "qty": 4,
+   "avg_cost": 136.38,
+   "last_price": 133.9,
+   "unrealized_usd": -9.9,
+   "unrealized_pct": -1.81,
+   "sl": 112.17,
+   "sl_gap_pct": -16.23,
+   "protected": true,
+   "entered_date": "2026-11-05"
   },
   {
    "code": "BMY",
@@ -1363,30 +1377,46 @@
    ],
    "qty": 8,
    "avg_cost": 61.97,
-   "last_price": 61.0,
-   "unrealized_usd": -7.76,
-   "unrealized_pct": -1.57,
+   "last_price": 60.78,
+   "unrealized_usd": -9.56,
+   "unrealized_pct": -1.93,
    "sl": 55.04,
-   "sl_gap_pct": -9.77,
+   "sl_gap_pct": -9.44,
    "protected": true,
    "entered_date": "2026-09-23"
   },
   {
-   "code": "NRG",
-   "name": "NRG Energy",
+   "code": "NTAP",
+   "name": "NetApp",
    "modes": [
     "MODE A",
     "MODE B"
    ],
-   "qty": 8,
-   "avg_cost": 99.88,
-   "last_price": 98.23,
-   "unrealized_usd": -13.2,
-   "unrealized_pct": -1.65,
-   "sl": 17.18,
-   "sl_gap_pct": -82.51,
+   "qty": 9,
+   "avg_cost": 172.95,
+   "last_price": 169.61,
+   "unrealized_usd": -30.06,
+   "unrealized_pct": -1.93,
+   "sl": 104.96,
+   "sl_gap_pct": -38.12,
    "protected": true,
-   "entered_date": "2026-09-18"
+   "entered_date": "2026-11-05"
+  },
+  {
+   "code": "KEYS",
+   "name": "Keysight Technologies",
+   "modes": [
+    "MODE B"
+   ],
+   "qty": 2,
+   "avg_cost": 296.13,
+   "last_price": 290.3,
+   "unrealized_usd": -11.66,
+   "unrealized_pct": -1.97,
+   "sl": 214.4,
+   "sl_gap_pct": -26.15,
+   "protected": true,
+   "entered_date": "2026-12-10"
   },
   {
    "code": "ACGL",
@@ -1397,29 +1427,29 @@
    ],
    "qty": 4,
    "avg_cost": 104.38,
-   "last_price": 102.33,
-   "unrealized_usd": -8.2,
-   "unrealized_pct": -1.96,
+   "last_price": 102.16,
+   "unrealized_usd": -8.88,
+   "unrealized_pct": -2.13,
    "sl": 94.94,
-   "sl_gap_pct": -7.22,
+   "sl_gap_pct": -7.07,
    "protected": true,
    "entered_date": "2025-04-07"
   },
   {
-   "code": "JCI",
-   "name": "Johnson Controls",
+   "code": "AMZN",
+   "name": "Amazon",
    "modes": [
-    "MODE A"
+    "MODE B"
    ],
-   "qty": 4,
-   "avg_cost": 136.38,
-   "last_price": 133.64,
-   "unrealized_usd": -10.96,
-   "unrealized_pct": -2.01,
-   "sl": 112.17,
-   "sl_gap_pct": -16.07,
+   "qty": 1,
+   "avg_cost": 258.15,
+   "last_price": 251.77,
+   "unrealized_usd": -6.38,
+   "unrealized_pct": -2.47,
+   "sl": 228.4,
+   "sl_gap_pct": -9.28,
    "protected": true,
-   "entered_date": "2026-11-05"
+   "entered_date": "2026-11-19"
   },
   {
    "code": "MNST",
@@ -1430,29 +1460,30 @@
    ],
    "qty": 13,
    "avg_cost": 43.92,
-   "last_price": 42.82,
-   "unrealized_usd": -14.3,
-   "unrealized_pct": -2.5,
+   "last_price": 42.81,
+   "unrealized_usd": -14.43,
+   "unrealized_pct": -2.53,
    "sl": 38.58,
-   "sl_gap_pct": -9.9,
+   "sl_gap_pct": -9.88,
    "protected": true,
    "entered_date": "2026-09-02"
   },
   {
-   "code": "CVX",
-   "name": "Chevron Corporation",
+   "code": "CF",
+   "name": "CF Industries",
    "modes": [
+    "MODE B",
     "MODE A"
    ],
-   "qty": 2,
-   "avg_cost": 216.07,
-   "last_price": 210.08,
-   "unrealized_usd": -11.98,
-   "unrealized_pct": -2.77,
-   "sl": 192.41,
-   "sl_gap_pct": -8.41,
+   "qty": 7,
+   "avg_cost": 114.19,
+   "last_price": 111.22,
+   "unrealized_usd": -20.76,
+   "unrealized_pct": -2.6,
+   "sl": 87.61,
+   "sl_gap_pct": -21.23,
    "protected": true,
-   "entered_date": "2026-12-03"
+   "entered_date": "2026-04-20"
   },
   {
    "code": "ELV",
@@ -1462,29 +1493,46 @@
    ],
    "qty": 1,
    "avg_cost": 388.52,
-   "last_price": 377.63,
-   "unrealized_usd": -10.89,
-   "unrealized_pct": -2.8,
+   "last_price": 377.28,
+   "unrealized_usd": -11.24,
+   "unrealized_pct": -2.89,
    "sl": 325.65,
-   "sl_gap_pct": -13.76,
+   "sl_gap_pct": -13.69,
    "protected": true,
    "entered_date": "2026-11-19"
   },
   {
-   "code": "KEYS",
-   "name": "Keysight Technologies",
+   "code": "NRG",
+   "name": "NRG Energy",
+   "modes": [
+    "MODE A",
+    "MODE B"
+   ],
+   "qty": 8,
+   "avg_cost": 99.88,
+   "last_price": 96.95,
+   "unrealized_usd": -23.44,
+   "unrealized_pct": -2.93,
+   "sl": 17.18,
+   "sl_gap_pct": -82.28,
+   "protected": true,
+   "entered_date": "2026-09-18"
+  },
+  {
+   "code": "PM",
+   "name": "Philip Morris International",
    "modes": [
     "MODE B"
    ],
    "qty": 2,
-   "avg_cost": 296.13,
-   "last_price": 287.78,
-   "unrealized_usd": -16.7,
-   "unrealized_pct": -2.82,
-   "sl": 214.4,
-   "sl_gap_pct": -25.5,
+   "avg_cost": 188.98,
+   "last_price": 182.57,
+   "unrealized_usd": -12.82,
+   "unrealized_pct": -3.39,
+   "sl": 166.48,
+   "sl_gap_pct": -8.81,
    "protected": true,
-   "entered_date": "2026-12-10"
+   "entered_date": "2026-11-20"
   },
   {
    "code": "WST",
@@ -1495,45 +1543,13 @@
    ],
    "qty": 2,
    "avg_cost": 376.85,
-   "last_price": 365.01,
-   "unrealized_usd": -23.68,
-   "unrealized_pct": -3.14,
+   "last_price": 363.39,
+   "unrealized_usd": -26.92,
+   "unrealized_pct": -3.57,
    "sl": 336.82,
-   "sl_gap_pct": -7.72,
+   "sl_gap_pct": -7.31,
    "protected": true,
    "entered_date": "2026-11-25"
-  },
-  {
-   "code": "AMZN",
-   "name": "Amazon",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 1,
-   "avg_cost": 258.15,
-   "last_price": 249.89,
-   "unrealized_usd": -8.26,
-   "unrealized_pct": -3.2,
-   "sl": 228.4,
-   "sl_gap_pct": -8.6,
-   "protected": true,
-   "entered_date": "2026-11-19"
-  },
-  {
-   "code": "PM",
-   "name": "Philip Morris International",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 2,
-   "avg_cost": 188.98,
-   "last_price": 181.91,
-   "unrealized_usd": -14.14,
-   "unrealized_pct": -3.74,
-   "sl": 166.48,
-   "sl_gap_pct": -8.48,
-   "protected": true,
-   "entered_date": "2026-11-20"
   },
   {
    "code": "CINF",
@@ -1543,113 +1559,13 @@
    ],
    "qty": 2,
    "avg_cost": 187.83,
-   "last_price": 180.66,
-   "unrealized_usd": -14.34,
-   "unrealized_pct": -3.82,
+   "last_price": 180.07,
+   "unrealized_usd": -15.52,
+   "unrealized_pct": -4.13,
    "sl": 156.43,
-   "sl_gap_pct": -13.41,
+   "sl_gap_pct": -13.13,
    "protected": true,
    "entered_date": null
-  },
-  {
-   "code": "DXCM",
-   "name": "Dexcom",
-   "modes": [
-    "MODE A"
-   ],
-   "qty": 7,
-   "avg_cost": 81.23,
-   "last_price": 76.08,
-   "unrealized_usd": -36.05,
-   "unrealized_pct": -6.34,
-   "sl": 69.77,
-   "sl_gap_pct": -8.29,
-   "protected": true,
-   "entered_date": "2026-10-21"
-  },
-  {
-   "code": "PRU",
-   "name": "Prudential Financial",
-   "modes": [
-    "MODE A",
-    "MODE B"
-   ],
-   "qty": 4,
-   "avg_cost": 116.93,
-   "last_price": 109.08,
-   "unrealized_usd": -31.4,
-   "unrealized_pct": -6.71,
-   "sl": 104.9,
-   "sl_gap_pct": -3.83,
-   "protected": true,
-   "entered_date": "2026-09-16"
-  },
-  {
-   "code": "SWK",
-   "name": "Stanley Black & Decker",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 2,
-   "avg_cost": 107.68,
-   "last_price": 100.16,
-   "unrealized_usd": -15.04,
-   "unrealized_pct": -6.98,
-   "sl": 92.35,
-   "sl_gap_pct": -7.8,
-   "protected": true,
-   "entered_date": "2026-11-25"
-  },
-  {
-   "code": "BX",
-   "name": "Blackstone Inc.",
-   "modes": [
-    "MODE A",
-    "MODE B"
-   ],
-   "qty": 5,
-   "avg_cost": 121.86,
-   "last_price": 112.44,
-   "unrealized_usd": -47.1,
-   "unrealized_pct": -7.73,
-   "sl": 86.93,
-   "sl_gap_pct": -22.69,
-   "protected": true,
-   "entered_date": "2025-03-07"
-  },
-  {
-   "code": "ZBRA",
-   "name": "Zebra Technologies",
-   "modes": [
-    "MODE A",
-    "MODE B"
-   ],
-   "qty": 1,
-   "avg_cost": 332.76,
-   "last_price": 305.84,
-   "unrealized_usd": -26.92,
-   "unrealized_pct": -8.09,
-   "sl": 103.69,
-   "sl_gap_pct": -66.1,
-   "protected": true,
-   "entered_date": "2024-08-30"
-  },
-  {
-   "code": "MSFT",
-   "name": "Microsoft",
-   "modes": [
-    "MODE A",
-    "MODE B"
-   ],
-   "qty": 2,
-   "avg_cost": 481.11,
-   "last_price": 441.6,
-   "unrealized_usd": -79.02,
-   "unrealized_pct": -8.21,
-   "sl": 432.7,
-   "sl_gap_pct": -2.02,
-   "protected": true,
-   "entered_date": "2026-11-25"
   },
   {
    "code": "LULU",
@@ -1660,30 +1576,112 @@
    ],
    "qty": 2,
    "avg_cost": 102.74,
-   "last_price": 94.18,
-   "unrealized_usd": -17.12,
-   "unrealized_pct": -8.33,
+   "last_price": 97.29,
+   "unrealized_usd": -10.9,
+   "unrealized_pct": -5.3,
    "sl": 62.26,
-   "sl_gap_pct": -33.89,
+   "sl_gap_pct": -36.01,
    "protected": true,
    "entered_date": "2024-08-30"
   },
   {
-   "code": "USB",
-   "name": "U.S. Bancorp",
+   "code": "SWK",
+   "name": "Stanley Black & Decker",
+   "modes": [
+    "MODE B"
+   ],
+   "qty": 2,
+   "avg_cost": 107.68,
+   "last_price": 101.74,
+   "unrealized_usd": -11.88,
+   "unrealized_pct": -5.52,
+   "sl": 92.35,
+   "sl_gap_pct": -9.23,
+   "protected": true,
+   "entered_date": "2026-11-25"
+  },
+  {
+   "code": "DXCM",
+   "name": "Dexcom",
+   "modes": [
+    "MODE A"
+   ],
+   "qty": 7,
+   "avg_cost": 81.23,
+   "last_price": 76.72,
+   "unrealized_usd": -31.57,
+   "unrealized_pct": -5.55,
+   "sl": 69.77,
+   "sl_gap_pct": -9.06,
+   "protected": true,
+   "entered_date": "2026-10-21"
+  },
+  {
+   "code": "BX",
+   "name": "Blackstone Inc.",
    "modes": [
     "MODE A",
     "MODE B"
    ],
-   "qty": 16,
-   "avg_cost": 58.77,
-   "last_price": 53.42,
-   "unrealized_usd": -85.6,
-   "unrealized_pct": -9.1,
-   "sl": 53.08,
-   "sl_gap_pct": -0.64,
+   "qty": 5,
+   "avg_cost": 121.86,
+   "last_price": 112.89,
+   "unrealized_usd": -44.87,
+   "unrealized_pct": -7.37,
+   "sl": 86.93,
+   "sl_gap_pct": -22.99,
+   "protected": true,
+   "entered_date": "2025-03-07"
+  },
+  {
+   "code": "CVX",
+   "name": "Chevron Corporation",
+   "modes": [
+    "MODE A"
+   ],
+   "qty": 2,
+   "avg_cost": 216.07,
+   "last_price": 199.95,
+   "unrealized_usd": -32.25,
+   "unrealized_pct": -7.46,
+   "sl": 192.41,
+   "sl_gap_pct": -3.77,
+   "protected": true,
+   "entered_date": "2026-12-03"
+  },
+  {
+   "code": "PRU",
+   "name": "Prudential Financial",
+   "modes": [
+    "MODE A",
+    "MODE B"
+   ],
+   "qty": 4,
+   "avg_cost": 116.93,
+   "last_price": 107.75,
+   "unrealized_usd": -36.72,
+   "unrealized_pct": -7.85,
+   "sl": 104.9,
+   "sl_gap_pct": -2.65,
    "protected": true,
    "entered_date": "2026-09-16"
+  },
+  {
+   "code": "ZBRA",
+   "name": "Zebra Technologies",
+   "modes": [
+    "MODE A",
+    "MODE B"
+   ],
+   "qty": 1,
+   "avg_cost": 332.76,
+   "last_price": 303.92,
+   "unrealized_usd": -28.84,
+   "unrealized_pct": -8.67,
+   "sl": 103.69,
+   "sl_gap_pct": -65.88,
+   "protected": true,
+   "entered_date": "2024-08-30"
   },
   {
    "code": "ROST",
@@ -1693,13 +1691,30 @@
    ],
    "qty": 2,
    "avg_cost": 211.21,
-   "last_price": 189.96,
-   "unrealized_usd": -42.5,
-   "unrealized_pct": -10.06,
+   "last_price": 192.02,
+   "unrealized_usd": -38.38,
+   "unrealized_pct": -9.09,
    "sl": 165.07,
-   "sl_gap_pct": -13.1,
+   "sl_gap_pct": -14.03,
    "protected": true,
    "entered_date": "2026-12-02"
+  },
+  {
+   "code": "MSFT",
+   "name": "Microsoft",
+   "modes": [
+    "MODE A",
+    "MODE B"
+   ],
+   "qty": 2,
+   "avg_cost": 481.11,
+   "last_price": 437.17,
+   "unrealized_usd": -87.88,
+   "unrealized_pct": -9.13,
+   "sl": 432.7,
+   "sl_gap_pct": -1.02,
+   "protected": true,
+   "entered_date": "2026-11-25"
   },
   {
    "code": "TROW",
@@ -1709,11 +1724,11 @@
    ],
    "qty": 2,
    "avg_cost": 110.35,
-   "last_price": 97.44,
-   "unrealized_usd": -25.82,
-   "unrealized_pct": -11.7,
+   "last_price": 96.86,
+   "unrealized_usd": -26.98,
+   "unrealized_pct": -12.22,
    "sl": 72.81,
-   "sl_gap_pct": -25.28,
+   "sl_gap_pct": -24.83,
    "protected": true,
    "entered_date": "2024-08-30"
   }
@@ -1726,31 +1741,39 @@
    "qty": 2,
    "limit": 183.83,
    "sl": 170.85,
-   "last_price": 184.46,
-   "gap_pct": 0.34
-  },
-  {
-   "code": "JBHT",
-   "name": "J.B. Hunt",
-   "mode": "MODE B",
-   "qty": 1,
-   "limit": null,
-   "sl": 146.8,
-   "last_price": 223.45,
-   "gap_pct": null
-  },
-  {
-   "code": "WMB",
-   "name": "Williams Companies",
-   "mode": "MODE B",
-   "qty": 8,
-   "limit": null,
-   "sl": 58.59,
-   "last_price": 71.18,
-   "gap_pct": null
+   "last_price": 186.43,
+   "gap_pct": 1.41
   }
  ],
  "fills": [
+  {
+   "date": "2026-12-11",
+   "code": "USB",
+   "side": "SELL",
+   "qty": 8,
+   "price": 52.96,
+   "avg_cost": 58.77,
+   "pnl_usd": -46.48,
+   "pnl_pct": -9.89,
+   "kind": "損切り",
+   "name": "U.S. Bancorp"
+  },
+  {
+   "date": "2026-12-11",
+   "code": "JBHT",
+   "side": "BUY",
+   "qty": 1,
+   "price": 220.53,
+   "name": "J.B. Hunt"
+  },
+  {
+   "date": "2026-12-11",
+   "code": "WMB",
+   "side": "BUY",
+   "qty": 8,
+   "price": 69.47,
+   "name": "Williams Companies"
+  },
   {
    "date": "2026-12-10",
    "code": "KDP",
@@ -1970,34 +1993,6 @@
    "qty": 2,
    "price": 177.18,
    "name": "Universal Health Services"
-  },
-  {
-   "date": "2026-11-25",
-   "code": "TGT",
-   "side": "SELL",
-   "qty": 4,
-   "price": 172.15,
-   "avg_cost": 146.92,
-   "pnl_usd": 100.92,
-   "pnl_pct": 17.17,
-   "kind": "利確",
-   "name": "Target Corporation"
-  },
-  {
-   "date": "2026-11-25",
-   "code": "SWK",
-   "side": "BUY",
-   "qty": 2,
-   "price": 107.51,
-   "name": "Stanley Black & Decker"
-  },
-  {
-   "date": "2026-11-25",
-   "code": "WST",
-   "side": "BUY",
-   "qty": 1,
-   "price": 383.1,
-   "name": "West Pharmaceutical Services"
   }
  ],
  "alerts": [],
