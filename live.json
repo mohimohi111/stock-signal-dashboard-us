@@ -1,16 +1,16 @@
 {
- "updated_jst": "2026-12-11 20:50 JST",
- "updated_et": "2026-12-11 06:50 ET",
+ "updated_jst": "2026-12-11 21:50 JST",
+ "updated_et": "2026-12-11 07:50 ET",
  "connected": true,
  "account": {
-  "net_liq_jpy": 5226212,
+  "net_liq_jpy": 5233424,
   "cash_jpy": 223090,
-  "usdjpy": 161.238,
+  "usdjpy": 161.178,
   "positions_cost_usd": 30880.88,
   "positions_value_usd": 31036.58,
   "unrealized_usd": 155.7,
   "unrealized_pct": 0.5,
-  "pending_total_usd": 1279.29,
+  "pending_total_usd": 1160.55,
   "realized_usd": 130.29,
   "realized_count": 10
  },
@@ -773,17 +773,17 @@
   },
   {
    "date": "2026-12-11",
-   "net_liq_jpy": 5226212,
+   "net_liq_jpy": 5233424,
    "cash_jpy": 223090,
-   "usdjpy": 161.238,
+   "usdjpy": 161.178,
    "positions_cost_usd": 30880.88,
    "positions_value_usd": 31036.58,
    "unrealized_usd": 155.7,
    "flow_cum_jpy": 2900000,
-   "adj_net_liq_jpy": 2326212,
+   "adj_net_liq_jpy": 2333424,
    "realized_cum_usd": 130.29,
    "trade_pnl_usd": 285.99,
-   "trade_pnl_jpy": 46112
+   "trade_pnl_jpy": 46095
   }
  ],
  "cash_flows": [
@@ -1730,26 +1730,6 @@
    "gap_pct": 0.34
   },
   {
-   "code": "CTAS",
-   "name": "Cintas",
-   "mode": "MODE B",
-   "qty": 2,
-   "limit": 215.44,
-   "sl": 197.47,
-   "last_price": 220.3,
-   "gap_pct": 2.26
-  },
-  {
-   "code": "DTE",
-   "name": "DTE Energy",
-   "mode": "MODE B",
-   "qty": 2,
-   "limit": 128.65,
-   "sl": 101.56,
-   "last_price": 135.73,
-   "gap_pct": 5.5
-  },
-  {
    "code": "JBHT",
    "name": "J.B. Hunt",
    "mode": "MODE B",
@@ -1757,6 +1737,16 @@
    "limit": null,
    "sl": 146.8,
    "last_price": 223.45,
+   "gap_pct": null
+  },
+  {
+   "code": "WMB",
+   "name": "Williams Companies",
+   "mode": "MODE B",
+   "qty": 8,
+   "limit": null,
+   "sl": 58.59,
+   "last_price": 71.18,
    "gap_pct": null
   }
  ],
