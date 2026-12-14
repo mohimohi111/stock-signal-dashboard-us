@@ -1,10 +1,10 @@
 {
- "updated_jst": "2026-12-15 05:50 JST",
- "updated_et": "2026-12-14 15:50 ET",
+ "updated_jst": "2026-12-15 06:50 JST",
+ "updated_et": "2026-12-14 16:50 ET",
  "connected": true,
  "account": {
-  "net_liq_jpy": 5198636,
-  "cash_jpy": 5195607,
+  "net_liq_jpy": 5198090,
+  "cash_jpy": 5195061,
   "usdjpy": 161.56,
   "positions_cost_usd": 0.0,
   "positions_value_usd": 0.0,
@@ -801,14 +801,14 @@
   },
   {
    "date": "2026-12-15",
-   "net_liq_jpy": 5198636,
-   "cash_jpy": 5195607,
+   "net_liq_jpy": 5198090,
+   "cash_jpy": 5195061,
    "usdjpy": 161.56,
    "positions_cost_usd": 0.0,
    "positions_value_usd": 0.0,
    "unrealized_usd": 0.0,
    "flow_cum_jpy": 2900000,
-   "adj_net_liq_jpy": 2298636,
+   "adj_net_liq_jpy": 2298090,
    "realized_cum_usd": 165.15,
    "trade_pnl_usd": 165.15,
    "trade_pnl_jpy": 26682
