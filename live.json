@@ -1,18 +1,18 @@
 {
- "updated_jst": "2026-12-15 02:56 JST",
- "updated_et": "2026-12-14 12:56 ET",
+ "updated_jst": "2026-12-15 03:01 JST",
+ "updated_et": "2026-12-14 13:01 ET",
  "connected": true,
  "account": {
-  "net_liq_jpy": 5199522,
-  "cash_jpy": 306756,
+  "net_liq_jpy": 5195203,
+  "cash_jpy": 5192175,
   "usdjpy": 161.56,
-  "positions_cost_usd": 30118.46,
-  "positions_value_usd": 30232.02,
-  "unrealized_usd": 113.56,
-  "unrealized_pct": 0.38,
-  "pending_total_usd": 384.35,
-  "realized_usd": 35.3,
-  "realized_count": 12
+  "positions_cost_usd": 0.0,
+  "positions_value_usd": 0.0,
+  "unrealized_usd": 0.0,
+  "unrealized_pct": null,
+  "pending_total_usd": 0.0,
+  "realized_usd": 165.15,
+  "realized_count": 72
  },
  "equity_history": [
   {
@@ -801,17 +801,17 @@
   },
   {
    "date": "2026-12-15",
-   "net_liq_jpy": 5199522,
-   "cash_jpy": 306756,
+   "net_liq_jpy": 5195203,
+   "cash_jpy": 5192175,
    "usdjpy": 161.56,
-   "positions_cost_usd": 30118.46,
-   "positions_value_usd": 30232.02,
-   "unrealized_usd": 113.56,
+   "positions_cost_usd": 0.0,
+   "positions_value_usd": 0.0,
+   "unrealized_usd": 0.0,
    "flow_cum_jpy": 2900000,
-   "adj_net_liq_jpy": 2299522,
-   "realized_cum_usd": 35.3,
-   "trade_pnl_usd": 148.86,
-   "trade_pnl_jpy": 24050
+   "adj_net_liq_jpy": 2295203,
+   "realized_cum_usd": 165.15,
+   "trade_pnl_usd": 165.15,
+   "trade_pnl_jpy": 26682
   }
  ],
  "cash_flows": [
@@ -841,1194 +841,370 @@
    "note": "入金 ¥500,000(12/10 JST 分で口座に反映。現金が建玉の増減なしに+¥500,000)"
   }
  ],
- "positions": [
-  {
-   "code": "UPS",
-   "name": "United Parcel Service",
-   "modes": [
-    "MODE A",
-    "MODE B"
-   ],
-   "qty": 11,
-   "avg_cost": 92.33,
-   "last_price": 108.57,
-   "unrealized_usd": 178.59,
-   "unrealized_pct": 17.58,
-   "sl": 87.5,
-   "sl_gap_pct": -19.4,
-   "protected": true,
-   "entered_date": "2026-03-05"
-  },
-  {
-   "code": "CSCO",
-   "name": "Cisco",
-   "modes": [
-    "MODE A"
-   ],
-   "qty": 7,
-   "avg_cost": 105.91,
-   "last_price": 120.45,
-   "unrealized_usd": 101.78,
-   "unrealized_pct": 13.73,
-   "sl": 81.17,
-   "sl_gap_pct": -32.61,
-   "protected": true,
-   "entered_date": "2026-09-22"
-  },
-  {
-   "code": "BALL",
-   "name": "Ball Corporation",
-   "modes": [
-    "MODE A"
-   ],
-   "qty": 10,
-   "avg_cost": 57.51,
-   "last_price": 64.68,
-   "unrealized_usd": 71.7,
-   "unrealized_pct": 12.47,
-   "sl": 50.34,
-   "sl_gap_pct": -22.17,
-   "protected": true,
-   "entered_date": "2025-04-07"
-  },
-  {
-   "code": "MCD",
-   "name": "McDonald's",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 3,
-   "avg_cost": 268.44,
-   "last_price": 287.4,
-   "unrealized_usd": 56.88,
-   "unrealized_pct": 7.06,
-   "sl": 194.9,
-   "sl_gap_pct": -32.19,
-   "protected": true,
-   "entered_date": "2026-06-25"
-  },
-  {
-   "code": "INCY",
-   "name": "Incyte",
-   "modes": [
-    "MODE A",
-    "MODE B"
-   ],
-   "qty": 2,
-   "avg_cost": 115.38,
-   "last_price": 123.39,
-   "unrealized_usd": 16.02,
-   "unrealized_pct": 6.94,
-   "sl": 99.71,
-   "sl_gap_pct": -19.19,
-   "protected": true,
-   "entered_date": "2026-10-02"
-  },
-  {
-   "code": "LMT",
-   "name": "Lockheed Martin",
-   "modes": [
-    "MODE B",
-    "MODE A"
-   ],
-   "qty": 1,
-   "avg_cost": 576.3,
-   "last_price": 608.75,
-   "unrealized_usd": 32.45,
-   "unrealized_pct": 5.63,
-   "sl": 459.9,
-   "sl_gap_pct": -24.45,
-   "protected": true,
-   "entered_date": "2026-11-18"
-  },
-  {
-   "code": "HAS",
-   "name": "Hasbro",
-   "modes": [
-    "MODE A"
-   ],
-   "qty": 8,
-   "avg_cost": 112.32,
-   "last_price": 118.13,
-   "unrealized_usd": 46.48,
-   "unrealized_pct": 5.17,
-   "sl": 99.94,
-   "sl_gap_pct": -15.4,
-   "protected": true,
-   "entered_date": "2026-12-03"
-  },
-  {
-   "code": "CPRT",
-   "name": "Copart",
-   "modes": [
-    "MODE A",
-    "MODE B"
-   ],
-   "qty": 23,
-   "avg_cost": 31.03,
-   "last_price": 32.44,
-   "unrealized_usd": 32.43,
-   "unrealized_pct": 4.54,
-   "sl": 7.92,
-   "sl_gap_pct": -75.59,
-   "protected": true,
-   "entered_date": "2026-02-20"
-  },
-  {
-   "code": "FDX",
-   "name": "FedEx",
-   "modes": [
-    "MODE A"
-   ],
-   "qty": 2,
-   "avg_cost": 282.76,
-   "last_price": 294.73,
-   "unrealized_usd": 23.93,
-   "unrealized_pct": 4.23,
-   "sl": 219.15,
-   "sl_gap_pct": -25.64,
-   "protected": true,
-   "entered_date": "2026-09-24"
-  },
-  {
-   "code": "ALL",
-   "name": "Allstate",
-   "modes": [
-    "MODE A"
-   ],
-   "qty": 2,
-   "avg_cost": 243.72,
-   "last_price": 251.29,
-   "unrealized_usd": 15.14,
-   "unrealized_pct": 3.11,
-   "sl": 209.23,
-   "sl_gap_pct": -16.74,
-   "protected": true,
-   "entered_date": "2026-09-22"
-  },
-  {
-   "code": "KEYS",
-   "name": "Keysight Technologies",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 2,
-   "avg_cost": 296.13,
-   "last_price": 305.11,
-   "unrealized_usd": 17.96,
-   "unrealized_pct": 3.03,
-   "sl": 214.4,
-   "sl_gap_pct": -29.73,
-   "protected": true,
-   "entered_date": "2026-12-10"
-  },
-  {
-   "code": "DOV",
-   "name": "Dover Corporation",
-   "modes": [
-    "MODE A",
-    "MODE B"
-   ],
-   "qty": 4,
-   "avg_cost": 187.61,
-   "last_price": 193.02,
-   "unrealized_usd": 21.64,
-   "unrealized_pct": 2.88,
-   "sl": 172.26,
-   "sl_gap_pct": -10.76,
-   "protected": true,
-   "entered_date": "2026-03-09"
-  },
-  {
-   "code": "SRE",
-   "name": "Sempra",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 7,
-   "avg_cost": 76.83,
-   "last_price": 78.11,
-   "unrealized_usd": 8.96,
-   "unrealized_pct": 1.67,
-   "sl": 72.14,
-   "sl_gap_pct": -7.64,
-   "protected": true,
-   "entered_date": "2026-11-23"
-  },
-  {
-   "code": "KDP",
-   "name": "Keurig Dr Pepper",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 16,
-   "avg_cost": 32.89,
-   "last_price": 33.44,
-   "unrealized_usd": 8.72,
-   "unrealized_pct": 1.66,
-   "sl": 27.45,
-   "sl_gap_pct": -17.9,
-   "protected": true,
-   "entered_date": "2026-12-10"
-  },
-  {
-   "code": "AME",
-   "name": "Ametek",
-   "modes": [
-    "MODE A"
-   ],
-   "qty": 2,
-   "avg_cost": 225.73,
-   "last_price": 229.45,
-   "unrealized_usd": 7.44,
-   "unrealized_pct": 1.65,
-   "sl": 189.95,
-   "sl_gap_pct": -17.22,
-   "protected": true,
-   "entered_date": "2026-11-05"
-  },
-  {
-   "code": "NSC",
-   "name": "Norfolk Southern",
-   "modes": [
-    "MODE A",
-    "MODE B"
-   ],
-   "qty": 1,
-   "avg_cost": 314.75,
-   "last_price": 318.6,
-   "unrealized_usd": 3.85,
-   "unrealized_pct": 1.22,
-   "sl": 289.67,
-   "sl_gap_pct": -9.08,
-   "protected": true,
-   "entered_date": "2026-09-09"
-  },
-  {
-   "code": "NRG",
-   "name": "NRG Energy",
-   "modes": [
-    "MODE A",
-    "MODE B"
-   ],
-   "qty": 8,
-   "avg_cost": 99.88,
-   "last_price": 100.99,
-   "unrealized_usd": 8.84,
-   "unrealized_pct": 1.11,
-   "sl": 17.18,
-   "sl_gap_pct": -82.99,
-   "protected": true,
-   "entered_date": "2026-09-18"
-  },
-  {
-   "code": "CMG",
-   "name": "Chipotle Mexican Grill",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 22,
-   "avg_cost": 36.75,
-   "last_price": 37.1,
-   "unrealized_usd": 7.59,
-   "unrealized_pct": 0.94,
-   "sl": 6.6,
-   "sl_gap_pct": -82.21,
-   "protected": true,
-   "entered_date": "2025-10-30"
-  },
-  {
-   "code": "HSIC",
-   "name": "Henry Schein",
-   "modes": [
-    "MODE A",
-    "MODE B"
-   ],
-   "qty": 10,
-   "avg_cost": 84.92,
-   "last_price": 85.59,
-   "unrealized_usd": 6.7,
-   "unrealized_pct": 0.79,
-   "sl": 76.65,
-   "sl_gap_pct": -10.45,
-   "protected": true,
-   "entered_date": "2026-09-17"
-  },
-  {
-   "code": "BEN",
-   "name": "Franklin Resources",
-   "modes": [
-    "MODE A"
-   ],
-   "qty": 21,
-   "avg_cost": 30.59,
-   "last_price": 30.83,
-   "unrealized_usd": 4.94,
-   "unrealized_pct": 0.77,
-   "sl": 24.81,
-   "sl_gap_pct": -19.51,
-   "protected": true,
-   "entered_date": "2026-10-14"
-  },
-  {
-   "code": "KMI",
-   "name": "Kinder Morgan",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 16,
-   "avg_cost": 30.97,
-   "last_price": 31.12,
-   "unrealized_usd": 2.4,
-   "unrealized_pct": 0.48,
-   "sl": 27.15,
-   "sl_gap_pct": -12.76,
-   "protected": true,
-   "entered_date": "2026-11-20"
-  },
-  {
-   "code": "AKAM",
-   "name": "Akamai Technologies",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 6,
-   "avg_cost": 109.17,
-   "last_price": 109.67,
-   "unrealized_usd": 2.97,
-   "unrealized_pct": 0.45,
-   "sl": 76.52,
-   "sl_gap_pct": -30.22,
-   "protected": true,
-   "entered_date": "2026-12-07"
-  },
-  {
-   "code": "WMB",
-   "name": "Williams Companies",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 8,
-   "avg_cost": 69.51,
-   "last_price": 69.71,
-   "unrealized_usd": 1.6,
-   "unrealized_pct": 0.29,
-   "sl": 58.59,
-   "sl_gap_pct": -15.95,
-   "protected": true,
-   "entered_date": "2026-12-11"
-  },
-  {
-   "code": "UHS",
-   "name": "Universal Health Services",
-   "modes": [
-    "MODE A",
-    "MODE B"
-   ],
-   "qty": 4,
-   "avg_cost": 177.58,
-   "last_price": 177.72,
-   "unrealized_usd": 0.56,
-   "unrealized_pct": 0.08,
-   "sl": 149.61,
-   "sl_gap_pct": -15.82,
-   "protected": true,
-   "entered_date": "2026-12-01"
-  },
-  {
-   "code": "EVRG",
-   "name": "Evergy",
-   "modes": [
-    "MODE A"
-   ],
-   "qty": 6,
-   "avg_cost": 81.82,
-   "last_price": 81.86,
-   "unrealized_usd": 0.21,
-   "unrealized_pct": 0.04,
-   "sl": 72.73,
-   "sl_gap_pct": -11.15,
-   "protected": true,
-   "entered_date": "2026-08-24"
-  },
-  {
-   "code": "PYPL",
-   "name": "PayPal",
-   "modes": [
-    "MODE A",
-    "MODE B"
-   ],
-   "qty": 10,
-   "avg_cost": 54.88,
-   "last_price": 54.77,
-   "unrealized_usd": -1.1,
-   "unrealized_pct": -0.2,
-   "sl": 46.98,
-   "sl_gap_pct": -14.22,
-   "protected": true,
-   "entered_date": "2026-09-11"
-  },
-  {
-   "code": "OKE",
-   "name": "Oneok",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 6,
-   "avg_cost": 88.11,
-   "last_price": 87.82,
-   "unrealized_usd": -1.77,
-   "unrealized_pct": -0.33,
-   "sl": 75.45,
-   "sl_gap_pct": -14.08,
-   "protected": true,
-   "entered_date": "2026-11-19"
-  },
-  {
-   "code": "IQV",
-   "name": "IQVIA",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 1,
-   "avg_cost": 256.88,
-   "last_price": 255.98,
-   "unrealized_usd": -0.9,
-   "unrealized_pct": -0.35,
-   "sl": 228.28,
-   "sl_gap_pct": -10.82,
-   "protected": true,
-   "entered_date": "2026-11-18"
-  },
-  {
-   "code": "MMM",
-   "name": "3M",
-   "modes": [
-    "MODE A",
-    "MODE B"
-   ],
-   "qty": 2,
-   "avg_cost": 184.0,
-   "last_price": 183.3,
-   "unrealized_usd": -1.4,
-   "unrealized_pct": -0.38,
-   "sl": 170.85,
-   "sl_gap_pct": -6.79,
-   "protected": true,
-   "entered_date": null
-  },
-  {
-   "code": "UNP",
-   "name": "Union Pacific Corporation",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 1,
-   "avg_cost": 286.39,
-   "last_price": 284.94,
-   "unrealized_usd": -1.45,
-   "unrealized_pct": -0.51,
-   "sl": 256.09,
-   "sl_gap_pct": -10.12,
-   "protected": true,
-   "entered_date": "2026-09-21"
-  },
-  {
-   "code": "PPG",
-   "name": "PPG Industries",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 1,
-   "avg_cost": 119.78,
-   "last_price": 119.08,
-   "unrealized_usd": -0.7,
-   "unrealized_pct": -0.58,
-   "sl": 110.0,
-   "sl_gap_pct": -7.63,
-   "protected": true,
-   "entered_date": "2026-12-10"
-  },
-  {
-   "code": "TXN",
-   "name": "Texas Instruments",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 3,
-   "avg_cost": 267.85,
-   "last_price": 265.22,
-   "unrealized_usd": -7.89,
-   "unrealized_pct": -0.98,
-   "sl": 201.43,
-   "sl_gap_pct": -24.05,
-   "protected": true,
-   "entered_date": "2026-11-20"
-  },
-  {
-   "code": "JCI",
-   "name": "Johnson Controls",
-   "modes": [
-    "MODE A"
-   ],
-   "qty": 4,
-   "avg_cost": 136.38,
-   "last_price": 133.84,
-   "unrealized_usd": -10.16,
-   "unrealized_pct": -1.86,
-   "sl": 112.17,
-   "sl_gap_pct": -16.19,
-   "protected": true,
-   "entered_date": "2026-11-05"
-  },
-  {
-   "code": "MNST",
-   "name": "Monster Beverage",
-   "modes": [
-    "MODE A",
-    "MODE B"
-   ],
-   "qty": 13,
-   "avg_cost": 43.92,
-   "last_price": 43.06,
-   "unrealized_usd": -11.18,
-   "unrealized_pct": -1.96,
-   "sl": 38.58,
-   "sl_gap_pct": -10.4,
-   "protected": true,
-   "entered_date": "2026-09-02"
-  },
-  {
-   "code": "ZTS",
-   "name": "Zoetis",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 6,
-   "avg_cost": 81.94,
-   "last_price": 80.33,
-   "unrealized_usd": -9.66,
-   "unrealized_pct": -1.96,
-   "sl": 74.85,
-   "sl_gap_pct": -6.82,
-   "protected": true,
-   "entered_date": "2026-12-10"
-  },
-  {
-   "code": "JBHT",
-   "name": "J.B. Hunt",
-   "modes": [
-    "MODE A",
-    "MODE B"
-   ],
-   "qty": 1,
-   "avg_cost": 220.88,
-   "last_price": 216.38,
-   "unrealized_usd": -4.5,
-   "unrealized_pct": -2.04,
-   "sl": 146.8,
-   "sl_gap_pct": -32.15,
-   "protected": true,
-   "entered_date": "2026-10-01"
-  },
-  {
-   "code": "WST",
-   "name": "West Pharmaceutical Services",
-   "modes": [
-    "MODE A",
-    "MODE B"
-   ],
-   "qty": 2,
-   "avg_cost": 376.85,
-   "last_price": 368.8,
-   "unrealized_usd": -16.09,
-   "unrealized_pct": -2.13,
-   "sl": 336.82,
-   "sl_gap_pct": -8.67,
-   "protected": true,
-   "entered_date": "2026-11-25"
-  },
-  {
-   "code": "AEP",
-   "name": "American Electric Power",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 3,
-   "avg_cost": 125.62,
-   "last_price": 122.83,
-   "unrealized_usd": -8.36,
-   "unrealized_pct": -2.22,
-   "sl": 111.14,
-   "sl_gap_pct": -9.52,
-   "protected": true,
-   "entered_date": "2026-06-01"
-  },
-  {
-   "code": "AMZN",
-   "name": "Amazon",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 1,
-   "avg_cost": 258.15,
-   "last_price": 252.23,
-   "unrealized_usd": -5.92,
-   "unrealized_pct": -2.29,
-   "sl": 228.4,
-   "sl_gap_pct": -9.45,
-   "protected": true,
-   "entered_date": "2026-11-19"
-  },
-  {
-   "code": "GRMN",
-   "name": "Garmin",
-   "modes": [
-    "MODE A",
-    "MODE B"
-   ],
-   "qty": 1,
-   "avg_cost": 281.18,
-   "last_price": 273.82,
-   "unrealized_usd": -7.36,
-   "unrealized_pct": -2.62,
-   "sl": 243.0,
-   "sl_gap_pct": -11.26,
-   "protected": true,
-   "entered_date": "2026-09-01"
-  },
-  {
-   "code": "ACGL",
-   "name": "Arch Capital Group",
-   "modes": [
-    "MODE B",
-    "MODE C"
-   ],
-   "qty": 4,
-   "avg_cost": 104.38,
-   "last_price": 101.06,
-   "unrealized_usd": -13.3,
-   "unrealized_pct": -3.19,
-   "sl": 94.94,
-   "sl_gap_pct": -6.05,
-   "protected": true,
-   "entered_date": "2025-04-07"
-  },
-  {
-   "code": "DXCM",
-   "name": "Dexcom",
-   "modes": [
-    "MODE A"
-   ],
-   "qty": 7,
-   "avg_cost": 81.23,
-   "last_price": 78.62,
-   "unrealized_usd": -18.27,
-   "unrealized_pct": -3.21,
-   "sl": 69.77,
-   "sl_gap_pct": -11.26,
-   "protected": true,
-   "entered_date": "2026-10-21"
-  },
-  {
-   "code": "PM",
-   "name": "Philip Morris International",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 2,
-   "avg_cost": 188.98,
-   "last_price": 181.44,
-   "unrealized_usd": -15.08,
-   "unrealized_pct": -3.99,
-   "sl": 166.48,
-   "sl_gap_pct": -8.25,
-   "protected": true,
-   "entered_date": "2026-11-20"
-  },
-  {
-   "code": "NTAP",
-   "name": "NetApp",
-   "modes": [
-    "MODE A",
-    "MODE B"
-   ],
-   "qty": 9,
-   "avg_cost": 172.95,
-   "last_price": 165.34,
-   "unrealized_usd": -68.53,
-   "unrealized_pct": -4.4,
-   "sl": 104.96,
-   "sl_gap_pct": -36.52,
-   "protected": true,
-   "entered_date": "2026-11-05"
-  },
-  {
-   "code": "MDLZ",
-   "name": "Mondelez International",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 8,
-   "avg_cost": 65.98,
-   "last_price": 63.01,
-   "unrealized_usd": -23.76,
-   "unrealized_pct": -4.5,
-   "sl": 55.4,
-   "sl_gap_pct": -12.08,
-   "protected": true,
-   "entered_date": null
-  },
-  {
-   "code": "CF",
-   "name": "CF Industries",
-   "modes": [
-    "MODE B",
-    "MODE A"
-   ],
-   "qty": 7,
-   "avg_cost": 114.19,
-   "last_price": 108.82,
-   "unrealized_usd": -37.59,
-   "unrealized_pct": -4.7,
-   "sl": 87.61,
-   "sl_gap_pct": -19.49,
-   "protected": true,
-   "entered_date": "2026-04-20"
-  },
-  {
-   "code": "ELV",
-   "name": "Elevance Health",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 1,
-   "avg_cost": 388.52,
-   "last_price": 366.46,
-   "unrealized_usd": -22.06,
-   "unrealized_pct": -5.68,
-   "sl": 325.65,
-   "sl_gap_pct": -11.14,
-   "protected": true,
-   "entered_date": "2026-11-19"
-  },
-  {
-   "code": "CINF",
-   "name": "Cincinnati Financial",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 2,
-   "avg_cost": 187.83,
-   "last_price": 176.57,
-   "unrealized_usd": -22.53,
-   "unrealized_pct": -6.0,
-   "sl": 156.43,
-   "sl_gap_pct": -11.4,
-   "protected": true,
-   "entered_date": null
-  },
-  {
-   "code": "SWK",
-   "name": "Stanley Black & Decker",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 2,
-   "avg_cost": 107.68,
-   "last_price": 100.12,
-   "unrealized_usd": -15.11,
-   "unrealized_pct": -7.02,
-   "sl": 92.35,
-   "sl_gap_pct": -7.77,
-   "protected": true,
-   "entered_date": "2026-11-25"
-  },
-  {
-   "code": "ZBRA",
-   "name": "Zebra Technologies",
-   "modes": [
-    "MODE A",
-    "MODE B"
-   ],
-   "qty": 1,
-   "avg_cost": 332.76,
-   "last_price": 306.96,
-   "unrealized_usd": -25.8,
-   "unrealized_pct": -7.75,
-   "sl": 103.69,
-   "sl_gap_pct": -66.22,
-   "protected": true,
-   "entered_date": "2024-08-30"
-  },
-  {
-   "code": "BX",
-   "name": "Blackstone Inc.",
-   "modes": [
-    "MODE A",
-    "MODE B"
-   ],
-   "qty": 5,
-   "avg_cost": 121.86,
-   "last_price": 112.3,
-   "unrealized_usd": -47.8,
-   "unrealized_pct": -7.85,
-   "sl": 86.93,
-   "sl_gap_pct": -22.59,
-   "protected": true,
-   "entered_date": "2025-03-07"
-  },
-  {
-   "code": "ROST",
-   "name": "Ross Stores",
-   "modes": [
-    "MODE A"
-   ],
-   "qty": 2,
-   "avg_cost": 211.21,
-   "last_price": 193.19,
-   "unrealized_usd": -36.04,
-   "unrealized_pct": -8.53,
-   "sl": 165.07,
-   "sl_gap_pct": -14.56,
-   "protected": true,
-   "entered_date": "2026-12-02"
-  },
-  {
-   "code": "CVX",
-   "name": "Chevron Corporation",
-   "modes": [
-    "MODE A"
-   ],
-   "qty": 2,
-   "avg_cost": 216.07,
-   "last_price": 197.38,
-   "unrealized_usd": -37.37,
-   "unrealized_pct": -8.65,
-   "sl": 192.41,
-   "sl_gap_pct": -2.52,
-   "protected": true,
-   "entered_date": "2026-12-03"
-  },
-  {
-   "code": "LULU",
-   "name": "Lululemon Athletica",
-   "modes": [
-    "MODE A",
-    "MODE B"
-   ],
-   "qty": 2,
-   "avg_cost": 102.74,
-   "last_price": 93.28,
-   "unrealized_usd": -18.93,
-   "unrealized_pct": -9.21,
-   "sl": 62.26,
-   "sl_gap_pct": -33.25,
-   "protected": true,
-   "entered_date": "2024-08-30"
-  },
-  {
-   "code": "PRU",
-   "name": "Prudential Financial",
-   "modes": [
-    "MODE A",
-    "MODE B"
-   ],
-   "qty": 4,
-   "avg_cost": 116.93,
-   "last_price": 105.75,
-   "unrealized_usd": -44.72,
-   "unrealized_pct": -9.56,
-   "sl": 104.9,
-   "sl_gap_pct": -0.8,
-   "protected": true,
-   "entered_date": "2026-09-16"
-  },
-  {
-   "code": "TROW",
-   "name": "T. Rowe Price",
-   "modes": [
-    "MODE B"
-   ],
-   "qty": 2,
-   "avg_cost": 110.35,
-   "last_price": 94.9,
-   "unrealized_usd": -30.89,
-   "unrealized_pct": -14.0,
-   "sl": 72.81,
-   "sl_gap_pct": -23.28,
-   "protected": true,
-   "entered_date": "2024-08-30"
-  }
- ],
- "pending": [
-  {
-   "code": "EG",
-   "name": "Everest Group",
-   "mode": "MODE B",
-   "qty": 1,
-   "limit": 384.35,
-   "sl": 330.93,
-   "last_price": 388.39,
-   "gap_pct": 1.05
-  }
- ],
+ "positions": [],
+ "pending": [],
  "fills": [
   {
    "date": "2026-12-14",
-   "code": "MSFT",
-   "side": "SELL",
-   "qty": 1,
-   "price": 432.6,
-   "avg_cost": 481.11,
-   "pnl_usd": -48.51,
-   "pnl_pct": -10.08,
-   "kind": "損切り",
-   "name": "Microsoft"
-  },
-  {
-   "date": "2026-12-11",
-   "code": "USB",
-   "side": "SELL",
-   "qty": 8,
-   "price": 52.96,
-   "avg_cost": 58.77,
-   "pnl_usd": -46.48,
-   "pnl_pct": -9.89,
-   "kind": "損切り",
-   "name": "U.S. Bancorp"
-  },
-  {
-   "date": "2026-12-11",
    "code": "JBHT",
-   "side": "BUY",
+   "side": "SELL",
    "qty": 1,
-   "price": 220.53,
+   "price": 216.58,
+   "avg_cost": 220.88,
+   "pnl_usd": -4.3,
+   "pnl_pct": -1.95,
+   "kind": "損切り",
    "name": "J.B. Hunt"
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "code": "WMB",
-   "side": "BUY",
+   "side": "SELL",
    "qty": 8,
-   "price": 69.47,
+   "price": 69.705,
+   "avg_cost": 69.51,
+   "pnl_usd": 1.56,
+   "pnl_pct": 0.28,
+   "kind": "利確",
    "name": "Williams Companies"
   },
   {
-   "date": "2026-12-10",
-   "code": "KDP",
-   "side": "BUY",
-   "qty": 16,
-   "price": 32.87,
-   "name": "Keurig Dr Pepper"
-  },
-  {
-   "date": "2026-12-10",
-   "code": "UNP",
-   "side": "BUY",
-   "qty": 1,
-   "price": 286.04,
-   "name": "Union Pacific Corporation"
-  },
-  {
-   "date": "2026-12-10",
-   "code": "PYPL",
-   "side": "BUY",
+   "date": "2026-12-14",
+   "code": "HSIC",
+   "side": "SELL",
    "qty": 10,
-   "price": 54.85,
+   "price": 85.6,
+   "avg_cost": 84.92,
+   "pnl_usd": 6.8,
+   "pnl_pct": 0.8,
+   "kind": "利確",
+   "name": "Henry Schein"
+  },
+  {
+   "date": "2026-12-14",
+   "code": "PYPL",
+   "side": "SELL",
+   "qty": 10,
+   "price": 54.792,
+   "avg_cost": 54.88,
+   "pnl_usd": -0.88,
+   "pnl_pct": -0.16,
+   "kind": "損切り",
    "name": "PayPal"
   },
   {
-   "date": "2026-12-10",
-   "code": "PPG",
-   "side": "BUY",
+   "date": "2026-12-14",
+   "code": "UNP",
+   "side": "SELL",
    "qty": 1,
-   "price": 119.43,
-   "name": "PPG Industries"
+   "price": 284.7005,
+   "avg_cost": 286.39,
+   "pnl_usd": -1.69,
+   "pnl_pct": -0.59,
+   "kind": "損切り",
+   "name": "Union Pacific Corporation"
   },
   {
-   "date": "2026-12-10",
-   "code": "ZTS",
-   "side": "BUY",
-   "qty": 6,
-   "price": 81.88,
-   "name": "Zoetis"
-  },
-  {
-   "date": "2026-12-10",
-   "code": "NRG",
-   "side": "BUY",
-   "qty": 5,
-   "price": 99.84,
-   "name": "NRG Energy"
-  },
-  {
-   "date": "2026-12-10",
-   "code": "NRG",
-   "side": "BUY",
-   "qty": 1,
-   "price": 99.84,
-   "name": "NRG Energy"
-  },
-  {
-   "date": "2026-12-10",
-   "code": "NRG",
-   "side": "BUY",
+   "date": "2026-12-14",
+   "code": "INCY",
+   "side": "SELL",
    "qty": 2,
-   "price": 99.84,
-   "name": "NRG Energy"
+   "price": 123.2,
+   "avg_cost": 115.38,
+   "pnl_usd": 15.64,
+   "pnl_pct": 6.78,
+   "kind": "利確",
+   "name": "Incyte"
   },
   {
-   "date": "2026-12-10",
-   "code": "KEYS",
-   "side": "BUY",
-   "qty": 1,
-   "price": 295.95,
-   "name": "Keysight Technologies"
+   "date": "2026-12-14",
+   "code": "MMM",
+   "side": "SELL",
+   "qty": 2,
+   "price": 183.36,
+   "avg_cost": 184.0,
+   "pnl_usd": -1.28,
+   "pnl_pct": -0.35,
+   "kind": "損切り",
+   "name": "3M"
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-14",
    "code": "ACGL",
-   "side": "BUY",
+   "side": "SELL",
    "qty": 4,
-   "price": 104.29,
+   "price": 101.065,
+   "avg_cost": 104.38,
+   "pnl_usd": -13.26,
+   "pnl_pct": -3.18,
+   "kind": "損切り",
    "name": "Arch Capital Group"
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-14",
+   "code": "MCD",
+   "side": "SELL",
+   "qty": 3,
+   "price": 287.15,
+   "avg_cost": 268.44,
+   "pnl_usd": 56.13,
+   "pnl_pct": 6.97,
+   "kind": "利確",
+   "name": "McDonald's"
+  },
+  {
+   "date": "2026-12-14",
+   "code": "NTAP",
+   "side": "SELL",
+   "qty": 9,
+   "price": 165.65,
+   "avg_cost": 172.95,
+   "pnl_usd": -65.7,
+   "pnl_pct": -4.22,
+   "kind": "損切り",
+   "name": "NetApp"
+  },
+  {
+   "date": "2026-12-14",
    "code": "PRU",
-   "side": "BUY",
-   "qty": 4,
-   "price": 116.84,
+   "side": "SELL",
+   "qty": 2,
+   "price": 105.74,
+   "avg_cost": 116.93,
+   "pnl_usd": -22.38,
+   "pnl_pct": -9.57,
+   "kind": "損切り",
    "name": "Prudential Financial"
   },
   {
-   "date": "2026-12-08",
-   "code": "CINF",
-   "side": "BUY",
-   "qty": 2,
-   "price": 187.65,
-   "name": "Cincinnati Financial"
-  },
-  {
-   "date": "2026-12-08",
-   "code": "MDLZ",
-   "side": "BUY",
-   "qty": 8,
-   "price": 65.93,
-   "name": "Mondelez International"
-  },
-  {
-   "date": "2026-12-07",
-   "code": "SJM",
+   "date": "2026-12-14",
+   "code": "JCI",
    "side": "SELL",
    "qty": 4,
-   "price": 136.825,
-   "avg_cost": 122.99,
-   "pnl_usd": 55.34,
-   "pnl_pct": 11.25,
+   "price": 133.58,
+   "avg_cost": 136.38,
+   "pnl_usd": -11.2,
+   "pnl_pct": -2.05,
+   "kind": "損切り",
+   "name": "Johnson Controls"
+  },
+  {
+   "date": "2026-12-14",
+   "code": "BALL",
+   "side": "SELL",
+   "qty": 7,
+   "price": 64.67,
+   "avg_cost": 57.51,
+   "pnl_usd": 50.12,
+   "pnl_pct": 12.45,
    "kind": "利確",
-   "name": "J.M. Smucker Company (The)"
+   "name": "Ball Corporation"
   },
   {
-   "date": "2026-12-07",
-   "code": "AKAM",
-   "side": "BUY",
-   "qty": 6,
-   "price": 109.11,
-   "name": "Akamai Technologies"
+   "date": "2026-12-14",
+   "code": "BALL",
+   "side": "SELL",
+   "qty": 3,
+   "price": 64.685,
+   "avg_cost": 57.51,
+   "pnl_usd": 21.53,
+   "pnl_pct": 12.48,
+   "kind": "利確",
+   "name": "Ball Corporation"
   },
   {
-   "date": "2026-12-07",
-   "code": "LULU",
-   "side": "BUY",
-   "qty": 2,
-   "price": 102.56,
-   "name": "Lululemon Athletica"
-  },
-  {
-   "date": "2026-12-07",
-   "code": "HAS",
-   "side": "BUY",
-   "qty": 4,
-   "price": 113.34,
-   "name": "Hasbro"
-  },
-  {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "code": "BX",
-   "side": "BUY",
-   "qty": 5,
-   "price": 121.79,
+   "side": "SELL",
+   "qty": 2,
+   "price": 112.1703,
+   "avg_cost": 121.86,
+   "pnl_usd": -19.38,
+   "pnl_pct": -7.95,
+   "kind": "損切り",
    "name": "Blackstone Inc."
   },
   {
-   "date": "2026-12-07",
-   "code": "ZBRA",
-   "side": "BUY",
+   "date": "2026-12-14",
+   "code": "BX",
+   "side": "SELL",
+   "qty": 3,
+   "price": 112.17,
+   "avg_cost": 121.86,
+   "pnl_usd": -29.07,
+   "pnl_pct": -7.95,
+   "kind": "損切り",
+   "name": "Blackstone Inc."
+  },
+  {
+   "date": "2026-12-14",
+   "code": "CF",
+   "side": "SELL",
+   "qty": 7,
+   "price": 108.91,
+   "avg_cost": 114.19,
+   "pnl_usd": -36.96,
+   "pnl_pct": -4.62,
+   "kind": "損切り",
+   "name": "CF Industries"
+  },
+  {
+   "date": "2026-12-14",
+   "code": "MDLZ",
+   "side": "SELL",
+   "qty": 8,
+   "price": 62.975,
+   "avg_cost": 65.98,
+   "pnl_usd": -24.04,
+   "pnl_pct": -4.55,
+   "kind": "損切り",
+   "name": "Mondelez International"
+  },
+  {
+   "date": "2026-12-14",
+   "code": "LULU",
+   "side": "SELL",
+   "qty": 2,
+   "price": 93.35,
+   "avg_cost": 102.74,
+   "pnl_usd": -18.78,
+   "pnl_pct": -9.14,
+   "kind": "損切り",
+   "name": "Lululemon Athletica"
+  },
+  {
+   "date": "2026-12-14",
+   "code": "CINF",
+   "side": "SELL",
+   "qty": 2,
+   "price": 176.51,
+   "avg_cost": 187.83,
+   "pnl_usd": -22.64,
+   "pnl_pct": -6.03,
+   "kind": "損切り",
+   "name": "Cincinnati Financial"
+  },
+  {
+   "date": "2026-12-14",
+   "code": "UPS",
+   "side": "SELL",
+   "qty": 11,
+   "price": 108.63,
+   "avg_cost": 92.33,
+   "pnl_usd": 179.3,
+   "pnl_pct": 17.65,
+   "kind": "利確",
+   "name": "United Parcel Service"
+  },
+  {
+   "date": "2026-12-14",
+   "code": "CPRT",
+   "side": "SELL",
+   "qty": 23,
+   "price": 32.3805,
+   "avg_cost": 31.03,
+   "pnl_usd": 31.06,
+   "pnl_pct": 4.35,
+   "kind": "利確",
+   "name": "Copart"
+  },
+  {
+   "date": "2026-12-14",
+   "code": "AMZN",
+   "side": "SELL",
    "qty": 1,
-   "price": 332.41,
-   "name": "Zebra Technologies"
+   "price": 251.85,
+   "avg_cost": 258.15,
+   "pnl_usd": -6.3,
+   "pnl_pct": -2.44,
+   "kind": "損切り",
+   "name": "Amazon"
   },
   {
-   "date": "2026-12-03",
-   "code": "HAS",
-   "side": "BUY",
-   "qty": 4,
-   "price": 111.13,
-   "name": "Hasbro"
-  },
-  {
-   "date": "2026-12-02",
-   "code": "CVX",
-   "side": "BUY",
-   "qty": 2,
-   "price": 215.89,
-   "name": "Chevron Corporation"
-  },
-  {
-   "date": "2026-12-02",
-   "code": "ROST",
-   "side": "BUY",
-   "qty": 2,
-   "price": 211.04,
-   "name": "Ross Stores"
-  },
-  {
-   "date": "2026-12-02",
+   "date": "2026-12-14",
    "code": "UHS",
-   "side": "BUY",
-   "qty": 2,
-   "price": 177.62,
+   "side": "SELL",
+   "qty": 4,
+   "price": 177.795,
+   "avg_cost": 177.58,
+   "pnl_usd": 0.86,
+   "pnl_pct": 0.12,
+   "kind": "利確",
    "name": "Universal Health Services"
   },
   {
-   "date": "2026-12-02",
+   "date": "2026-12-14",
+   "code": "PM",
+   "side": "SELL",
+   "qty": 2,
+   "price": 181.355,
+   "avg_cost": 188.98,
+   "pnl_usd": -15.25,
+   "pnl_pct": -4.03,
+   "kind": "損切り",
+   "name": "Philip Morris International"
+  },
+  {
+   "date": "2026-12-14",
+   "code": "NRG",
+   "side": "SELL",
+   "qty": 8,
+   "price": 101.07,
+   "avg_cost": 99.88,
+   "pnl_usd": 9.52,
+   "pnl_pct": 1.19,
+   "kind": "利確",
+   "name": "NRG Energy"
+  },
+  {
+   "date": "2026-12-14",
    "code": "IQV",
-   "side": "BUY",
+   "side": "SELL",
    "qty": 1,
-   "price": 256.53,
+   "price": 255.7605,
+   "avg_cost": 256.88,
+   "pnl_usd": -1.12,
+   "pnl_pct": -0.44,
+   "kind": "損切り",
    "name": "IQVIA"
   },
   {
-   "date": "2026-12-02",
-   "code": "WST",
-   "side": "BUY",
-   "qty": 1,
-   "price": 369.9,
-   "name": "West Pharmaceutical Services"
+   "date": "2026-12-14",
+   "code": "SWK",
+   "side": "SELL",
+   "qty": 2,
+   "price": 100.09,
+   "avg_cost": 107.68,
+   "pnl_usd": -15.18,
+   "pnl_pct": -7.05,
+   "kind": "損切り",
+   "name": "Stanley Black & Decker"
   },
   {
-   "date": "2026-12-02",
-   "code": "MSFT",
-   "side": "BUY",
+   "date": "2026-12-14",
+   "code": "FDX",
+   "side": "SELL",
+   "qty": 2,
+   "price": 294.62,
+   "avg_cost": 282.76,
+   "pnl_usd": 23.72,
+   "pnl_pct": 4.19,
+   "kind": "利確",
+   "name": "FedEx"
+  },
+  {
+   "date": "2026-12-14",
+   "code": "ELV",
+   "side": "SELL",
    "qty": 1,
-   "price": 475.6,
-   "name": "Microsoft"
+   "price": 366.43,
+   "avg_cost": 388.52,
+   "pnl_usd": -22.09,
+   "pnl_pct": -5.69,
+   "kind": "損切り",
+   "name": "Elevance Health"
   }
  ],
- "alerts": [
-  "MMM(MODE B): expired なのに MMM のポジションが2株あります(矛盾状態)"
- ],
+ "alerts": [],
  "unprotected": []
 }
