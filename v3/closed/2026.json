@@ -16,7 +16,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 100000.0,
     "recommended_shares": 6,
-    "pnl_yen": -16742.80097569339
+    "pnl_yen": -16690.10676297359
   },
   {
     "code": "CVS",
@@ -35,7 +35,7 @@
     "liq_mult": 1.1,
     "recommended_jpy": 110000.00000000001,
     "recommended_shares": 8,
-    "pnl_yen": -998.2212443165481
+    "pnl_yen": -995.0795667283237
   },
   {
     "code": "PRU",
@@ -54,7 +54,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 3,
-    "pnl_yen": -5546.903107888182
+    "pnl_yen": -5529.445473844302
   },
   {
     "code": "PRU",
@@ -73,7 +73,7 @@
     "liq_mult": 0.5,
     "recommended_jpy": 37500.0,
     "recommended_shares": 1,
-    "pnl_yen": -1934.8529470165959
+    "pnl_yen": -1928.7634311154252
   },
   {
     "code": "ERIE",
@@ -111,7 +111,7 @@
     "liq_mult": 1.1,
     "recommended_jpy": 82500.0,
     "recommended_shares": 2,
-    "pnl_yen": -6196.714096210897
+    "pnl_yen": -6177.211327753961
   },
   {
     "code": "BMY",
@@ -130,7 +130,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 7,
-    "pnl_yen": -7713.484132128884
+    "pnl_yen": -7689.20767000888
   },
   {
     "code": "BMY",
@@ -149,7 +149,7 @@
     "liq_mult": 1.1,
     "recommended_jpy": 82500.0,
     "recommended_shares": 8,
-    "pnl_yen": -8815.410436718725
+    "pnl_yen": -8787.665908581577
   },
   {
     "code": "MSFT",
@@ -168,7 +168,7 @@
     "liq_mult": 1.1,
     "recommended_jpy": 82500.0,
     "recommended_shares": 1,
-    "pnl_yen": -7008.5761795043945
+    "pnl_yen": -6986.518257141113
   },
   {
     "code": "MSFT",
@@ -187,7 +187,7 @@
     "liq_mult": 1.1,
     "recommended_jpy": 82500.0,
     "recommended_shares": 1,
-    "pnl_yen": -8512.381460207514
+    "pnl_yen": -8485.590647841804
   },
   {
     "code": "GL",
@@ -206,7 +206,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 90000.0,
     "recommended_shares": 3,
-    "pnl_yen": -11434.109249882866
+    "pnl_yen": -11398.122954283375
   },
   {
     "code": "USB",
@@ -225,7 +225,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 7,
-    "pnl_yen": -7463.933148198295
+    "pnl_yen": -7440.4420918566175
   },
   {
     "code": "USB",
@@ -244,7 +244,7 @@
     "liq_mult": 1.1,
     "recommended_jpy": 82500.0,
     "recommended_shares": 8,
-    "pnl_yen": -5807.799875312485
+    "pnl_yen": -5789.521127180196
   },
   {
     "code": "PFG",
@@ -263,7 +263,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 4,
-    "pnl_yen": -4796.621911914088
+    "pnl_yen": -4781.525619738735
   },
   {
     "code": "PFG",
@@ -282,7 +282,7 @@
     "liq_mult": 0.5,
     "recommended_jpy": 37500.0,
     "recommended_shares": 2,
-    "pnl_yen": -2514.9857167578302
+    "pnl_yen": -2507.0703630163334
   },
   {
     "code": "KEY",
@@ -301,7 +301,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 22,
-    "pnl_yen": -7344.013644150342
+    "pnl_yen": -7320.900007564458
   },
   {
     "code": "KEY",
@@ -320,7 +320,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 23,
-    "pnl_yen": -4472.527758105542
+    "pnl_yen": -4458.45147962484
   },
   {
     "code": "SJM",
@@ -339,7 +339,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 3,
-    "pnl_yen": 6922.691553281271
+    "pnl_yen": 6900.9039335256675
   },
   {
     "code": "DD",
@@ -358,7 +358,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 100000.0,
     "recommended_shares": 4,
-    "pnl_yen": 19879.670634941493
+    "pnl_yen": 19817.103828183295
   },
   {
     "code": "DD",
@@ -377,7 +377,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 100000.0,
     "recommended_shares": 4,
-    "pnl_yen": 19879.670634941493
+    "pnl_yen": 19817.103828183295
   },
   {
     "code": "WTW",
@@ -396,7 +396,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 100000.0,
     "recommended_shares": 2,
-    "pnl_yen": 20084.222612055484
+    "pnl_yen": 20021.012023805175
   },
   {
     "code": "TGT",
@@ -415,7 +415,7 @@
     "liq_mult": 1.1,
     "recommended_jpy": 99000.00000000001,
     "recommended_shares": 4,
-    "pnl_yen": 16362.961403464898
+    "pnl_yen": 16311.462650647387
   },
   {
     "code": "ADI",
@@ -434,7 +434,7 @@
     "liq_mult": 1.1,
     "recommended_jpy": 99000.00000000001,
     "recommended_shares": 1,
-    "pnl_yen": -9568.124108341057
+    "pnl_yen": -9538.010582663585
   },
   {
     "code": "STT",
@@ -453,7 +453,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 2,
-    "pnl_yen": -6558.0804531225
+    "pnl_yen": -6537.4403650672175
   },
   {
     "code": "JPM",
@@ -472,7 +472,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 1,
-    "pnl_yen": -4342.075974490959
+    "pnl_yen": -4328.410263754893
   },
   {
     "code": "CFG",
@@ -491,7 +491,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 6,
-    "pnl_yen": -7403.974941584514
+    "pnl_yen": -7380.6725902569015
   },
   {
     "code": "DVA",
@@ -510,7 +510,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 100000.0,
     "recommended_shares": 3,
-    "pnl_yen": -10340.285221867729
+    "pnl_yen": -10307.741492186207
   },
   {
     "code": "DVA",
@@ -529,7 +529,7 @@
     "liq_mult": 0.5,
     "recommended_jpy": 50000.0,
     "recommended_shares": 1,
-    "pnl_yen": -2424.2392300586216
+    "pnl_yen": -2416.609480540734
   },
   {
     "code": "UNH",
@@ -548,7 +548,7 @@
     "liq_mult": 1.1,
     "recommended_jpy": 99000.00000000001,
     "recommended_shares": 1,
-    "pnl_yen": -6514.331744970754
+    "pnl_yen": -6493.829346166924
   },
   {
     "code": "CBOE",
@@ -567,7 +567,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 250000.0,
     "recommended_shares": 6,
-    "pnl_yen": 135993.92871355964
+    "pnl_yen": 135565.91830964712
   },
   {
     "code": "ED",
@@ -586,7 +586,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 4,
-    "pnl_yen": 7667.461445598578
+    "pnl_yen": 7643.329829567199
   },
   {
     "code": "CL",
@@ -605,7 +605,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 5,
-    "pnl_yen": 6417.105662402464
+    "pnl_yen": 6396.909260897664
   },
   {
     "code": "CL",
@@ -624,7 +624,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 5,
-    "pnl_yen": 7510.928454089444
+    "pnl_yen": 7487.289490557741
   },
   {
     "code": "CL",
@@ -643,7 +643,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 5,
-    "pnl_yen": 8215.831770483346
+    "pnl_yen": 8189.974281786417
   },
   {
     "code": "CL",
@@ -662,7 +662,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 5,
-    "pnl_yen": 8215.831770483346
+    "pnl_yen": 8189.974281786417
   },
   {
     "code": "NWSA",
@@ -681,7 +681,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 15,
-    "pnl_yen": -5712.1884373167995
+    "pnl_yen": -5694.210604751715
   },
   {
     "code": "AIZ",
@@ -700,7 +700,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 90000.0,
     "recommended_shares": 2,
-    "pnl_yen": 14748.960216033169
+    "pnl_yen": 14702.541170131124
   },
   {
     "code": "NWS",
@@ -719,7 +719,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 14,
-    "pnl_yen": -3266.8889752734685
+    "pnl_yen": -3256.607174585224
   },
   {
     "code": "EG",
@@ -738,7 +738,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 1,
-    "pnl_yen": 7723.611514224205
+    "pnl_yen": 7699.3031784393825
   },
   {
     "code": "AMGN",
@@ -757,7 +757,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 90000.0,
     "recommended_shares": 1,
-    "pnl_yen": 13738.751039378345
+    "pnl_yen": 13695.511400394142
   },
   {
     "code": "REGN",
@@ -795,7 +795,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 100000.0,
     "recommended_shares": 5,
-    "pnl_yen": -11667.457535156282
+    "pnl_yen": -11630.736828140216
   },
   {
     "code": "FTV",
@@ -814,7 +814,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 8,
-    "pnl_yen": 11130.753388207044
+    "pnl_yen": 11095.721837176767
   },
   {
     "code": "FTV",
@@ -833,7 +833,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 8,
-    "pnl_yen": 11885.895208329066
+    "pnl_yen": 11848.487017705396
   },
   {
     "code": "LH",
@@ -852,7 +852,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 1,
-    "pnl_yen": 8504.281038125046
+    "pnl_yen": 8477.515720021911
   },
   {
     "code": "CHD",
@@ -871,7 +871,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 4,
-    "pnl_yen": 7193.309569001431
+    "pnl_yen": 7170.670239707688
   },
   {
     "code": "CHD",
@@ -890,7 +890,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 4,
-    "pnl_yen": 8013.272074377397
+    "pnl_yen": 7988.052096914733
   },
   {
     "code": "PFE",
@@ -909,7 +909,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 17,
-    "pnl_yen": 7699.711127381597
+    "pnl_yen": 7675.478012706444
   },
   {
     "code": "KO",
@@ -928,7 +928,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 5,
-    "pnl_yen": 6157.822921386687
+    "pnl_yen": 6138.442554184003
   },
   {
     "code": "GILD",
@@ -947,7 +947,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 90000.0,
     "recommended_shares": 4,
-    "pnl_yen": 12717.534091347829
+    "pnl_yen": 12677.508503774181
   },
   {
     "code": "GILD",
@@ -966,7 +966,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 90000.0,
     "recommended_shares": 4,
-    "pnl_yen": 12717.534091347829
+    "pnl_yen": 12677.508503774181
   },
   {
     "code": "BNY",
@@ -985,7 +985,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 3,
-    "pnl_yen": -1803.5901321312413
+    "pnl_yen": -1797.9137365138158
   },
   {
     "code": "IVZ",
@@ -1004,7 +1004,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 15,
-    "pnl_yen": -4691.290461950703
+    "pnl_yen": -4676.525676901219
   },
   {
     "code": "INCY",
@@ -1023,7 +1023,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 3,
-    "pnl_yen": -5838.590628054226
+    "pnl_yen": -5820.214972930262
   },
   {
     "code": "IVZ",
@@ -1042,7 +1042,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 15,
-    "pnl_yen": -4034.999568676867
+    "pnl_yen": -4022.300312088628
   },
   {
     "code": "BAC",
@@ -1061,7 +1061,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 7,
-    "pnl_yen": -7021.542789211497
+    "pnl_yen": -6999.444057350978
   },
   {
     "code": "KEYS",
@@ -1080,7 +1080,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 125000.0,
     "recommended_shares": 2,
-    "pnl_yen": 29570.029024538224
+    "pnl_yen": 29476.96398710442
   },
   {
     "code": "RTX",
@@ -1099,7 +1099,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 2,
-    "pnl_yen": -7110.667213369161
+    "pnl_yen": -7088.287982363254
   },
   {
     "code": "AFL",
@@ -1118,7 +1118,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 3,
-    "pnl_yen": -3388.424360222183
+    "pnl_yen": -3377.760054155253
   },
   {
     "code": "KVUE",
@@ -1137,7 +1137,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 24,
-    "pnl_yen": -5269.7993146581575
+    "pnl_yen": -5253.213802683167
   },
   {
     "code": "COF",
@@ -1156,7 +1156,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 2,
-    "pnl_yen": -4945.703306357376
+    "pnl_yen": -4930.137813913636
   },
   {
     "code": "ITW",
@@ -1175,7 +1175,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 1,
-    "pnl_yen": -3681.73085210938
+    "pnl_yen": -3670.1434296118096
   },
   {
     "code": "SCHW",
@@ -1194,7 +1194,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 4,
-    "pnl_yen": -1529.728609492071
+    "pnl_yen": -1524.9141316236928
   },
   {
     "code": "ACGL",
@@ -1213,7 +1213,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 4,
-    "pnl_yen": -3545.611122060567
+    "pnl_yen": -3534.45210589841
   },
   {
     "code": "GM",
@@ -1232,7 +1232,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 5,
-    "pnl_yen": -5493.426351635717
+    "pnl_yen": -5476.137023693882
   },
   {
     "code": "NTRS",
@@ -1251,7 +1251,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 2,
-    "pnl_yen": -3091.878688564524
+    "pnl_yen": -3082.147693520412
   },
   {
     "code": "GD",
@@ -1270,7 +1270,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 1,
-    "pnl_yen": -5657.096418327652
+    "pnl_yen": -5639.291975541972
   },
   {
     "code": "HPE",
@@ -1289,7 +1289,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 250000.0,
     "recommended_shares": 34,
-    "pnl_yen": 102286.32889662375
+    "pnl_yen": 101964.40560666582
   },
   {
     "code": "BIIB",
@@ -1308,7 +1308,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 2,
-    "pnl_yen": 8249.864484733902
+    "pnl_yen": 8223.899885698222
   },
   {
     "code": "FITB",
@@ -1327,7 +1327,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 8,
-    "pnl_yen": -5347.584136962891
+    "pnl_yen": -5330.753814697266
   },
   {
     "code": "MS",
@@ -1346,7 +1346,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 2,
-    "pnl_yen": -5663.579723181203
+    "pnl_yen": -5645.754875646904
   },
   {
     "code": "D",
@@ -1365,7 +1365,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 6,
-    "pnl_yen": -5255.215587722138
+    "pnl_yen": -5238.675974758342
   },
   {
     "code": "KHC",
@@ -1383,8 +1383,8 @@
     "O": 23.600000381469727,
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
-    "recommended_shares": 17,
-    "pnl_yen": -6005.499874516623
+    "recommended_shares": 18,
+    "pnl_yen": -6338.751787012909
   },
   {
     "code": "CASY",
@@ -1403,7 +1403,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 125000.0,
     "recommended_shares": 1,
-    "pnl_yen": -28509.915214573964
+    "pnl_yen": -28420.18664770387
   },
   {
     "code": "AEE",
@@ -1422,7 +1422,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 4,
-    "pnl_yen": -5383.234895688482
+    "pnl_yen": -5366.292370651849
   },
   {
     "code": "AXP",
@@ -1441,7 +1441,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 1,
-    "pnl_yen": -4447.408660782501
+    "pnl_yen": -4433.4114390295
   },
   {
     "code": "FFIV",
@@ -1460,7 +1460,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 90000.0,
     "recommended_shares": 1,
-    "pnl_yen": 10182.853172523064
+    "pnl_yen": 10150.804924924209
   },
   {
     "code": "KEY",
@@ -1479,7 +1479,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 20,
-    "pnl_yen": -5752.7029110107105
+    "pnl_yen": -5734.597568222089
   },
   {
     "code": "COST",
@@ -1536,7 +1536,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 6,
-    "pnl_yen": -6256.671066496521
+    "pnl_yen": -6236.979596916586
   },
   {
     "code": "MMM",
@@ -1555,7 +1555,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 2,
-    "pnl_yen": -3971.7956915698014
+    "pnl_yen": -3959.2953550159
   },
   {
     "code": "TT",
@@ -1573,8 +1573,8 @@
     "O": 423.6499938964844,
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
-    "recommended_shares": 0,
-    "pnl_yen": -0.0
+    "recommended_shares": 1,
+    "pnl_yen": -6446.9819474658
   },
   {
     "code": "TROW",
@@ -1593,7 +1593,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 4,
-    "pnl_yen": -4556.794030771591
+    "pnl_yen": -4542.452543088235
   },
   {
     "code": "DTE",
@@ -1612,7 +1612,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 3,
-    "pnl_yen": -5473.982618715847
+    "pnl_yen": -5456.754485564539
   },
   {
     "code": "DTE",
@@ -1631,7 +1631,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 3,
-    "pnl_yen": -5473.982618715847
+    "pnl_yen": -5456.754485564539
   },
   {
     "code": "DE",
@@ -1650,7 +1650,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 100000.0,
     "recommended_shares": 1,
-    "pnl_yen": 18070.621124936053
+    "pnl_yen": 18013.747895963275
   },
   {
     "code": "DE",
@@ -1669,7 +1669,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 100000.0,
     "recommended_shares": 1,
-    "pnl_yen": 18821.71273401684
+    "pnl_yen": 18762.47561258196
   },
   {
     "code": "URI",
@@ -1707,7 +1707,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 1,
-    "pnl_yen": 9150.853464841377
+    "pnl_yen": 9122.053204971831
   },
   {
     "code": "MSI",
@@ -1726,7 +1726,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 1,
-    "pnl_yen": 9150.853464841377
+    "pnl_yen": 9122.053204971831
   },
   {
     "code": "HON",
@@ -1745,7 +1745,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 1,
-    "pnl_yen": -4028.4393023955636
+    "pnl_yen": -4015.760692774784
   },
   {
     "code": "HON",
@@ -1764,7 +1764,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 1,
-    "pnl_yen": -4028.4393023955636
+    "pnl_yen": -4015.760692774784
   },
   {
     "code": "IR",
@@ -1783,7 +1783,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 5,
-    "pnl_yen": -5136.918764379807
+    "pnl_yen": -5120.751464148052
   },
   {
     "code": "AON",
@@ -1802,7 +1802,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 1,
-    "pnl_yen": -3477.553729692474
+    "pnl_yen": -3466.6089089158922
   },
   {
     "code": "HRL",
@@ -1821,7 +1821,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 18,
-    "pnl_yen": -5323.2763799926615
+    "pnl_yen": -5306.52256094286
   },
   {
     "code": "CNP",
@@ -1840,7 +1840,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 11,
-    "pnl_yen": -5204.982029306644
+    "pnl_yen": -5188.600515206752
   },
   {
     "code": "TXT",
@@ -1859,7 +1859,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 5,
-    "pnl_yen": -7219.235370446695
+    "pnl_yen": -7196.514445504872
   },
   {
     "code": "TXT",
@@ -1878,7 +1878,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 5,
-    "pnl_yen": -4488.730456762714
+    "pnl_yen": -4474.603183920262
   },
   {
     "code": "WMT",
@@ -1897,7 +1897,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 90000.0,
     "recommended_shares": 4,
-    "pnl_yen": -10494.230331279337
+    "pnl_yen": -10461.202093876898
   },
   {
     "code": "WMT",
@@ -1916,7 +1916,7 @@
     "liq_mult": 1.0,
     "recommended_jpy": 90000.0,
     "recommended_shares": 4,
-    "pnl_yen": -10341.90481175296
+    "pnl_yen": -10309.35598477535
   },
   {
     "code": "UPS",
@@ -1935,6 +1935,6 @@
     "liq_mult": 1.0,
     "recommended_jpy": 75000.0,
     "recommended_shares": 4,
-    "pnl_yen": -5470.739729960915
+    "pnl_yen": -5453.521803074982
   }
 ]
