@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 21:02 ET",
+  "updated": "2027-01-01 16:39 ET",
   "watching": [
     {
       "code": "ABBV",
@@ -15,9 +15,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -34,9 +34,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -53,9 +53,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -72,9 +72,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -91,9 +91,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -110,9 +110,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -129,9 +129,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -148,9 +148,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 15,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -167,9 +167,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 6,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -186,9 +186,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -205,9 +205,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -224,9 +224,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -243,9 +243,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 37500.0,
-      "recommended_usd": 230.87294322419476,
+      "recommended_usd": 230.69824236213373,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -262,9 +262,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -281,9 +281,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -300,9 +300,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -319,9 +319,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 50000.0,
-      "recommended_usd": 307.830590965593,
+      "recommended_usd": 307.59765648284497,
       "recommended_shares": 17,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -338,9 +338,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -357,9 +357,9 @@
       "zone_badge": "off",
       "zone_badge_label": "⚪ 監視のみ・指値解除",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -376,9 +376,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -395,9 +395,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -414,9 +414,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -433,9 +433,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -452,9 +452,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 50000.0,
-      "recommended_usd": 307.830590965593,
+      "recommended_usd": 307.59765648284497,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -471,9 +471,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -490,9 +490,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 12,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -509,9 +509,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -528,9 +528,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -547,9 +547,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -566,9 +566,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -585,9 +585,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 62500.0,
-      "recommended_usd": 384.78823870699125,
+      "recommended_usd": 384.4970706035562,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥激アツ"
     },
     {
@@ -604,9 +604,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 62500.0,
-      "recommended_usd": 384.78823870699125,
+      "recommended_usd": 384.4970706035562,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -623,9 +623,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -642,9 +642,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -661,9 +661,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -680,9 +680,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -699,9 +699,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 15,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -718,9 +718,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -737,9 +737,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -756,9 +756,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -775,9 +775,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥激アツ"
     },
     {
@@ -794,9 +794,9 @@
       "zone_badge": "off",
       "zone_badge_label": "⚪ 監視のみ・指値解除",
       "recommended_jpy": 45000.0,
-      "recommended_usd": 277.0475318690337,
+      "recommended_usd": 276.8378908345605,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -813,9 +813,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -832,9 +832,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -851,9 +851,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -870,9 +870,9 @@
       "zone_badge": "off",
       "zone_badge_label": "⚪ 監視のみ・指値解除",
       "recommended_jpy": 45000.0,
-      "recommended_usd": 277.0475318690337,
+      "recommended_usd": 276.8378908345605,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -889,9 +889,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 45000.0,
-      "recommended_usd": 277.0475318690337,
+      "recommended_usd": 276.8378908345605,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -908,9 +908,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -927,9 +927,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -946,9 +946,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -965,9 +965,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -984,9 +984,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 7,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1003,9 +1003,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 7,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1022,9 +1022,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1041,9 +1041,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1060,9 +1060,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1079,9 +1079,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1098,9 +1098,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1117,9 +1117,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1136,9 +1136,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 37500.0,
-      "recommended_usd": 230.87294322419476,
+      "recommended_usd": 230.69824236213373,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1155,9 +1155,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1174,9 +1174,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1193,9 +1193,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 37500.0,
-      "recommended_usd": 230.87294322419476,
+      "recommended_usd": 230.69824236213373,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1212,9 +1212,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 37500.0,
-      "recommended_usd": 230.87294322419476,
+      "recommended_usd": 230.69824236213373,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1231,9 +1231,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1250,9 +1250,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1269,9 +1269,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1288,9 +1288,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1307,9 +1307,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1326,9 +1326,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1345,9 +1345,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1364,9 +1364,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1383,9 +1383,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1402,9 +1402,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1421,9 +1421,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1440,9 +1440,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1459,9 +1459,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1478,9 +1478,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1497,9 +1497,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1516,9 +1516,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1535,9 +1535,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1554,9 +1554,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1573,9 +1573,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1592,9 +1592,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 6,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1611,9 +1611,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1630,9 +1630,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1649,9 +1649,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1668,9 +1668,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥激アツ"
     },
     {
@@ -1687,9 +1687,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥激アツ"
     },
     {
@@ -1706,9 +1706,9 @@
       "zone_badge": "off",
       "zone_badge_label": "⚪ 監視のみ・指値解除",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1725,9 +1725,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -1744,9 +1744,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -1763,9 +1763,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 62500.0,
-      "recommended_usd": 384.78823870699125,
+      "recommended_usd": 384.4970706035562,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥激アツ"
     },
     {
@@ -1782,9 +1782,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -1801,9 +1801,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -1820,9 +1820,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -1839,9 +1839,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -1858,9 +1858,9 @@
       "zone_badge": "off",
       "zone_badge_label": "⚪ 監視のみ・指値解除",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 9,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -1877,9 +1877,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -1896,9 +1896,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 9,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -1915,9 +1915,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -1934,9 +1934,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 275000.0,
-      "recommended_usd": 1693.0682503107616,
+      "recommended_usd": 1691.7871106556472,
       "recommended_shares": 7,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -1953,9 +1953,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -1972,9 +1972,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -1991,9 +1991,9 @@
       "zone_badge": "off",
       "zone_badge_label": "⚪ 監視のみ・指値解除",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2010,9 +2010,9 @@
       "zone_badge": "off",
       "zone_badge_label": "⚪ 監視のみ・指値解除",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2029,9 +2029,9 @@
       "zone_badge": "off",
       "zone_badge_label": "⚪ 監視のみ・指値解除",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 12,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2048,9 +2048,9 @@
       "zone_badge": "off",
       "zone_badge_label": "⚪ 監視のみ・指値解除",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 6,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2067,9 +2067,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -2086,9 +2086,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 8,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -2105,9 +2105,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -2124,9 +2124,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 6,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -2143,9 +2143,9 @@
       "zone_badge": "off",
       "zone_badge_label": "⚪ 監視のみ・指値解除",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2162,9 +2162,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 6,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -2181,9 +2181,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2200,9 +2200,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -2219,9 +2219,9 @@
       "zone_badge": "off",
       "zone_badge_label": "⚪ 監視のみ・指値解除",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 8,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2238,9 +2238,9 @@
       "zone_badge": "off",
       "zone_badge_label": "⚪ 監視のみ・指値解除",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2257,9 +2257,9 @@
       "zone_badge": "off",
       "zone_badge_label": "⚪ 監視のみ・指値解除",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 18,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2276,9 +2276,9 @@
       "zone_badge": "off",
       "zone_badge_label": "⚪ 監視のみ・指値解除",
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 7,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2295,9 +2295,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 88,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -2314,9 +2314,9 @@
       "zone_badge": "off",
       "zone_badge_label": "⚪ 監視のみ・指値解除",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2333,9 +2333,9 @@
       "zone_badge": "off",
       "zone_badge_label": "⚪ 監視のみ・指値解除",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2352,9 +2352,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -2371,9 +2371,9 @@
       "zone_badge": "off",
       "zone_badge_label": "⚪ 監視のみ・指値解除",
       "recommended_jpy": 62500.0,
-      "recommended_usd": 384.78823870699125,
+      "recommended_usd": 384.4970706035562,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2390,9 +2390,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 62500.0,
-      "recommended_usd": 384.78823870699125,
+      "recommended_usd": 384.4970706035562,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -2409,9 +2409,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 18,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2428,9 +2428,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 275000.0,
-      "recommended_usd": 1693.0682503107616,
+      "recommended_usd": 1691.7871106556472,
       "recommended_shares": 15,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -2447,9 +2447,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 50000.0,
-      "recommended_usd": 307.830590965593,
+      "recommended_usd": 307.59765648284497,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2466,9 +2466,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 62500.0,
-      "recommended_usd": 384.78823870699125,
+      "recommended_usd": 384.4970706035562,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -2485,9 +2485,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -2504,9 +2504,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -2523,9 +2523,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 275000.0,
-      "recommended_usd": 1693.0682503107616,
+      "recommended_usd": 1691.7871106556472,
       "recommended_shares": 12,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -2542,9 +2542,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 6,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -2561,9 +2561,9 @@
       "zone_badge": "off",
       "zone_badge_label": "⚪ 監視のみ・指値解除",
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2580,9 +2580,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 14,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥激アツ"
     },
     {
@@ -2599,9 +2599,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 275000.0,
-      "recommended_usd": 1693.0682503107616,
+      "recommended_usd": 1691.7871106556472,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -2618,9 +2618,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -2637,9 +2637,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2656,9 +2656,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥激アツ"
     },
     {
@@ -2675,9 +2675,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -2694,9 +2694,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 37500.0,
-      "recommended_usd": 230.87294322419476,
+      "recommended_usd": 230.69824236213373,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2713,9 +2713,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 37500.0,
-      "recommended_usd": 230.87294322419476,
+      "recommended_usd": 230.69824236213373,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2732,9 +2732,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2751,9 +2751,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2770,9 +2770,9 @@
       "zone_badge": "off",
       "zone_badge_label": "⚪ 監視のみ・指値解除",
       "recommended_jpy": 37500.0,
-      "recommended_usd": 230.87294322419476,
+      "recommended_usd": 230.69824236213373,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2789,9 +2789,9 @@
       "zone_badge": "off",
       "zone_badge_label": "⚪ 監視のみ・指値解除",
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2808,9 +2808,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 13,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -2827,9 +2827,9 @@
       "zone_badge": "off",
       "zone_badge_label": "⚪ 監視のみ・指値解除",
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 11,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2846,9 +2846,9 @@
       "zone_badge": "off",
       "zone_badge_label": "⚪ 監視のみ・指値解除",
       "recommended_jpy": 37500.0,
-      "recommended_usd": 230.87294322419476,
+      "recommended_usd": 230.69824236213373,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2865,9 +2865,9 @@
       "zone_badge": "off",
       "zone_badge_label": "⚪ 監視のみ・指値解除",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2884,9 +2884,9 @@
       "zone_badge": "off",
       "zone_badge_label": "⚪ 監視のみ・指値解除",
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 15,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2903,9 +2903,9 @@
       "zone_badge": "off",
       "zone_badge_label": "⚪ 監視のみ・指値解除",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 14,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2922,9 +2922,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 19,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -2941,9 +2941,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2960,9 +2960,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -2979,9 +2979,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 12,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥激アツ"
     },
     {
@@ -2998,9 +2998,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 62500.0,
-      "recommended_usd": 384.78823870699125,
+      "recommended_usd": 384.4970706035562,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥激アツ"
     },
     {
@@ -3017,9 +3017,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 62500.0,
-      "recommended_usd": 384.78823870699125,
+      "recommended_usd": 384.4970706035562,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3036,9 +3036,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -3055,9 +3055,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3074,9 +3074,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 21,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3093,9 +3093,9 @@
       "zone_badge": "off",
       "zone_badge_label": "⚪ 監視のみ・指値解除",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3112,9 +3112,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 275000.0,
-      "recommended_usd": 1693.0682503107616,
+      "recommended_usd": 1691.7871106556472,
       "recommended_shares": 10,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -3131,9 +3131,9 @@
       "zone_badge": "near",
       "zone_badge_label": "🟡 市場ゾーン切替接近",
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     }
   ],
@@ -3153,9 +3153,9 @@
       "gap_sl_pct": 16.201339043431435,
       "unrealized_pct": -1.6686435109373579,
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3173,9 +3173,9 @@
       "gap_sl_pct": 18.370845475900026,
       "unrealized_pct": -1.7481003040429444,
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 14,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3193,9 +3193,9 @@
       "gap_sl_pct": 14.810750496725742,
       "unrealized_pct": 0.8869242011914092,
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 7,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3213,9 +3213,9 @@
       "gap_sl_pct": 14.322113918309515,
       "unrealized_pct": -2.183777973874246,
       "recommended_jpy": 45000.0,
-      "recommended_usd": 277.0475318690337,
+      "recommended_usd": 276.8378908345605,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3233,9 +3233,9 @@
       "gap_sl_pct": 5.943036292563352,
       "unrealized_pct": -3.6044680606939674,
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3253,9 +3253,9 @@
       "gap_sl_pct": 5.943036292563352,
       "unrealized_pct": -3.1918859840088265,
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3273,9 +3273,9 @@
       "gap_sl_pct": 5.685929839240461,
       "unrealized_pct": -2.637415771838956,
       "recommended_jpy": 37500.0,
-      "recommended_usd": 230.87294322419476,
+      "recommended_usd": 230.69824236213373,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3293,9 +3293,9 @@
       "gap_sl_pct": 10.454744127266803,
       "unrealized_pct": -0.1737659197737033,
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3313,9 +3313,9 @@
       "gap_sl_pct": 8.292570541925839,
       "unrealized_pct": -1.4301847188912875,
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3333,9 +3333,9 @@
       "gap_sl_pct": 7.968205630960372,
       "unrealized_pct": -0.6931012806557459,
       "recommended_jpy": 37500.0,
-      "recommended_usd": 230.87294322419476,
+      "recommended_usd": 230.69824236213373,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3353,9 +3353,9 @@
       "gap_sl_pct": 4.695565510948574,
       "unrealized_pct": -4.560225853525843,
       "recommended_jpy": 45000.0,
-      "recommended_usd": 277.0475318690337,
+      "recommended_usd": 276.8378908345605,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3373,9 +3373,9 @@
       "gap_sl_pct": 3.288199344129636,
       "unrealized_pct": -2.2012081864253985,
       "recommended_jpy": 37500.0,
-      "recommended_usd": 230.87294322419476,
+      "recommended_usd": 230.69824236213373,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3393,9 +3393,9 @@
       "gap_sl_pct": 26.542416472136924,
       "unrealized_pct": 1.9993464627185236,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 27,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥激アツ"
     },
     {
@@ -3413,9 +3413,9 @@
       "gap_sl_pct": 76.86711644941843,
       "unrealized_pct": -4.362807103048671,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -3433,9 +3433,9 @@
       "gap_sl_pct": 44.41179482445387,
       "unrealized_pct": -2.4367741353912518,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 8,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -3453,9 +3453,9 @@
       "gap_sl_pct": 94.05549767969597,
       "unrealized_pct": -4.840310219482886,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -3473,9 +3473,9 @@
       "gap_sl_pct": 31.482557281879796,
       "unrealized_pct": -1.9431919252069192,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -3493,9 +3493,9 @@
       "gap_sl_pct": 5.3419201475989375,
       "unrealized_pct": -5.9169482422206965,
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3513,9 +3513,9 @@
       "gap_sl_pct": 11.769388886600517,
       "unrealized_pct": 1.7666128672766679,
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 8,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3533,9 +3533,9 @@
       "gap_sl_pct": 17.9622132595231,
       "unrealized_pct": 0.9536271421398962,
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3553,9 +3553,9 @@
       "gap_sl_pct": 10.932555247783181,
       "unrealized_pct": 4.166315669704139,
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3573,9 +3573,9 @@
       "gap_sl_pct": 15.174705677057105,
       "unrealized_pct": 2.911339199420103,
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3593,9 +3593,9 @@
       "gap_sl_pct": 20.168644873497424,
       "unrealized_pct": 7.462379348800252,
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3613,9 +3613,9 @@
       "gap_sl_pct": 18.896479581962815,
       "unrealized_pct": 7.626618233065656,
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3633,9 +3633,9 @@
       "gap_sl_pct": 12.488364031912475,
       "unrealized_pct": 5.419290202916585,
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3653,9 +3653,9 @@
       "gap_sl_pct": 49.55816151866323,
       "unrealized_pct": 2.02195648760055,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -3673,9 +3673,9 @@
       "gap_sl_pct": 67.17883896279633,
       "unrealized_pct": 4.379458538312703,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 6,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -3693,9 +3693,9 @@
       "gap_sl_pct": 57.886711315671114,
       "unrealized_pct": 1.8392394205423472,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 10,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -3713,9 +3713,9 @@
       "gap_sl_pct": 29.15180159318528,
       "unrealized_pct": 11.38228049970665,
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3733,9 +3733,9 @@
       "gap_sl_pct": 12.672367324436618,
       "unrealized_pct": 1.7350606204856796,
       "recommended_jpy": 37500.0,
-      "recommended_usd": 230.87294322419476,
+      "recommended_usd": 230.69824236213373,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3753,9 +3753,9 @@
       "gap_sl_pct": 34.127099738875735,
       "unrealized_pct": 13.29432872982296,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 6,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3773,9 +3773,9 @@
       "gap_sl_pct": 18.254575092671054,
       "unrealized_pct": 5.3291572639334674,
       "recommended_jpy": 45000.0,
-      "recommended_usd": 277.0475318690337,
+      "recommended_usd": 276.8378908345605,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3793,9 +3793,9 @@
       "gap_sl_pct": 11.069481479989262,
       "unrealized_pct": 2.859668489235009,
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3813,9 +3813,9 @@
       "gap_sl_pct": 8.292570541925839,
       "unrealized_pct": -1.4301847188912875,
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3833,9 +3833,9 @@
       "gap_sl_pct": 11.757083993875767,
       "unrealized_pct": 3.454222851980973,
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3853,9 +3853,9 @@
       "gap_sl_pct": 11.440308247365586,
       "unrealized_pct": 2.335067973928082,
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3873,9 +3873,9 @@
       "gap_sl_pct": 11.91715680544859,
       "unrealized_pct": 1.6684104410398766,
       "recommended_jpy": 37500.0,
-      "recommended_usd": 230.87294322419476,
+      "recommended_usd": 230.69824236213373,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3893,9 +3893,9 @@
       "gap_sl_pct": 29.212725493044918,
       "unrealized_pct": 7.57555512930533,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3913,9 +3913,9 @@
       "gap_sl_pct": 25.52278483951323,
       "unrealized_pct": 7.706189794940432,
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3933,9 +3933,9 @@
       "gap_sl_pct": 18.037664054348912,
       "unrealized_pct": -1.7048179243828379,
       "recommended_jpy": 50000.0,
-      "recommended_usd": 307.830590965593,
+      "recommended_usd": 307.59765648284497,
       "recommended_shares": 9,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3953,9 +3953,9 @@
       "gap_sl_pct": 9.636648574475336,
       "unrealized_pct": 0.3646704123117884,
       "recommended_jpy": 37500.0,
-      "recommended_usd": 230.87294322419476,
+      "recommended_usd": 230.69824236213373,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3973,9 +3973,9 @@
       "gap_sl_pct": 7.991812236942226,
       "unrealized_pct": 1.0118047064270603,
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -3993,9 +3993,9 @@
       "gap_sl_pct": 49.56282817834923,
       "unrealized_pct": -3.887194596179435,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -4013,9 +4013,9 @@
       "gap_sl_pct": 19.353064112851605,
       "unrealized_pct": 4.781135770732379,
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 8,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4033,9 +4033,9 @@
       "gap_sl_pct": 34.31473468899798,
       "unrealized_pct": 1.3422240648672554,
       "recommended_jpy": 62500.0,
-      "recommended_usd": 384.78823870699125,
+      "recommended_usd": 384.4970706035562,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -4053,9 +4053,9 @@
       "gap_sl_pct": 16.843374254178112,
       "unrealized_pct": 0.43355294754491,
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 18,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4073,9 +4073,9 @@
       "gap_sl_pct": 10.454744127266803,
       "unrealized_pct": -2.74508303443005,
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4093,9 +4093,9 @@
       "gap_sl_pct": 13.766519939460586,
       "unrealized_pct": -0.6836204596287779,
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 11,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4113,9 +4113,9 @@
       "gap_sl_pct": 27.324501949334678,
       "unrealized_pct": -0.3176220316384623,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥激アツ"
     },
     {
@@ -4133,9 +4133,9 @@
       "gap_sl_pct": 3.288199344129636,
       "unrealized_pct": -4.768283845805165,
       "recommended_jpy": 37500.0,
-      "recommended_usd": 230.87294322419476,
+      "recommended_usd": 230.69824236213373,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4153,9 +4153,9 @@
       "gap_sl_pct": 8.875092488065023,
       "unrealized_pct": 0.1707309629858994,
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 6,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4173,9 +4173,9 @@
       "gap_sl_pct": 83.61781266785013,
       "unrealized_pct": 5.038067501192857,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 8,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -4193,9 +4193,9 @@
       "gap_sl_pct": 11.316962952903673,
       "unrealized_pct": 0.9544104990969501,
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4213,9 +4213,9 @@
       "gap_sl_pct": 7.968205630960372,
       "unrealized_pct": -1.0801965214749345,
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4233,9 +4233,9 @@
       "gap_sl_pct": 31.506582839850577,
       "unrealized_pct": -2.7891944620260665,
       "recommended_jpy": 125000.0,
-      "recommended_usd": 769.5764774139825,
+      "recommended_usd": 768.9941412071124,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -4253,9 +4253,9 @@
       "gap_sl_pct": 37.59582863392216,
       "unrealized_pct": 12.217448992081335,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 7,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -4273,9 +4273,9 @@
       "gap_sl_pct": 21.993899496832405,
       "unrealized_pct": -8.4982333494683,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 6,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -4293,9 +4293,9 @@
       "gap_sl_pct": 36.89438879937493,
       "unrealized_pct": -4.491770815653892,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 8,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -4313,9 +4313,9 @@
       "gap_sl_pct": 67.9276194381405,
       "unrealized_pct": -2.7405961820573976,
       "recommended_jpy": 62500.0,
-      "recommended_usd": 384.78823870699125,
+      "recommended_usd": 384.4970706035562,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -4333,9 +4333,9 @@
       "gap_sl_pct": 5.3419201475989375,
       "unrealized_pct": -4.994146998588703,
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4353,9 +4353,9 @@
       "gap_sl_pct": 23.261184110479387,
       "unrealized_pct": 10.034996262595682,
       "recommended_jpy": 45000.0,
-      "recommended_usd": 277.0475318690337,
+      "recommended_usd": 276.8378908345605,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4373,9 +4373,9 @@
       "gap_sl_pct": 15.560896881763627,
       "unrealized_pct": -7.366075721653546,
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥激アツ"
     },
     {
@@ -4393,9 +4393,9 @@
       "gap_sl_pct": 10.379687795493648,
       "unrealized_pct": 1.603134029096725,
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4413,9 +4413,9 @@
       "gap_sl_pct": 14.433828968789545,
       "unrealized_pct": 5.241403725887129,
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4433,9 +4433,9 @@
       "gap_sl_pct": 23.261184110479387,
       "unrealized_pct": 10.034996262595682,
       "recommended_jpy": 45000.0,
-      "recommended_usd": 277.0475318690337,
+      "recommended_usd": 276.8378908345605,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4453,9 +4453,9 @@
       "gap_sl_pct": 0.9419167944886309,
       "unrealized_pct": -14.069874262335766,
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4473,9 +4473,9 @@
       "gap_sl_pct": 48.12948064316907,
       "unrealized_pct": 17.022820169566565,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -4493,9 +4493,9 @@
       "gap_sl_pct": 4.5815944394684385,
       "unrealized_pct": -6.744352956742217,
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 17,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4513,9 +4513,9 @@
       "gap_sl_pct": 33.482611672853324,
       "unrealized_pct": -3.8946836458866465,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 7,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -4533,9 +4533,9 @@
       "gap_sl_pct": 4.695565510948574,
       "unrealized_pct": -9.873039040161633,
       "recommended_jpy": 45000.0,
-      "recommended_usd": 277.0475318690337,
+      "recommended_usd": 276.8378908345605,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4553,9 +4553,9 @@
       "gap_sl_pct": 10.379687795493648,
       "unrealized_pct": -1.8976819147545516,
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4573,9 +4573,9 @@
       "gap_sl_pct": 20.376259581640415,
       "unrealized_pct": -4.02128457335619,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 7,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4593,9 +4593,9 @@
       "gap_sl_pct": 12.039959010886506,
       "unrealized_pct": 4.745551436825651,
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4613,9 +4613,9 @@
       "gap_sl_pct": 8.335880347487278,
       "unrealized_pct": -2.3456918755934755,
       "recommended_jpy": 37500.0,
-      "recommended_usd": 230.87294322419476,
+      "recommended_usd": 230.69824236213373,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4633,9 +4633,9 @@
       "gap_sl_pct": 12.006840531033717,
       "unrealized_pct": 0.06275350251854031,
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 13,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4653,9 +4653,9 @@
       "gap_sl_pct": 11.557565217485458,
       "unrealized_pct": -2.135415928507273,
       "recommended_jpy": 45000.0,
-      "recommended_usd": 277.0475318690337,
+      "recommended_usd": 276.8378908345605,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4673,9 +4673,9 @@
       "gap_sl_pct": 5.748630093086786,
       "unrealized_pct": -0.45519375328310047,
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 8,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4693,9 +4693,9 @@
       "gap_sl_pct": 18.639495092735327,
       "unrealized_pct": 7.819056895930994,
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 16,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4713,9 +4713,9 @@
       "gap_sl_pct": 9.398641780931122,
       "unrealized_pct": -3.5002499191143546,
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4733,9 +4733,9 @@
       "gap_sl_pct": 28.978916809954313,
       "unrealized_pct": 5.93508371987546,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4753,9 +4753,9 @@
       "gap_sl_pct": 21.83687262080899,
       "unrealized_pct": 6.141837279200027,
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4773,9 +4773,9 @@
       "gap_sl_pct": 76.66519319816885,
       "unrealized_pct": 9.486933061540768,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 27,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -4793,9 +4793,9 @@
       "gap_sl_pct": 49.46690317344938,
       "unrealized_pct": 11.691460201367322,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -4813,9 +4813,9 @@
       "gap_sl_pct": 8.477610118353544,
       "unrealized_pct": -0.7877757606053915,
       "recommended_jpy": 37500.0,
-      "recommended_usd": 230.87294322419476,
+      "recommended_usd": 230.69824236213373,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4833,9 +4833,9 @@
       "gap_sl_pct": 18.853523097215696,
       "unrealized_pct": 6.084034716520082,
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 6,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4853,9 +4853,9 @@
       "gap_sl_pct": 15.413671880077057,
       "unrealized_pct": 4.74010310987494,
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4873,9 +4873,9 @@
       "gap_sl_pct": 16.72846605531105,
       "unrealized_pct": 0.7470977069204743,
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4893,9 +4893,9 @@
       "gap_sl_pct": 14.8891486503473,
       "unrealized_pct": 2.4655506714847437,
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4913,9 +4913,9 @@
       "gap_sl_pct": 82.00872001317994,
       "unrealized_pct": 0.08181782244960376,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 23,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -4933,9 +4933,9 @@
       "gap_sl_pct": 32.455379607805476,
       "unrealized_pct": 7.537497838350039,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥激アツ"
     },
     {
@@ -4953,9 +4953,9 @@
       "gap_sl_pct": 20.78981831051404,
       "unrealized_pct": -16.565308435436013,
       "recommended_jpy": 62500.0,
-      "recommended_usd": 384.78823870699125,
+      "recommended_usd": 384.4970706035562,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -4973,9 +4973,9 @@
       "gap_sl_pct": 10.20440946592326,
       "unrealized_pct": -1.3784887306243774,
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -4993,9 +4993,9 @@
       "gap_sl_pct": 26.868828618419965,
       "unrealized_pct": 9.188297326043909,
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -5013,9 +5013,9 @@
       "gap_sl_pct": 5.084906957723848,
       "unrealized_pct": -3.6735782069409995,
       "recommended_jpy": 37500.0,
-      "recommended_usd": 230.87294322419476,
+      "recommended_usd": 230.69824236213373,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -5033,9 +5033,9 @@
       "gap_sl_pct": 16.368696539593195,
       "unrealized_pct": 6.462807482692591,
       "recommended_jpy": 82500.0,
-      "recommended_usd": 507.9204750932285,
+      "recommended_usd": 507.5361331966942,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -5053,9 +5053,9 @@
       "gap_sl_pct": 61.02548148860477,
       "unrealized_pct": 0.44034636423173457,
       "recommended_jpy": 62500.0,
-      "recommended_usd": 384.78823870699125,
+      "recommended_usd": 384.4970706035562,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5073,9 +5073,9 @@
       "gap_sl_pct": 65.82031264551915,
       "unrealized_pct": -9.300263934771234,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 10,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5093,9 +5093,9 @@
       "gap_sl_pct": 70.2098501955745,
       "unrealized_pct": 1.8580634213921907,
       "recommended_jpy": 62500.0,
-      "recommended_usd": 384.78823870699125,
+      "recommended_usd": 384.4970706035562,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5113,9 +5113,9 @@
       "gap_sl_pct": 67.73106564796679,
       "unrealized_pct": 15.51437039016163,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5133,9 +5133,9 @@
       "gap_sl_pct": 12.593662084009747,
       "unrealized_pct": 0.6380545928767608,
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 8,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -5153,9 +5153,9 @@
       "gap_sl_pct": 49.22905803658914,
       "unrealized_pct": 9.084874120931385,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5173,9 +5173,9 @@
       "gap_sl_pct": 51.00071580536667,
       "unrealized_pct": 1.0677569408976588,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 8,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5193,9 +5193,9 @@
       "gap_sl_pct": 46.011222974347994,
       "unrealized_pct": -1.6958842624699377,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5213,9 +5213,9 @@
       "gap_sl_pct": 18.15897172635785,
       "unrealized_pct": 9.758620426572602,
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 21,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -5233,9 +5233,9 @@
       "gap_sl_pct": 47.18282927742022,
       "unrealized_pct": 21.162944204080166,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5253,9 +5253,9 @@
       "gap_sl_pct": 68.45357834822188,
       "unrealized_pct": -2.929685358789625,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5273,9 +5273,9 @@
       "gap_sl_pct": 33.811297615386565,
       "unrealized_pct": 0.30178684752435925,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5293,9 +5293,9 @@
       "gap_sl_pct": 47.089824821950415,
       "unrealized_pct": 8.141705349278162,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5313,9 +5313,9 @@
       "gap_sl_pct": 13.223736718621062,
       "unrealized_pct": -9.647744204297691,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 11,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥激アツ"
     },
     {
@@ -5333,9 +5333,9 @@
       "gap_sl_pct": 25.53523944989432,
       "unrealized_pct": -3.2506769443940096,
       "recommended_jpy": 62500.0,
-      "recommended_usd": 384.78823870699125,
+      "recommended_usd": 384.4970706035562,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5353,9 +5353,9 @@
       "gap_sl_pct": 49.41688416915543,
       "unrealized_pct": 1.4838302429468788,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 22,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5373,9 +5373,9 @@
       "gap_sl_pct": 20.18474627113805,
       "unrealized_pct": 0.27312887945332043,
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -5393,9 +5393,9 @@
       "gap_sl_pct": 64.1169815542822,
       "unrealized_pct": -7.461902391261837,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 22,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5413,9 +5413,9 @@
       "gap_sl_pct": 55.01058447269565,
       "unrealized_pct": 1.9721371392674432,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5433,9 +5433,9 @@
       "gap_sl_pct": 61.77338586795591,
       "unrealized_pct": 5.549649264375363,
       "recommended_jpy": 137500.0,
-      "recommended_usd": 846.5341251553808,
+      "recommended_usd": 845.8935553278236,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5453,9 +5453,9 @@
       "gap_sl_pct": 48.9031715878476,
       "unrealized_pct": -9.567600130035117,
       "recommended_jpy": 125000.0,
-      "recommended_usd": 769.5764774139825,
+      "recommended_usd": 768.9941412071124,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5473,9 +5473,9 @@
       "gap_sl_pct": 27.33842156931913,
       "unrealized_pct": 7.949482957274154,
       "recommended_jpy": 125000.0,
-      "recommended_usd": 769.5764774139825,
+      "recommended_usd": 768.9941412071124,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5493,9 +5493,9 @@
       "gap_sl_pct": 51.62098610053538,
       "unrealized_pct": -7.885384919456786,
       "recommended_jpy": 125000.0,
-      "recommended_usd": 769.5764774139825,
+      "recommended_usd": 768.9941412071124,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5513,9 +5513,9 @@
       "gap_sl_pct": 41.09126408894857,
       "unrealized_pct": -21.210852953740183,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 161,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5533,9 +5533,9 @@
       "gap_sl_pct": 19.313771600016025,
       "unrealized_pct": 2.0030841137242725,
       "recommended_jpy": 110000.00000000001,
-      "recommended_usd": 677.2273001243047,
+      "recommended_usd": 676.714844262259,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -5553,9 +5553,9 @@
       "gap_sl_pct": 19.23894582785971,
       "unrealized_pct": 4.276117412611883,
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -5573,9 +5573,9 @@
       "gap_sl_pct": 48.12948064316907,
       "unrealized_pct": 17.022820169566565,
       "recommended_jpy": 275000.0,
-      "recommended_usd": 1693.0682503107616,
+      "recommended_usd": 1691.7871106556472,
       "recommended_shares": 9,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5593,9 +5593,9 @@
       "gap_sl_pct": 63.029399309345195,
       "unrealized_pct": -1.073660169328962,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5613,9 +5613,9 @@
       "gap_sl_pct": 75.1505963543604,
       "unrealized_pct": -6.509459114016039,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5633,9 +5633,9 @@
       "gap_sl_pct": 95.37472053902836,
       "unrealized_pct": 8.459824584067901,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5653,9 +5653,9 @@
       "gap_sl_pct": 94.44101830525676,
       "unrealized_pct": 1.8254327581190055,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5673,9 +5673,9 @@
       "gap_sl_pct": 28.074669053819445,
       "unrealized_pct": -1.9624946970815547,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5693,9 +5693,9 @@
       "gap_sl_pct": 26.591759682198674,
       "unrealized_pct": -2.1702380713028,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5713,9 +5713,9 @@
       "gap_sl_pct": 92.63334361270685,
       "unrealized_pct": -13.281651907797093,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 9,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5733,9 +5733,9 @@
       "gap_sl_pct": 14.810750496725742,
       "unrealized_pct": 0.8869242011914092,
       "recommended_jpy": 99000.00000000001,
-      "recommended_usd": 609.5045701118743,
+      "recommended_usd": 609.0433598360331,
       "recommended_shares": 7,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -5753,9 +5753,9 @@
       "gap_sl_pct": 18.037664054348912,
       "unrealized_pct": -0.9003066713212344,
       "recommended_jpy": 100000.0,
-      "recommended_usd": 615.661181931186,
+      "recommended_usd": 615.1953129656899,
       "recommended_shares": 20,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -5773,9 +5773,9 @@
       "gap_sl_pct": 17.9622132595231,
       "unrealized_pct": -0.17276525793801387,
       "recommended_jpy": 100000.0,
-      "recommended_usd": 615.661181931186,
+      "recommended_usd": 615.1953129656899,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -5793,9 +5793,9 @@
       "gap_sl_pct": 18.15897172635785,
       "unrealized_pct": 2.21580137309504,
       "recommended_jpy": 90000.0,
-      "recommended_usd": 554.0950637380674,
+      "recommended_usd": 553.675781669121,
       "recommended_shares": 17,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -5813,9 +5813,9 @@
       "gap_sl_pct": 11.557565217485458,
       "unrealized_pct": -2.940041026180636,
       "recommended_jpy": 90000.0,
-      "recommended_usd": 554.0950637380674,
+      "recommended_usd": 553.675781669121,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -5833,9 +5833,9 @@
       "gap_sl_pct": 34.31473468899798,
       "unrealized_pct": 0.09405189826458274,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 6,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5853,9 +5853,9 @@
       "gap_sl_pct": 7.764137023009645,
       "unrealized_pct": -9.123816903947636,
       "recommended_jpy": 90000.0,
-      "recommended_usd": 554.0950637380674,
+      "recommended_usd": 553.675781669121,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -5873,9 +5873,9 @@
       "gap_sl_pct": 28.94303032749747,
       "unrealized_pct": 9.26729857812219,
       "recommended_jpy": 100000.0,
-      "recommended_usd": 615.661181931186,
+      "recommended_usd": 615.1953129656899,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥激アツ"
     },
     {
@@ -5893,9 +5893,9 @@
       "gap_sl_pct": 57.886711315671114,
       "unrealized_pct": 1.8392394205423472,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 18,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5913,9 +5913,9 @@
       "gap_sl_pct": 44.41179482445387,
       "unrealized_pct": -8.038990166239362,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 14,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5933,9 +5933,9 @@
       "gap_sl_pct": 61.48397314272246,
       "unrealized_pct": 8.876357427864578,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -5953,9 +5953,9 @@
       "gap_sl_pct": 25.06949747990897,
       "unrealized_pct": 5.646778221739432,
       "recommended_jpy": 100000.0,
-      "recommended_usd": 615.661181931186,
+      "recommended_usd": 615.1953129656899,
       "recommended_shares": 16,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥激アツ"
     },
     {
@@ -5973,9 +5973,9 @@
       "gap_sl_pct": 29.34553111761142,
       "unrealized_pct": 7.475106792168748,
       "recommended_jpy": 125000.0,
-      "recommended_usd": 769.5764774139825,
+      "recommended_usd": 768.9941412071124,
       "recommended_shares": 19,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥激アツ"
     },
     {
@@ -5993,9 +5993,9 @@
       "gap_sl_pct": 20.168644873497424,
       "unrealized_pct": 7.756191995937765,
       "recommended_jpy": 90000.0,
-      "recommended_usd": 554.0950637380674,
+      "recommended_usd": 553.675781669121,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -6013,9 +6013,9 @@
       "gap_sl_pct": 18.925094703624815,
       "unrealized_pct": 4.986274273543931,
       "recommended_jpy": 90000.0,
-      "recommended_usd": 554.0950637380674,
+      "recommended_usd": 553.675781669121,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -6033,9 +6033,9 @@
       "gap_sl_pct": 83.61781266785013,
       "unrealized_pct": 1.2551889475807871,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 14,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -6053,9 +6053,9 @@
       "gap_sl_pct": 8.477610118353544,
       "unrealized_pct": -0.7877757606053915,
       "recommended_jpy": 75000.0,
-      "recommended_usd": 461.7458864483895,
+      "recommended_usd": 461.39648472426745,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -6073,9 +6073,9 @@
       "gap_sl_pct": 81.39265040432949,
       "unrealized_pct": 11.46959261168553,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -6093,9 +6093,9 @@
       "gap_sl_pct": 13.766519939460586,
       "unrealized_pct": 2.194706694439322,
       "recommended_jpy": 90000.0,
-      "recommended_usd": 554.0950637380674,
+      "recommended_usd": 553.675781669121,
       "recommended_shares": 10,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -6113,9 +6113,9 @@
       "gap_sl_pct": 12.039959010886506,
       "unrealized_pct": 1.5996413230224371,
       "recommended_jpy": 75000.0,
-      "recommended_usd": 461.7458864483895,
+      "recommended_usd": 461.39648472426745,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -6133,9 +6133,9 @@
       "gap_sl_pct": 12.006840531033717,
       "unrealized_pct": -1.188665807924582,
       "recommended_jpy": 90000.0,
-      "recommended_usd": 554.0950637380674,
+      "recommended_usd": 553.675781669121,
       "recommended_shares": 12,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -6153,9 +6153,9 @@
       "gap_sl_pct": 14.8891486503473,
       "unrealized_pct": 2.4655506714847437,
       "recommended_jpy": 75000.0,
-      "recommended_usd": 461.7458864483895,
+      "recommended_usd": 461.39648472426745,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -6173,9 +6173,9 @@
       "gap_sl_pct": 11.91715680544859,
       "unrealized_pct": 2.3489266456558457,
       "recommended_jpy": 75000.0,
-      "recommended_usd": 461.7458864483895,
+      "recommended_usd": 461.39648472426745,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -6193,9 +6193,9 @@
       "gap_sl_pct": 13.208995490082955,
       "unrealized_pct": -0.04301769239822486,
       "recommended_jpy": 90000.0,
-      "recommended_usd": 554.0950637380674,
+      "recommended_usd": 553.675781669121,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -6213,9 +6213,9 @@
       "gap_sl_pct": 5.084906957723848,
       "unrealized_pct": -4.632225469759439,
       "recommended_jpy": 75000.0,
-      "recommended_usd": 461.7458864483895,
+      "recommended_usd": 461.39648472426745,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -6233,9 +6233,9 @@
       "gap_sl_pct": 11.389315461991094,
       "unrealized_pct": -0.8677233428063763,
       "recommended_jpy": 75000.0,
-      "recommended_usd": 461.7458864483895,
+      "recommended_usd": 461.39648472426745,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -6253,9 +6253,9 @@
       "gap_sl_pct": 85.6516956062623,
       "unrealized_pct": -18.530687776037965,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -6273,9 +6273,9 @@
       "gap_sl_pct": 75.80460299001932,
       "unrealized_pct": 19.542315997200753,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -6293,9 +6293,9 @@
       "gap_sl_pct": 63.37245122135349,
       "unrealized_pct": 44.63104620696021,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 6,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -6313,9 +6313,9 @@
       "gap_sl_pct": 66.05831316176676,
       "unrealized_pct": 43.57499248183909,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 12,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -6333,9 +6333,9 @@
       "gap_sl_pct": 32.455379607805476,
       "unrealized_pct": 7.537497838350039,
       "recommended_jpy": 125000.0,
-      "recommended_usd": 769.5764774139825,
+      "recommended_usd": 768.9941412071124,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥激アツ"
     },
     {
@@ -6353,9 +6353,9 @@
       "gap_sl_pct": 49.41688416915543,
       "unrealized_pct": -10.423326569212108,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 35,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -6373,9 +6373,9 @@
       "gap_sl_pct": 10.20440946592326,
       "unrealized_pct": -1.2131888110414735,
       "recommended_jpy": 75000.0,
-      "recommended_usd": 461.7458864483895,
+      "recommended_usd": 461.39648472426745,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -6393,9 +6393,9 @@
       "gap_sl_pct": 69.97136020946904,
       "unrealized_pct": 27.43666961695583,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 8,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -6413,9 +6413,9 @@
       "gap_sl_pct": 64.58291256003918,
       "unrealized_pct": 25.950265262618267,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 6,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -6433,9 +6433,9 @@
       "gap_sl_pct": 30.505552225874617,
       "unrealized_pct": 10.72007969552287,
       "recommended_jpy": 100000.0,
-      "recommended_usd": 615.661181931186,
+      "recommended_usd": 615.1953129656899,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥激アツ"
     },
     {
@@ -6453,9 +6453,9 @@
       "gap_sl_pct": 58.10103769979563,
       "unrealized_pct": 16.98113679013086,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 21,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -6473,9 +6473,9 @@
       "gap_sl_pct": 21.368318037798755,
       "unrealized_pct": 7.93221961838686,
       "recommended_jpy": 90000.0,
-      "recommended_usd": 554.0950637380674,
+      "recommended_usd": 553.675781669121,
       "recommended_shares": 9,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -6493,9 +6493,9 @@
       "gap_sl_pct": 15.206377226443793,
       "unrealized_pct": 4.760984901917237,
       "recommended_jpy": 75000.0,
-      "recommended_usd": 461.7458864483895,
+      "recommended_usd": 461.39648472426745,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -6513,9 +6513,9 @@
       "gap_sl_pct": 25.53523944989432,
       "unrealized_pct": -20.804452620444465,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 19,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -6533,9 +6533,9 @@
       "gap_sl_pct": 49.46690317344938,
       "unrealized_pct": 11.691460201367322,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -6553,9 +6553,9 @@
       "gap_sl_pct": 64.1169815542822,
       "unrealized_pct": -8.075375415914838,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 40,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -6573,9 +6573,9 @@
       "gap_sl_pct": 20.376259581640415,
       "unrealized_pct": -3.5585920667133695,
       "recommended_jpy": 125000.0,
-      "recommended_usd": 769.5764774139825,
+      "recommended_usd": 768.9941412071124,
       "recommended_shares": 6,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥激アツ"
     },
     {
@@ -6593,9 +6593,9 @@
       "gap_sl_pct": 58.412872364691296,
       "unrealized_pct": 16.814439682863476,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 16,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -6613,9 +6613,9 @@
       "gap_sl_pct": 45.83816786742753,
       "unrealized_pct": 16.1442357676619,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 12,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -6633,9 +6633,9 @@
       "gap_sl_pct": 68.45357834822188,
       "unrealized_pct": -30.20713103680998,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 7,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -6653,9 +6653,9 @@
       "gap_sl_pct": 16.001556622593103,
       "unrealized_pct": 2.218971726737925,
       "recommended_jpy": 90000.0,
-      "recommended_usd": 554.0950637380674,
+      "recommended_usd": 553.675781669121,
       "recommended_shares": 7,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -6673,9 +6673,9 @@
       "gap_sl_pct": 9.948245829478221,
       "unrealized_pct": -6.642265015013785,
       "recommended_jpy": 90000.0,
-      "recommended_usd": 554.0950637380674,
+      "recommended_usd": 553.675781669121,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -6693,9 +6693,9 @@
       "gap_sl_pct": 15.206377226443793,
       "unrealized_pct": 4.9300557384032375,
       "recommended_jpy": 75000.0,
-      "recommended_usd": 461.7458864483895,
+      "recommended_usd": 461.39648472426745,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -6713,9 +6713,9 @@
       "gap_sl_pct": 23.289445967999114,
       "unrealized_pct": -29.169769565417425,
       "recommended_jpy": 125000.0,
-      "recommended_usd": 769.5764774139825,
+      "recommended_usd": 768.9941412071124,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -6733,9 +6733,9 @@
       "gap_sl_pct": 23.279265533828152,
       "unrealized_pct": 16.986363268905684,
       "recommended_jpy": 90000.0,
-      "recommended_usd": 554.0950637380674,
+      "recommended_usd": 553.675781669121,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -6753,9 +6753,9 @@
       "gap_sl_pct": 10.239361474461662,
       "unrealized_pct": 6.2897552460513495,
       "recommended_jpy": 90000.0,
-      "recommended_usd": 554.0950637380674,
+      "recommended_usd": 553.675781669121,
       "recommended_shares": 39,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -6773,9 +6773,9 @@
       "gap_sl_pct": 45.82837140212701,
       "unrealized_pct": 11.388487460083256,
       "recommended_jpy": 125000.0,
-      "recommended_usd": 769.5764774139825,
+      "recommended_usd": 768.9941412071124,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -6793,9 +6793,9 @@
       "gap_sl_pct": 84.84744050855056,
       "unrealized_pct": -30.169423533421824,
       "recommended_jpy": 125000.0,
-      "recommended_usd": 769.5764774139825,
+      "recommended_usd": 768.9941412071124,
       "recommended_shares": 7,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -6813,9 +6813,9 @@
       "gap_sl_pct": 84.40510961858791,
       "unrealized_pct": 17.80678136370604,
       "recommended_jpy": 125000.0,
-      "recommended_usd": 769.5764774139825,
+      "recommended_usd": 768.9941412071124,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -6833,9 +6833,9 @@
       "gap_sl_pct": 22.569778088523375,
       "unrealized_pct": -31.63911712198424,
       "recommended_jpy": 125000.0,
-      "recommended_usd": 769.5764774139825,
+      "recommended_usd": 768.9941412071124,
       "recommended_shares": 8,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -6853,9 +6853,9 @@
       "gap_sl_pct": 16.861650875946584,
       "unrealized_pct": -18.205822500780904,
       "recommended_jpy": 125000.0,
-      "recommended_usd": 769.5764774139825,
+      "recommended_usd": 768.9941412071124,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -6873,9 +6873,9 @@
       "gap_sl_pct": 21.368318037798755,
       "unrealized_pct": 7.93221961838686,
       "recommended_jpy": 90000.0,
-      "recommended_usd": 554.0950637380674,
+      "recommended_usd": 553.675781669121,
       "recommended_shares": 9,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -6893,9 +6893,9 @@
       "gap_sl_pct": 10.239361474461662,
       "unrealized_pct": 6.139730987119541,
       "recommended_jpy": 90000.0,
-      "recommended_usd": 554.0950637380674,
+      "recommended_usd": 553.675781669121,
       "recommended_shares": 39,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -6913,9 +6913,9 @@
       "gap_sl_pct": 13.223736718621062,
       "unrealized_pct": -17.41852253867388,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 18,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -6933,9 +6933,9 @@
       "gap_sl_pct": 9.948245829478221,
       "unrealized_pct": -6.560183594416738,
       "recommended_jpy": 90000.0,
-      "recommended_usd": 554.0950637380674,
+      "recommended_usd": 553.675781669121,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -6953,9 +6953,9 @@
       "gap_sl_pct": 23.279265533828152,
       "unrealized_pct": 8.665619610338613,
       "recommended_jpy": 90000.0,
-      "recommended_usd": 554.0950637380674,
+      "recommended_usd": 553.675781669121,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -6973,9 +6973,9 @@
       "gap_sl_pct": 54.04487038120831,
       "unrealized_pct": 33.49669474254809,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 27,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -6993,9 +6993,9 @@
       "gap_sl_pct": 76.86711644941843,
       "unrealized_pct": -52.83099034599801,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7013,9 +7013,9 @@
       "gap_sl_pct": 76.66519319816885,
       "unrealized_pct": -1.078714111121578,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 44,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7033,9 +7033,9 @@
       "gap_sl_pct": 38.116204536657975,
       "unrealized_pct": 5.796885944459399,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7053,9 +7053,9 @@
       "gap_sl_pct": 49.56282817834923,
       "unrealized_pct": -3.887194596179435,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 6,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7073,9 +7073,9 @@
       "gap_sl_pct": 31.482557281879796,
       "unrealized_pct": -12.754747268669956,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 9,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7093,9 +7093,9 @@
       "gap_sl_pct": 41.47345887621202,
       "unrealized_pct": 23.065364565217074,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 28,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7113,9 +7113,9 @@
       "gap_sl_pct": 79.64213799806895,
       "unrealized_pct": 38.3512725812949,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 7,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7133,9 +7133,9 @@
       "gap_sl_pct": 49.22905803658914,
       "unrealized_pct": -0.4371116471082532,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7153,9 +7153,9 @@
       "gap_sl_pct": 60.822587984168685,
       "unrealized_pct": 12.512187114277054,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 8,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7173,9 +7173,9 @@
       "gap_sl_pct": 67.17883896279633,
       "unrealized_pct": 4.379458538312703,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 12,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7193,9 +7193,9 @@
       "gap_sl_pct": 94.05549767969597,
       "unrealized_pct": -7.124590934715762,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7213,9 +7213,9 @@
       "gap_sl_pct": 49.55816151866323,
       "unrealized_pct": -41.304164304295625,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7233,9 +7233,9 @@
       "gap_sl_pct": 54.068173210863634,
       "unrealized_pct": 27.088702874582875,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 9,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7253,9 +7253,9 @@
       "gap_sl_pct": 70.2098501955745,
       "unrealized_pct": -1.0719079364996795,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 20,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7273,9 +7273,9 @@
       "gap_sl_pct": 55.01058447269565,
       "unrealized_pct": -1.9921250877523369,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7293,9 +7293,9 @@
       "gap_sl_pct": 49.05163836682244,
       "unrealized_pct": 9.57802287827813,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7313,9 +7313,9 @@
       "gap_sl_pct": 72.39250268729846,
       "unrealized_pct": -37.723629126160105,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 11,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7333,9 +7333,9 @@
       "gap_sl_pct": 22.569778088523375,
       "unrealized_pct": -31.63911712198424,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 16,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7353,9 +7353,9 @@
       "gap_sl_pct": 51.12572045181351,
       "unrealized_pct": -44.47861174050686,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 7,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7373,9 +7373,9 @@
       "gap_sl_pct": 23.289445967999114,
       "unrealized_pct": -29.570930980297682,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7393,9 +7393,9 @@
       "gap_sl_pct": 25.07657325405131,
       "unrealized_pct": 2.1509626553515715,
       "recommended_jpy": 125000.0,
-      "recommended_usd": 769.5764774139825,
+      "recommended_usd": 768.9941412071124,
       "recommended_shares": 30,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥激アツ"
     },
     {
@@ -7413,9 +7413,9 @@
       "gap_sl_pct": 49.46727251402549,
       "unrealized_pct": 18.665069904587316,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 6,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7433,9 +7433,9 @@
       "gap_sl_pct": 16.861650875946584,
       "unrealized_pct": -19.00249307911194,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 7,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7453,9 +7453,9 @@
       "gap_sl_pct": 82.00872001317994,
       "unrealized_pct": 17.364887194389624,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 49,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7473,9 +7473,9 @@
       "gap_sl_pct": 33.482611672853324,
       "unrealized_pct": -3.8946836458866465,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 12,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7493,9 +7493,9 @@
       "gap_sl_pct": 61.77338586795591,
       "unrealized_pct": 5.549649264375363,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 7,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7513,9 +7513,9 @@
       "gap_sl_pct": 46.011222974347994,
       "unrealized_pct": -7.05230007784658,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7533,9 +7533,9 @@
       "gap_sl_pct": 41.126333330865734,
       "unrealized_pct": -33.50915529000562,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 6,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7553,9 +7553,9 @@
       "gap_sl_pct": 31.506582839850577,
       "unrealized_pct": -2.7891944620260665,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 9,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7573,9 +7573,9 @@
       "gap_sl_pct": 67.73106564796679,
       "unrealized_pct": 15.51437039016163,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 9,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7593,9 +7593,9 @@
       "gap_sl_pct": 51.62098610053538,
       "unrealized_pct": -24.803326745541778,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7613,9 +7613,9 @@
       "gap_sl_pct": 18.311129709540115,
       "unrealized_pct": -8.697518431260773,
       "recommended_jpy": 125000.0,
-      "recommended_usd": 769.5764774139825,
+      "recommended_usd": 768.9941412071124,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥激アツ"
     },
     {
@@ -7633,9 +7633,9 @@
       "gap_sl_pct": 84.84744050855056,
       "unrealized_pct": -25.93424636789728,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 15,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7653,9 +7653,9 @@
       "gap_sl_pct": 67.93460705341764,
       "unrealized_pct": 27.112450599717864,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 8,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7673,9 +7673,9 @@
       "gap_sl_pct": 29.273068750015106,
       "unrealized_pct": 13.137924077385424,
       "recommended_jpy": 100000.0,
-      "recommended_usd": 615.661181931186,
+      "recommended_usd": 615.1953129656899,
       "recommended_shares": 6,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥激アツ"
     },
     {
@@ -7693,9 +7693,9 @@
       "gap_sl_pct": 48.9031715878476,
       "unrealized_pct": 4.277124050404635,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7713,9 +7713,9 @@
       "gap_sl_pct": 29.273068750015106,
       "unrealized_pct": 15.388757411256702,
       "recommended_jpy": 100000.0,
-      "recommended_usd": 615.661181931186,
+      "recommended_usd": 615.1953129656899,
       "recommended_shares": 6,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -7733,9 +7733,9 @@
       "gap_sl_pct": 20.378080389522037,
       "unrealized_pct": -1.7162654407098663,
       "recommended_jpy": 125000.0,
-      "recommended_usd": 769.5764774139825,
+      "recommended_usd": 768.9941412071124,
       "recommended_shares": 6,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7753,9 +7753,9 @@
       "gap_sl_pct": 1.9946294410673095,
       "unrealized_pct": -35.8364815403581,
       "recommended_jpy": 125000.0,
-      "recommended_usd": 769.5764774139825,
+      "recommended_usd": 768.9941412071124,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7773,9 +7773,9 @@
       "gap_sl_pct": 76.59497745674533,
       "unrealized_pct": 35.7640678403244,
       "recommended_jpy": 125000.0,
-      "recommended_usd": 769.5764774139825,
+      "recommended_usd": 768.9941412071124,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7793,9 +7793,9 @@
       "gap_sl_pct": 20.378080389522037,
       "unrealized_pct": 4.477356922900583,
       "recommended_jpy": 125000.0,
-      "recommended_usd": 769.5764774139825,
+      "recommended_usd": 768.9941412071124,
       "recommended_shares": 6,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -7813,9 +7813,9 @@
       "gap_sl_pct": 23.778601723432537,
       "unrealized_pct": 19.677957724737798,
       "recommended_jpy": 100000.0,
-      "recommended_usd": 615.661181931186,
+      "recommended_usd": 615.1953129656899,
       "recommended_shares": 7,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -7833,9 +7833,9 @@
       "gap_sl_pct": 40.378006606660364,
       "unrealized_pct": 35.894705611613134,
       "recommended_jpy": 125000.0,
-      "recommended_usd": 769.5764774139825,
+      "recommended_usd": 768.9941412071124,
       "recommended_shares": 16,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -7853,9 +7853,9 @@
       "gap_sl_pct": 61.02548148860477,
       "unrealized_pct": 46.124662175464934,
       "recommended_jpy": 125000.0,
-      "recommended_usd": 769.5764774139825,
+      "recommended_usd": 768.9941412071124,
       "recommended_shares": 15,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -7873,9 +7873,9 @@
       "gap_sl_pct": 84.40510961858791,
       "unrealized_pct": 115.9988970359099,
       "recommended_jpy": 125000.0,
-      "recommended_usd": 769.5764774139825,
+      "recommended_usd": 768.9941412071124,
       "recommended_shares": 7,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -7893,9 +7893,9 @@
       "gap_sl_pct": 20.78981831051404,
       "unrealized_pct": 15.535446191094668,
       "recommended_jpy": 125000.0,
-      "recommended_usd": 769.5764774139825,
+      "recommended_usd": 768.9941412071124,
       "recommended_shares": 9,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -7913,9 +7913,9 @@
       "gap_sl_pct": 18.311129709540115,
       "unrealized_pct": -8.697518431260773,
       "recommended_jpy": 125000.0,
-      "recommended_usd": 769.5764774139825,
+      "recommended_usd": 768.9941412071124,
       "recommended_shares": 2,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -7933,9 +7933,9 @@
       "gap_sl_pct": 18.980975129935537,
       "unrealized_pct": -4.940268148209498,
       "recommended_jpy": 100000.0,
-      "recommended_usd": 615.661181931186,
+      "recommended_usd": 615.1953129656899,
       "recommended_shares": 7,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": null
     },
     {
@@ -7953,9 +7953,9 @@
       "gap_sl_pct": 24.134505358597632,
       "unrealized_pct": -30.009326037575047,
       "recommended_jpy": 125000.0,
-      "recommended_usd": 769.5764774139825,
+      "recommended_usd": 768.9941412071124,
       "recommended_shares": 1,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7973,9 +7973,9 @@
       "gap_sl_pct": 30.274699592588217,
       "unrealized_pct": -2.184588756356779,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 8,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -7993,9 +7993,9 @@
       "gap_sl_pct": 44.31126494954407,
       "unrealized_pct": 5.82495984499726,
       "recommended_jpy": 125000.0,
-      "recommended_usd": 769.5764774139825,
+      "recommended_usd": 768.9941412071124,
       "recommended_shares": 7,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -8013,9 +8013,9 @@
       "gap_sl_pct": 30.274699592588217,
       "unrealized_pct": -2.184588756356779,
       "recommended_jpy": 125000.0,
-      "recommended_usd": 769.5764774139825,
+      "recommended_usd": 768.9941412071124,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥激アツ"
     },
     {
@@ -8033,9 +8033,9 @@
       "gap_sl_pct": 88.72514618730669,
       "unrealized_pct": -41.651501017455104,
       "recommended_jpy": 125000.0,
-      "recommended_usd": 769.5764774139825,
+      "recommended_usd": 768.9941412071124,
       "recommended_shares": 17,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -8053,9 +8053,9 @@
       "gap_sl_pct": 38.00884833258934,
       "unrealized_pct": -5.166944634938877,
       "recommended_jpy": 125000.0,
-      "recommended_usd": 769.5764774139825,
+      "recommended_usd": 768.9941412071124,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -8073,9 +8073,9 @@
       "gap_sl_pct": 18.980975129935537,
       "unrealized_pct": -4.940268148209498,
       "recommended_jpy": 100000.0,
-      "recommended_usd": 615.661181931186,
+      "recommended_usd": 615.1953129656899,
       "recommended_shares": 7,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥激アツ"
     },
     {
@@ -8093,9 +8093,9 @@
       "gap_sl_pct": 21.993899496832405,
       "unrealized_pct": -22.581541752482668,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 10,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -8113,9 +8113,9 @@
       "gap_sl_pct": 1.9946294410673095,
       "unrealized_pct": -35.8364815403581,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 0,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -8133,9 +8133,9 @@
       "gap_sl_pct": 44.31126494954407,
       "unrealized_pct": 3.968557708741866,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 14,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -8153,9 +8153,9 @@
       "gap_sl_pct": 28.996038827355253,
       "unrealized_pct": -52.03472845504772,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -8173,9 +8173,9 @@
       "gap_sl_pct": 24.134505358597632,
       "unrealized_pct": -31.07404082586115,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 3,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -8193,9 +8193,9 @@
       "gap_sl_pct": 20.378080389522037,
       "unrealized_pct": -16.14159976318998,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 10,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -8213,9 +8213,9 @@
       "gap_sl_pct": 45.82837140212701,
       "unrealized_pct": 11.388487460083256,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 11,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -8233,9 +8233,9 @@
       "gap_sl_pct": 76.59497745674533,
       "unrealized_pct": 35.7640678403244,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 7,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -8253,9 +8253,9 @@
       "gap_sl_pct": 63.63810079356399,
       "unrealized_pct": 4.82901126675873,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 10,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -8273,9 +8273,9 @@
       "gap_sl_pct": 61.02548148860477,
       "unrealized_pct": -2.3806324183671586,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 20,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -8293,9 +8293,9 @@
       "gap_sl_pct": 65.82031264551915,
       "unrealized_pct": 7.1930572170338465,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
-      "recommended_shares": 23,
-      "usdjpy_used": 162.427001953125,
+      "recommended_usd": 1537.9882824142248,
+      "recommended_shares": 22,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -8313,9 +8313,9 @@
       "gap_sl_pct": 62.49798737258973,
       "unrealized_pct": 47.348207813723455,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 21,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -8333,9 +8333,9 @@
       "gap_sl_pct": 38.70234544245719,
       "unrealized_pct": 13.635157308810022,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 40,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -8353,9 +8353,9 @@
       "gap_sl_pct": 84.40510961858791,
       "unrealized_pct": 51.19367556419914,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 9,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -8373,9 +8373,9 @@
       "gap_sl_pct": 38.00884833258934,
       "unrealized_pct": -8.111483361798653,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 8,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -8393,9 +8393,9 @@
       "gap_sl_pct": 36.89438879937493,
       "unrealized_pct": -63.33159720607521,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 5,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -8413,9 +8413,9 @@
       "gap_sl_pct": 88.72514618730669,
       "unrealized_pct": -43.99196645445399,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 33,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -8433,9 +8433,9 @@
       "gap_sl_pct": 20.78981831051404,
       "unrealized_pct": -12.896807322830753,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 14,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     },
     {
@@ -8453,9 +8453,9 @@
       "gap_sl_pct": 67.9276194381405,
       "unrealized_pct": -6.376699601588837,
       "recommended_jpy": 250000.0,
-      "recommended_usd": 1539.152954827965,
+      "recommended_usd": 1537.9882824142248,
       "recommended_shares": 4,
-      "usdjpy_used": 162.427001953125,
+      "usdjpy_used": 162.5500030517578,
       "span_badge": "🔥🔥激アツ最上位"
     }
   ],
@@ -8465,529 +8465,529 @@
       "count": 104,
       "wins": 33,
       "losses": 71,
-      "pnl_yen": 213955.8673999899
+      "pnl_yen": 214117.88976346818
     }
   ],
   "equity_curve": [
     {
       "date": "2026-08-18",
       "cum_pnl_pct": -7.674121351007751,
-      "cum_pnl_yen": -5483.53469369933
+      "cum_pnl_yen": -5487.687210113509
     },
     {
       "date": "2026-08-21",
       "cum_pnl_pct": -17.383172629901996,
-      "cum_pnl_yen": -12719.65440873988
+      "cum_pnl_yen": -12729.286621658248
     },
     {
       "date": "2026-08-21",
       "cum_pnl_pct": -23.65014188318365,
-      "cum_pnl_yen": -17218.88310637325
+      "cum_pnl_yen": -17231.922450286802
     },
     {
       "date": "2026-08-21",
       "cum_pnl_pct": -37.25861651988801,
-      "cum_pnl_yen": -27737.657339058816
+      "cum_pnl_yen": -27758.66223532101
     },
     {
       "date": "2026-08-21",
       "cum_pnl_pct": -50.696104833391836,
-      "cum_pnl_yen": -38103.74979335815
+      "cum_pnl_yen": -38132.604620635975
     },
     {
       "date": "2026-08-24",
       "cum_pnl_pct": -57.723782320440115,
-      "cum_pnl_yen": -43320.90523240669
+      "cum_pnl_yen": -43353.71085507583
     },
     {
       "date": "2026-08-28",
       "cum_pnl_pct": -65.07524183015586,
-      "cum_pnl_yen": -48656.63168891799
+      "cum_pnl_yen": -48693.477897254925
     },
     {
       "date": "2026-08-31",
       "cum_pnl_pct": -71.16509145148122,
-      "cum_pnl_yen": -52142.31871978473
+      "cum_pnl_yen": -52181.80453440099
     },
     {
       "date": "2026-09-01",
       "cum_pnl_pct": -81.72458493645726,
-      "cum_pnl_yen": -56180.179734296165
+      "cum_pnl_yen": -56222.723299994075
     },
     {
       "date": "2026-09-01",
       "cum_pnl_pct": -92.2840784214333,
-      "cum_pnl_yen": -60218.0407488076
+      "cum_pnl_yen": -60263.64206558716
     },
     {
       "date": "2026-09-01",
       "cum_pnl_pct": -100.10930256433407,
-      "cum_pnl_yen": -65366.97373659443
+      "cum_pnl_yen": -65416.474185948435
     },
     {
       "date": "2026-09-02",
       "cum_pnl_pct": -107.02071017591375,
-      "cum_pnl_yen": -65366.97373659443
+      "cum_pnl_yen": -65416.474185948435
     },
     {
       "date": "2026-09-02",
       "cum_pnl_pct": -94.0441684296767,
-      "cum_pnl_yen": -56194.71825958695
+      "cum_pnl_yen": -56237.272834874166
     },
     {
       "date": "2026-09-02",
       "cum_pnl_pct": -81.06762668343966,
-      "cum_pnl_yen": -47022.462782579474
+      "cum_pnl_yen": -47058.0714837999
     },
     {
       "date": "2026-09-08",
       "cum_pnl_pct": -61.61315584268583,
-      "cum_pnl_yen": -28909.578096692432
+      "cum_pnl_yen": -28931.470453407423
     },
     {
       "date": "2026-09-08",
       "cum_pnl_pct": -41.184889675003745,
-      "cum_pnl_yen": -10043.845148990826
+      "cum_pnl_yen": -10051.451051783886
     },
     {
       "date": "2026-09-14",
       "cum_pnl_pct": -48.283269293125244,
-      "cum_pnl_yen": -14024.93007462375
+      "cum_pnl_yen": -14035.550733668635
     },
     {
       "date": "2026-09-14",
       "cum_pnl_pct": -56.89272737240327,
-      "cum_pnl_yen": -14024.93007462375
+      "cum_pnl_yen": -14035.550733668635
     },
     {
       "date": "2026-09-14",
       "cum_pnl_pct": -63.15275071848578,
-      "cum_pnl_yen": -18592.38153332375
+      "cum_pnl_yen": -18606.460986415295
     },
     {
       "date": "2026-09-14",
       "cum_pnl_pct": -71.00655689866241,
-      "cum_pnl_yen": -24079.166700244845
+      "cum_pnl_yen": -24097.401131236482
     },
     {
       "date": "2026-09-14",
       "cum_pnl_pct": -78.86036307883904,
-      "cum_pnl_yen": -29565.95186716594
+      "cum_pnl_yen": -29588.34127605767
     },
     {
       "date": "2026-09-15",
       "cum_pnl_pct": -87.75155141541072,
-      "cum_pnl_yen": -35837.25603327431
+      "cum_pnl_yen": -35864.39451278248
     },
     {
       "date": "2026-09-16",
       "cum_pnl_pct": -95.71297600592962,
-      "cum_pnl_yen": -41603.413363390566
+      "cum_pnl_yen": -41634.918380961775
     },
     {
       "date": "2026-09-16",
       "cum_pnl_pct": -103.9381023211526,
-      "cum_pnl_yen": -41603.413363390566
+      "cum_pnl_yen": -41634.918380961775
     },
     {
       "date": "2026-09-16",
       "cum_pnl_pct": -113.27048234347403,
-      "cum_pnl_yen": -41603.413363390566
+      "cum_pnl_yen": -41634.918380961775
     },
     {
       "date": "2026-09-22",
       "cum_pnl_pct": -120.8194532576685,
-      "cum_pnl_yen": -46999.23856654853
+      "cum_pnl_yen": -47034.82968076647
     },
     {
       "date": "2026-09-22",
       "cum_pnl_pct": -128.9950313048308,
-      "cum_pnl_yen": -51457.048824802936
+      "cum_pnl_yen": -51496.01570507374
     },
     {
       "date": "2026-09-22",
       "cum_pnl_pct": -112.5625845205586,
-      "cum_pnl_yen": -41250.37999963924
+      "cum_pnl_yen": -41281.61767562886
     },
     {
       "date": "2026-09-23",
       "cum_pnl_pct": -120.55991950985306,
-      "cum_pnl_yen": -46517.88648332819
+      "cum_pnl_yen": -46553.11308404559
     },
     {
       "date": "2026-09-23",
       "cum_pnl_pct": -129.01608804015515,
-      "cum_pnl_yen": -52537.43201838039
+      "cum_pnl_yen": -52577.21704045124
     },
     {
       "date": "2026-09-23",
       "cum_pnl_pct": -152.4143448510729,
-      "cum_pnl_yen": -81114.02621045313
+      "cum_pnl_yen": -81175.45143051166
     },
     {
       "date": "2026-09-24",
       "cum_pnl_pct": -139.7718646917804,
-      "cum_pnl_yen": -72844.86694619409
+      "cum_pnl_yen": -72900.03017987078
     },
     {
       "date": "2026-09-24",
       "cum_pnl_pct": -147.2210746240603,
-      "cum_pnl_yen": -78204.95801064721
+      "cum_pnl_yen": -78264.18028057879
     },
     {
       "date": "2026-09-24",
       "cum_pnl_pct": -155.35371271761034,
-      "cum_pnl_yen": -83881.78371166042
+      "cum_pnl_yen": -83945.30487149069
     },
     {
       "date": "2026-09-28",
       "cum_pnl_pct": -114.17593413931633,
-      "cum_pnl_yen": 18643.772407198092
+      "cum_pnl_yen": 18657.89077705759
     },
     {
       "date": "2026-09-30",
       "cum_pnl_pct": -119.73487838309718,
-      "cum_pnl_yen": 15089.868811363121
+      "cum_pnl_yen": 15101.295916583942
     },
     {
       "date": "2026-09-30",
       "cum_pnl_pct": -127.70478411204874,
-      "cum_pnl_yen": 9583.594436527928
+      "cum_pnl_yen": 9590.851805255836
     },
     {
       "date": "2026-09-30",
       "cum_pnl_pct": -133.04125461432724,
-      "cum_pnl_yen": 6484.484463410219
+      "cum_pnl_yen": 6489.394969074143
     },
     {
       "date": "2026-09-30",
       "cum_pnl_pct": -142.60328151516848,
-      "cum_pnl_yen": 814.1572304011788
+      "cum_pnl_yen": 814.7737672613875
     },
     {
       "date": "2026-10-01",
       "cum_pnl_pct": -149.82032316506013,
-      "cum_pnl_yen": -4467.967088638106
+      "cum_pnl_yen": -4471.350546154106
     },
     {
       "date": "2026-10-01",
       "cum_pnl_pct": -157.21910838049573,
-      "cum_pnl_yen": -9425.237403771142
+      "cum_pnl_yen": -9432.374853466084
     },
     {
       "date": "2026-10-01",
       "cum_pnl_pct": -165.35664427854428,
-      "cum_pnl_yen": -13115.57908642129
+      "cum_pnl_yen": -13125.511121227319
     },
     {
       "date": "2026-10-01",
       "cum_pnl_pct": -167.7280199422928,
-      "cum_pnl_yen": -14648.885424530366
+      "cum_pnl_yen": -14659.978586254088
     },
     {
       "date": "2026-10-02",
       "cum_pnl_pct": -173.68121528880533,
-      "cum_pnl_yen": -18045.234630195657
+      "cum_pnl_yen": -18058.899745342234
     },
     {
       "date": "2026-10-05",
       "cum_pnl_pct": -142.71948722060074,
-      "cum_pnl_yen": 11593.95276556626
+      "cum_pnl_yen": 11602.732518381443
     },
     {
       "date": "2026-10-05",
       "cum_pnl_pct": -153.4250606469888,
-      "cum_pnl_yen": 4466.65512676254
+      "cum_pnl_yen": 4470.037590769123
     },
     {
       "date": "2026-10-08",
       "cum_pnl_pct": -163.90948196375456,
-      "cum_pnl_yen": -2571.3096437184504
+      "cum_pnl_yen": -2573.2568194176965
     },
     {
       "date": "2026-10-13",
       "cum_pnl_pct": -173.8688498558799,
-      "cum_pnl_yen": -8423.555565034076
+      "cum_pnl_yen": -8429.934471105338
     },
     {
       "date": "2026-10-13",
       "cum_pnl_pct": -179.33477579887912,
-      "cum_pnl_yen": -12467.992188974786
+      "cum_pnl_yen": -12477.433825639568
     },
     {
       "date": "2026-10-14",
       "cum_pnl_pct": -181.94120515853095,
-      "cum_pnl_yen": -14275.80055693494
+      "cum_pnl_yen": -14286.611192674402
     },
     {
       "date": "2026-10-14",
       "cum_pnl_pct": -188.29616153601816,
-      "cum_pnl_yen": -18978.063007009718
+      "cum_pnl_yen": -18992.434525117653
     },
     {
       "date": "2026-10-16",
       "cum_pnl_pct": -179.39582364113065,
-      "cum_pnl_yen": -12805.838172010648
+      "cum_pnl_yen": -12815.53564930896
     },
     {
       "date": "2026-10-16",
       "cum_pnl_pct": -165.1474497770766,
-      "cum_pnl_yen": -58.56031737433659
+      "cum_pnl_yen": -58.60466334691955
     },
     {
       "date": "2026-10-16",
       "cum_pnl_pct": -150.89907591302253,
-      "cum_pnl_yen": 12688.717537261975
+      "cum_pnl_yen": 12698.326322615121
     },
     {
       "date": "2026-10-21",
       "cum_pnl_pct": -140.62522888441652,
-      "cum_pnl_yen": 19952.453262880874
+      "cum_pnl_yen": 19967.562657515027
     },
     {
       "date": "2026-10-23",
       "cum_pnl_pct": -129.0369680262819,
-      "cum_pnl_yen": 27162.586541222838
+      "cum_pnl_yen": 27183.155953611804
     },
     {
       "date": "2026-10-23",
       "cum_pnl_pct": -115.954960269973,
-      "cum_pnl_yen": 35194.600052897316
+      "cum_pnl_yen": 35221.25186829988
     },
     {
       "date": "2026-10-29",
       "cum_pnl_pct": -100.6453712128506,
-      "cum_pnl_yen": 46351.386042363636
+      "cum_pnl_yen": 46386.48655728915
     },
     {
       "date": "2026-10-29",
       "cum_pnl_pct": -84.1255538949223,
-      "cum_pnl_yen": 58265.079977317604
+      "cum_pnl_yen": 58309.202375459296
     },
     {
       "date": "2026-10-29",
       "cum_pnl_pct": -66.83167250558705,
-      "cum_pnl_yen": 66789.25082429394
+      "cum_pnl_yen": 66839.82832144322
     },
     {
       "date": "2026-10-30",
       "cum_pnl_pct": -79.97036021211932,
-      "cum_pnl_yen": 55094.505444449256
+      "cum_pnl_yen": 55136.22686155855
     },
     {
       "date": "2026-11-02",
       "cum_pnl_pct": -57.56201316462942,
-      "cum_pnl_yen": 68865.38866887696
+      "cum_pnl_yen": 68917.53836296841
     },
     {
       "date": "2026-11-02",
       "cum_pnl_pct": -33.94587227601492,
-      "cum_pnl_yen": 68865.38866887696
+      "cum_pnl_yen": 68917.53836296841
     },
     {
       "date": "2026-11-03",
       "cum_pnl_pct": -20.92333379384919,
-      "cum_pnl_yen": 76607.06416240416
+      "cum_pnl_yen": 76665.07639523309
     },
     {
       "date": "2026-11-05",
       "cum_pnl_pct": -9.598156489353011,
-      "cum_pnl_yen": 84842.11111671512
+      "cum_pnl_yen": 84906.35950369634
     },
     {
       "date": "2026-11-05",
       "cum_pnl_pct": 1.7270208151431667,
-      "cum_pnl_yen": 93077.15807102609
+      "cum_pnl_yen": 93147.64261215959
     },
     {
       "date": "2026-11-05",
       "cum_pnl_pct": -6.362475005301063,
-      "cum_pnl_yen": 87351.60996983747
+      "cum_pnl_yen": 87417.75872505944
     },
     {
       "date": "2026-11-05",
       "cum_pnl_pct": 11.028230084226378,
-      "cum_pnl_yen": 102135.06504770988
+      "cum_pnl_yen": 102212.40887021933
     },
     {
       "date": "2026-11-05",
       "cum_pnl_pct": 6.528228415296324,
-      "cum_pnl_yen": 98860.5354738996
+      "cum_pnl_yen": 98935.39959334095
     },
     {
       "date": "2026-11-06",
       "cum_pnl_pct": 17.473402559446093,
-      "cum_pnl_yen": 106545.9295750447
+      "cum_pnl_yen": 106626.61361301254
     },
     {
       "date": "2026-11-06",
       "cum_pnl_pct": 26.537268486759388,
-      "cum_pnl_yen": 112978.04356142324
+      "cum_pnl_yen": 113063.59844646294
     },
     {
       "date": "2026-11-06",
       "cum_pnl_pct": 37.31258454394357,
-      "cum_pnl_yen": 120506.53857176569
+      "cum_pnl_yen": 120597.79456035461
     },
     {
       "date": "2026-11-13",
       "cum_pnl_pct": 97.82046010507094,
-      "cum_pnl_yen": 256818.52982758178
+      "cum_pnl_yen": 257013.0108001923
     },
     {
       "date": "2026-11-18",
       "cum_pnl_pct": 87.43661687369199,
-      "cum_pnl_yen": 250288.96236631466
+      "cum_pnl_yen": 250478.49869325868
     },
     {
       "date": "2026-11-19",
       "cum_pnl_pct": 75.48516206301089,
-      "cum_pnl_yen": 239924.4932897967
+      "cum_pnl_yen": 240106.1809150604
     },
     {
       "date": "2026-11-19",
       "cum_pnl_pct": 66.77025678821313,
-      "cum_pnl_yen": 237494.58425006462
+      "cum_pnl_yen": 237674.43177806697
     },
     {
       "date": "2026-11-20",
       "cum_pnl_pct": 55.253143030790056,
-      "cum_pnl_yen": 230921.16576118587
+      "cum_pnl_yen": 231096.03543645324
     },
     {
       "date": "2026-11-20",
       "cum_pnl_pct": 47.365417497013176,
-      "cum_pnl_yen": 226568.9345412646
+      "cum_pnl_yen": 226740.50840231933
     },
     {
       "date": "2026-11-20",
       "cum_pnl_pct": 36.11975307804061,
-      "cum_pnl_yen": 219147.64318625635
+      "cum_pnl_yen": 219313.59712587582
     },
     {
       "date": "2026-11-24",
       "cum_pnl_pct": 20.864421411624875,
-      "cum_pnl_yen": 209557.1411533468
+      "cum_pnl_yen": 209715.83249332273
     },
     {
       "date": "2026-11-25",
       "cum_pnl_pct": 38.05709523924265,
-      "cum_pnl_yen": 225958.37224393716
+      "cum_pnl_yen": 226129.48374447023
     },
     {
       "date": "2026-11-30",
       "cum_pnl_pct": 58.96535019553677,
-      "cum_pnl_yen": 246089.5678272397
+      "cum_pnl_yen": 246275.92407860706
     },
     {
       "date": "2026-12-04",
       "cum_pnl_pct": 82.77050544639997,
-      "cum_pnl_yen": 266015.73302735173
+      "cum_pnl_yen": 266217.1787661915
     },
     {
       "date": "2026-12-04",
       "cum_pnl_pct": 106.57566069726316,
-      "cum_pnl_yen": 285941.89822746377
+      "cum_pnl_yen": 286158.4334537759
     },
     {
       "date": "2026-12-07",
       "cum_pnl_pct": 118.17789445915047,
-      "cum_pnl_yen": 292880.78056878626
+      "cum_pnl_yen": 293102.5704026513
     },
     {
       "date": "2026-12-10",
       "cum_pnl_pct": 111.48711541035111,
-      "cum_pnl_yen": 288072.940319598
+      "cum_pnl_yen": 288291.0893201928
     },
     {
       "date": "2026-12-10",
       "cum_pnl_pct": 104.49360225222387,
-      "cum_pnl_yen": 285552.0725553225
+      "cum_pnl_yen": 285768.312578341
     },
     {
       "date": "2026-12-10",
       "cum_pnl_pct": 94.51781772923607,
-      "cum_pnl_yen": 278190.8827352052
+      "cum_pnl_yen": 278401.5483498788
     },
     {
       "date": "2026-12-10",
       "cum_pnl_pct": 88.45414563512351,
-      "cum_pnl_yen": 273707.89463109366
+      "cum_pnl_yen": 273915.16541328665
     },
     {
       "date": "2026-12-11",
       "cum_pnl_pct": 74.45664254440823,
-      "cum_pnl_yen": 262247.0432913921
+      "cum_pnl_yen": 262445.635114489
     },
     {
       "date": "2026-12-11",
       "cum_pnl_pct": 63.412665322465585,
-      "cum_pnl_yen": 254765.6534995421
+      "cum_pnl_yen": 254958.57989045943
     },
     {
       "date": "2026-12-11",
       "cum_pnl_pct": 55.61865074710982,
-      "cum_pnl_yen": 248944.27034436754
+      "cum_pnl_yen": 249132.78837636032
     },
     {
       "date": "2026-12-14",
       "cum_pnl_pct": 44.62253299115606,
-      "cum_pnl_yen": 241212.74591885257
+      "cum_pnl_yen": 241395.40909920732
     },
     {
       "date": "2026-12-14",
       "cum_pnl_pct": 33.62641523520231,
-      "cum_pnl_yen": 232376.7180039783
+      "cum_pnl_yen": 232552.68992531818
     },
     {
       "date": "2026-12-14",
       "cum_pnl_pct": 24.53932648833053,
-      "cum_pnl_yen": 225351.75016950566
+      "cum_pnl_yen": 225522.40229332965
     },
     {
       "date": "2026-12-14",
       "cum_pnl_pct": 13.71353303163171,
-      "cum_pnl_yen": 216819.45995518315
+      "cum_pnl_yen": 216983.6508314461
     },
     {
       "date": "2026-12-15",
       "cum_pnl_pct": 3.9035427361348543,
-      "cum_pnl_yen": 211259.58375268086
+      "cum_pnl_yen": 211419.56430139393
     },
     {
       "date": "2026-12-15",
       "cum_pnl_pct": -6.31555912206086,
-      "cum_pnl_yen": 209320.2055724201
+      "cum_pnl_yen": 209478.7174881844
     },
     {
       "date": "2026-12-15",
       "cum_pnl_pct": -13.478070771612327,
-      "cum_pnl_yen": 209320.2055724201
+      "cum_pnl_yen": 209478.7174881844
     },
     {
       "date": "2026-12-15",
       "cum_pnl_pct": -22.516975526269206,
-      "cum_pnl_yen": 203108.99860393378
+      "cum_pnl_yen": 203262.80695888755
     },
     {
       "date": "2026-12-16",
       "cum_pnl_pct": -40.94197166300043,
-      "cum_pnl_yen": 186327.039572486
+      "cum_pnl_yen": 186468.13945302815
     },
     {
       "date": "2026-12-16",
       "cum_pnl_pct": -41.94184732992848,
-      "cum_pnl_yen": 185326.4836887506
+      "cum_pnl_yen": 185466.82587832102
     },
     {
       "date": "2026-12-21",
       "cum_pnl_pct": -50.057343825855554,
-      "cum_pnl_yen": 182626.1347812799
+      "cum_pnl_yen": 182764.43207758554
     },
     {
       "date": "2026-12-28",
       "cum_pnl_pct": -24.005532178207073,
-      "cum_pnl_yen": 213955.86739998992
+      "cum_pnl_yen": 214117.88976346812
     }
   ],
   "whats_new": [],
@@ -9001,5 +9001,5 @@
       "MODE B": true
     }
   },
-  "usdjpy_used": 162.427001953125
+  "usdjpy_used": 162.5500030517578
 }
